@@ -1,0 +1,32 @@
+  200    244259b 2.2s text/html;charset=UTF-8  GET https://sistema.gaurama.rs.gov.br:8181/sys523/publico/index.xhtml
+== remuneracao ==
+  200    270496b 2.8s text/html;charset=UTF-8  GET https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml
+  200    271018b 1.7s text/html;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml
+  200    268152b 1.3s text/xml;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml
+  200    271004b 1.6s text/html;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml
+  200    268138b 1.6s text/xml;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml
+  200    270509b 1.9s text/html;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml
+  200    267674b 1.5s text/xml;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml
+== remuneracaoFG ==
+  200    239129b 1.3s text/html;charset=UTF-8  GET https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoFG.xhtml
+  200    239562b 1.4s text/html;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoFG.xhtml
+  200    236866b 1.7s text/xml;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoFG.xhtml
+  200    239548b 1.1s text/html;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoFG.xhtml
+  200    236852b 1.6s text/xml;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoFG.xhtml
+  200    239142b 1.2s text/html;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoFG.xhtml
+  200    236485b 1.4s text/xml;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoFG.xhtml
+== rhSalarios ==
+  200    271423b 1.6s text/html;charset=UTF-8  GET https://sistema.gaurama.rs.gov.br:8181/sys523/publico/rhSalarios.xhtml
+  200    271909b 1.4s text/html;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/rhSalarios.xhtml
+  200    269574b 1.7s text/xml;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/rhSalarios.xhtml
+  200    271423b 1.2s text/html;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/rhSalarios.xhtml
+  200    269111b 1.4s text/xml;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/rhSalarios.xhtml
+== remuneracaoEstagiarios ==
+  200    251596b 1.2s text/html;charset=UTF-8  GET https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoEstagiarios.xhtml
+  200    252121b 1.8s text/html;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoEstagiarios.xhtml
+  200    249368b 1.1s text/xml;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoEstagiarios.xhtml
+  200    252123b 1.1s text/html;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoEstagiarios.xhtml
+  200    249354b 1.4s text/xml;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoEstagiarios.xhtml
+  200    251617b 1.4s text/html;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoEstagiarios.xhtml
+  200    248879b 1.5s text/xml;charset=UTF-8  POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoEstagiarios.xhtml
+== fim ==

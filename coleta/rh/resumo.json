@@ -1,0 +1,5022 @@
+{
+ "remuneracao": {
+  "forms": [
+   {
+    "id": "j_idt13:j_idt14",
+    "action": "/sys523/publico/remuneracao.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:0",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "118405565924285717:8350212498107995355",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt21:j_idt22",
+    "action": "/sys523/publico/remuneracao.xhtml",
+    "campos": [
+     {
+      "tag": "button",
+      "id": "j_idt21:j_idt22:j_idt32:btnFecharDlg",
+      "name": "j_idt21:j_idt22:j_idt32:btnFecharDlg",
+      "type": "button",
+      "value": "",
+      "texto": "Fechar",
+      "onclick": "PF('dlgViewRelat').hide()"
+     },
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:1",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "118405565924285717:8350212498107995355",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt43",
+    "action": "/sys523/publico/remuneracao.xhtml",
+    "campos": [
+     {
+      "tag": "a",
+      "id": "j_idt43:j_idt52",
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "",
+      "onclick": "PrimeFaces.ab({s:\"j_idt43:j_idt52\",f:\"j_idt43\",p:\"j_idt43:j_idt52\",onco:function(xhr,status,args,data){location.reload();}});return false;"
+     },
+     {
+      "tag": "a",
+      "id": "j_idt43:j_idt54",
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "",
+      "onclick": "PrimeFaces.ab({s:\"j_idt43:j_idt54\",f:\"j_idt43\",p:\"j_idt43:j_idt54\",onco:function(xhr,status,args,data){location.reload();}});return false;"
+     },
+     {
+      "tag": "a",
+      "id": "j_idt43:j_idt56",
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "",
+      "onclick": "PrimeFaces.ab({s:\"j_idt43:j_idt56\",f:\"j_idt43\",p:\"j_idt43:j_idt56\",onco:function(xhr,status,args,data){location.reload();}});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "j_idt43:j_idt61",
+      "name": "j_idt43:j_idt61",
+      "type": "button",
+      "value": "",
+      "texto": "Fazer Login",
+      "onclick": "window.open('\\/sys523\\/login.xhtml','_self')"
+     },
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:2",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "118405565924285717:8350212498107995355",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt63",
+    "action": "/sys523/publico/remuneracao.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:3",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "118405565924285717:8350212498107995355",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt90:j_idt91",
+    "action": "/sys523/publico/remuneracao.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:5",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "118405565924285717:8350212498107995355",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "form1",
+    "action": "/sys523/publico/remuneracao.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "form1:j_idt109_focus",
+      "name": "form1:j_idt109_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:j_idt109_input",
+      "name": "form1:j_idt109_input",
+      "type": null,
+      "value": "",
+      "texto": "MUNICIPIO DE GAURAMA CAMARA MUNICIPAL DE VEREADORES DE GAURAMA",
+      "onclick": "",
+      "opcoes": [
+       [
+        "0",
+        "MUNICIPIO DE GAURAMA",
+        true
+       ],
+       [
+        "1",
+        "CAMARA MUNICIPAL DE VEREADORES DE GAURAMA",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:desc_func",
+      "name": "form1:desc_func",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt112:codigo",
+      "name": "form1:j_idt112:codigo",
+      "type": "tel",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "button",
+      "id": "form1:j_idt112:btnPesquisar",
+      "name": "form1:j_idt112:btnPesquisar",
+      "type": "submit",
+      "value": "",
+      "texto": "Abrir Pesquisa",
+      "onclick": "PrimeFaces.bcn(this,event,[function(event){},function(event){PrimeFaces.ab({s:\"form1:j_idt112:btnPesquisar\",f:\"form1\",p:\"form1:j_idt112:btnPesquisar form1:j_idt112:btnPesquisar\",u:\"form1:j_idt112:btnPesquisar form1:mensagem\",onco:function(xhr,status,args,data){;}});return false;}]);"
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt112:j_idt118",
+      "name": "form1:j_idt112:j_idt118",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt185_focus",
+      "name": "form1:j_idt185_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:j_idt185_input",
+      "name": "form1:j_idt185_input",
+      "type": null,
+      "value": "",
+      "texto": "Janeiro Fevereiro Março Abril Maio Junho Julho Agosto Setembro Outubro Novembro ",
+      "onclick": "",
+      "opcoes": [
+       [
+        "1",
+        "Janeiro",
+        false
+       ],
+       [
+        "2",
+        "Fevereiro",
+        false
+       ],
+       [
+        "3",
+        "Março",
+        false
+       ],
+       [
+        "4",
+        "Abril",
+        false
+       ],
+       [
+        "5",
+        "Maio",
+        false
+       ],
+       [
+        "6",
+        "Junho",
+        false
+       ],
+       [
+        "7",
+        "Julho",
+        false
+       ],
+       [
+        "8",
+        "Agosto",
+        false
+       ],
+       [
+        "9",
+        "Setembro",
+        false
+       ],
+       [
+        "10",
+        "Outubro",
+        false
+       ],
+       [
+        "11",
+        "Novembro",
+        true
+       ],
+       [
+        "12",
+        "Dezembro",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt190_focus",
+      "name": "form1:j_idt190_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:j_idt190_input",
+      "name": "form1:j_idt190_input",
+      "type": null,
+      "value": "",
+      "texto": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 ",
+      "onclick": "",
+      "opcoes": [
+       [
+        "2026",
+        "2026",
+        true
+       ],
+       [
+        "2025",
+        "2025",
+        false
+       ],
+       [
+        "2024",
+        "2024",
+        false
+       ],
+       [
+        "2023",
+        "2023",
+        false
+       ],
+       [
+        "2022",
+        "2022",
+        false
+       ],
+       [
+        "2021",
+        "2021",
+        false
+       ],
+       [
+        "2020",
+        "2020",
+        false
+       ],
+       [
+        "2019",
+        "2019",
+        false
+       ],
+       [
+        "2018",
+        "2018",
+        false
+       ],
+       [
+        "2017",
+        "2017",
+        false
+       ],
+       [
+        "2016",
+        "2016",
+        false
+       ],
+       [
+        "2015",
+        "2015",
+        false
+       ],
+       [
+        "2014",
+        "2014",
+        false
+       ],
+       [
+        "2013",
+        "2013",
+        false
+       ],
+       [
+        "2012",
+        "2012",
+        false
+       ],
+       [
+        "2011",
+        "2011",
+        false
+       ],
+       [
+        "2010",
+        "2010",
+        false
+       ],
+       [
+        "2009",
+        "2009",
+        false
+       ],
+       [
+        "2008",
+        "2008",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:tipo_proc_focus",
+      "name": "form1:tipo_proc_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:tipo_proc_input",
+      "name": "form1:tipo_proc_input",
+      "type": null,
+      "value": "",
+      "texto": "Folha de Pagamento Adiantamento de Salário Férias Rescisões Adiantamento de 13o.",
+      "onclick": "",
+      "opcoes": [
+       [
+        "2",
+        "Folha de Pagamento",
+        true
+       ],
+       [
+        "3",
+        "Adiantamento de Salário",
+        false
+       ],
+       [
+        "4",
+        "Férias",
+        false
+       ],
+       [
+        "5",
+        "Rescisões",
+        false
+       ],
+       [
+        "6",
+        "Adiantamento de 13o. Salário",
+        false
+       ],
+       [
+        "7",
+        "13o. Salário",
+        false
+       ],
+       [
+        "8",
+        "Complemento de 13o. Salário",
+        false
+       ],
+       [
+        "9",
+        "Rescisões Complementares",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:tipo_proc_filter",
+      "name": "form1:tipo_proc_filter",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "input",
+      "id": "form1:vinculo_focus",
+      "name": "form1:vinculo_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:vinculo_input",
+      "name": "form1:vinculo_input",
+      "type": null,
+      "value": "",
+      "texto": "Todos Efetivos Cargos em Comissão Contratos Temporários Agentes Políticos Estagi",
+      "onclick": "",
+      "opcoes": [
+       [
+        "",
+        "Todos",
+        true
+       ],
+       [
+        "E",
+        "Efetivos",
+        false
+       ],
+       [
+        "C",
+        "Cargos em Comissão",
+        false
+       ],
+       [
+        "T",
+        "Contratos Temporários",
+        false
+       ],
+       [
+        "P",
+        "Agentes Políticos",
+        false
+       ],
+       [
+        "G",
+        "Estagiários",
+        false
+       ],
+       [
+        "L",
+        "Celetistas",
+        false
+       ],
+       [
+        "I",
+        "Inativos/Pensionistas",
+        false
+       ],
+       [
+        "N",
+        "Sem Enquadramento",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt196:codigo",
+      "name": "form1:j_idt196:codigo",
+      "type": "tel",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "button",
+      "id": "form1:j_idt196:btnPesquisar",
+      "name": "form1:j_idt196:btnPesquisar",
+      "type": "submit",
+      "value": "",
+      "texto": "Abrir Pesquisa",
+      "onclick": "PrimeFaces.bcn(this,event,[function(event){},function(event){PrimeFaces.ab({s:\"form1:j_idt196:btnPesquisar\",f:\"form1\",p:\"form1:j_idt196:btnPesquisar form1:j_idt196:btnPesquisar\",u:\"form1:j_idt196:btnPesquisar form1:mensagem\",onco:function(xhr,status,args,data){;}});return false;}]);"
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt196:j_idt202",
+      "name": "form1:j_idt196:j_idt202",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "button",
+      "id": "form1:btnPesquisar:btnPesquisar",
+      "name": "form1:btnPesquisar:btnPesquisar",
+      "type": "submit",
+      "value": "",
+      "texto": "Pesquisar",
+      "onclick": "PrimeFaces.bcn(this,event,[function(event){PF('dlgProcessando').show()},function(event){PrimeFaces.ab({s:\"form1:btnPesquisar:btnPesquisar\",f:\"form1\",p:\"form1:btnPesquisar:btnPesquisar form1:btnPesquisar:btnPesquisar form1:parametros\",u:\"form1:parametros form1:tabela1 form1:mensagem form1:dtAtual:dtHr form1:selectOrdenacao\",onco:function(xhr,status,args,data){PF('dlgProcessando').hide();}});return "
+     },
+     {
+      "tag": "button",
+      "id": "form1:j_idt219:btnReload",
+      "name": "form1:j_idt219:btnReload",
+      "type": "button",
+      "value": "",
+      "texto": "Limpar",
+      "onclick": "location.reload(true)"
+     },
+     {
+      "tag": "button",
+      "id": "form1:relatSintBt_button",
+      "name": "form1:relatSintBt_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:j_idt220\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:j_idt221\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:j_idt222\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:j_idt223\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "form1:j_idt224:j_idt225",
+      "name": "form1:j_idt224:j_idt225",
+      "type": "button",
+      "value": "",
+      "texto": "Início",
+      "onclick": "window.open('\\/sys523\\/publico\\/index.xhtml','_self')"
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt228_focus",
+      "name": "form1:j_idt228_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:j_idt228_input",
+      "name": "form1:j_idt228_input",
+      "type": null,
+      "value": "",
+      "texto": "Ordenar por Nome do Servidor Ordenar por Função Ordenar por Lotação Ordenar por ",
+      "onclick": "",
+      "opcoes": [
+       [
+        "0",
+        "Ordenar por Nome do Servidor",
+        true
+       ],
+       [
+        "1",
+        "Ordenar por Função",
+        false
+       ],
+       [
+        "2",
+        "Ordenar por Lotação",
+        false
+       ],
+       [
+        "3",
+        "Ordenar por Admissão",
+        false
+       ],
+       [
+        "4",
+        "Ordenar por Rescisão",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:selectTipoOrdenacao_focus",
+      "name": "form1:selectTipoOrdenacao_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:selectTipoOrdenacao_input",
+      "name": "form1:selectTipoOrdenacao_input",
+      "type": null,
+      "value": "",
+      "texto": "Crescente Decrescente",
+      "onclick": "",
+      "opcoes": [
+       [
+        "ASC",
+        "Crescente",
+        true
+       ],
+       [
+        "DESC",
+        "Decrescente",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "button",
+      "id": "form1:tbl:0:j_idt258_button",
+      "name": "form1:tbl:0:j_idt258_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:0:j_idt259\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:0:j_idt260\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:0:j_idt261\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:0:j_idt262\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "form1:tbl:1:j_idt258_button",
+      "name": "form1:tbl:1:j_idt258_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:1:j_idt259\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:1:j_idt260\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:1:j_idt261\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:1:j_idt262\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "form1:tbl:2:j_idt258_button",
+      "name": "form1:tbl:2:j_idt258_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:2:j_idt259\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:2:j_idt260\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:2:j_idt261\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:2:j_idt262\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "form1:tbl:3:j_idt258_button",
+      "name": "form1:tbl:3:j_idt258_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:3:j_idt259\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:3:j_idt260\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:3:j_idt261\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:3:j_idt262\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "form1:tbl:4:j_idt258_button",
+      "name": "form1:tbl:4:j_idt258_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:4:j_idt259\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:4:j_idt260\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:4:j_idt261\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:4:j_idt262\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "form1:tbl:5:j_idt258_button",
+      "name": "form1:tbl:5:j_idt258_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:5:j_idt259\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:5:j_idt260\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:5:j_idt261\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:5:j_idt262\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "form1:tbl:6:j_idt258_button",
+      "name": "form1:tbl:6:j_idt258_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:6:j_idt259\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:6:j_idt260\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:6:j_idt261\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:6:j_idt262\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "form1:tbl:7:j_idt258_button",
+      "name": "form1:tbl:7:j_idt258_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:7:j_idt259\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:7:j_idt260\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:7:j_idt261\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:7:j_idt262\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "form1:tbl:8:j_idt258_button",
+      "name": "form1:tbl:8:j_idt258_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:8:j_idt259\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:8:j_idt260\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:8:j_idt261\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:8:j_idt262\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "form1:tbl:9:j_idt258_button",
+      "name": "form1:tbl:9:j_idt258_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:9:j_idt259\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:9:j_idt260\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:9:j_idt261\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:9:j_idt262\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "select",
+      "id": "form1:tbl:j_id2",
+      "name": "form1:tbl_rppDD",
+      "type": null,
+      "value": "",
+      "texto": "10 15 20 30 50 100",
+      "onclick": "",
+      "opcoes": [
+       [
+        "10",
+        "10",
+        true
+       ],
+       [
+        "15",
+        "15",
+        false
+       ],
+       [
+        "20",
+        "20",
+        false
+       ],
+       [
+        "30",
+        "30",
+        false
+       ],
+       [
+        "50",
+        "50",
+        false
+       ],
+       [
+        "100",
+        "100",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:6",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "118405565924285717:8350212498107995355",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt341",
+    "action": "/sys523/publico/remuneracao.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:7",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "118405565924285717:8350212498107995355",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   }
+  ],
+  "widgets": [
+   [
+    "Dialog",
+    "dlgProcessando",
+    "j_idt8"
+   ],
+   [
+    "Dialog",
+    "wvDlgMsg945198456",
+    "j_idt13:j_idt14:dlgMsg945198456"
+   ],
+   [
+    "CommandButton",
+    "widget_j_idt21_j_idt22_j_idt32_btnFecharDlg",
+    "j_idt21:j_idt22:j_idt32:btnFecharDlg"
+   ],
+   [
+    "Dialog",
+    "dlgViewRelat",
+    "j_idt21:j_idt22:j_idt24"
+   ],
+   [
+    "Button",
+    "widget_j_idt43_j_idt61",
+    "j_idt43:j_idt61"
+   ],
+   [
+    "ExtTimer",
+    "widget_j_idt63_j_idt64",
+    "j_idt63:j_idt64"
+   ],
+   [
+    "Verona",
+    "VeronaMenuWidget",
+    "menuform:menuItemId"
+   ],
+   [
+    "Verona",
+    "VeronaMenuWidget",
+    "menuform:menuItemId"
+   ],
+   [
+    "DefaultCommand",
+    "widget_form1_j_idt104",
+    "form1:j_idt104"
+   ],
+   [
+    "Growl",
+    "widget_form1_mensagem",
+    "form1:mensagem"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_j_idt109",
+    "form1:j_idt109"
+   ],
+   [
+    "InputText",
+    "widget_form1_desc_func",
+    "form1:desc_func"
+   ],
+   [
+    "KeyFilter",
+    "widget_form1_j_idt112_j_idt113",
+    "form1:j_idt112:j_idt113"
+   ],
+   [
+    "InputMask",
+    "widget_form1_j_idt112_codigo",
+    "form1:j_idt112:codigo"
+   ],
+   [
+    "CommandButton",
+    "widget_form1_j_idt112_btnPesquisar",
+    "form1:j_idt112:btnPesquisar"
+   ],
+   [
+    "InputText",
+    "widget_form1_j_idt112_j_idt118",
+    "form1:j_idt112:j_idt118"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_j_idt185",
+    "form1:j_idt185"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_j_idt190",
+    "form1:j_idt190"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_tipo_proc",
+    "form1:tipo_proc"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_vinculo",
+    "form1:vinculo"
+   ],
+   [
+    "KeyFilter",
+    "widget_form1_j_idt196_j_idt197",
+    "form1:j_idt196:j_idt197"
+   ],
+   [
+    "InputMask",
+    "widget_form1_j_idt196_codigo",
+    "form1:j_idt196:codigo"
+   ],
+   [
+    "CommandButton",
+    "widget_form1_j_idt196_btnPesquisar",
+    "form1:j_idt196:btnPesquisar"
+   ],
+   [
+    "InputText",
+    "widget_form1_j_idt196_j_idt202",
+    "form1:j_idt196:j_idt202"
+   ],
+   [
+    "CommandButton",
+    "widget_form1_btnPesquisar_btnPesquisar",
+    "form1:btnPesquisar:btnPesquisar"
+   ],
+   [
+    "CommandButton",
+    "widget_form1_j_idt219_btnReload",
+    "form1:j_idt219:btnReload"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_relatSintBt",
+    "form1:relatSintBt"
+   ],
+   [
+    "Button",
+    "widget_form1_j_idt224_j_idt225",
+    "form1:j_idt224:j_idt225"
+   ],
+   [
+    "Panel",
+    "widget_form1_parametros",
+    "form1:parametros"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_j_idt228",
+    "form1:j_idt228"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_selectTipoOrdenacao",
+    "form1:selectTipoOrdenacao"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_tbl_0_j_idt258",
+    "form1:tbl:0:j_idt258"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_tbl_1_j_idt258",
+    "form1:tbl:1:j_idt258"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_tbl_2_j_idt258",
+    "form1:tbl:2:j_idt258"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_tbl_3_j_idt258",
+    "form1:tbl:3:j_idt258"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_tbl_4_j_idt258",
+    "form1:tbl:4:j_idt258"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_tbl_5_j_idt258",
+    "form1:tbl:5:j_idt258"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_tbl_6_j_idt258",
+    "form1:tbl:6:j_idt258"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_tbl_7_j_idt258",
+    "form1:tbl:7:j_idt258"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_tbl_8_j_idt258",
+    "form1:tbl:8:j_idt258"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_tbl_9_j_idt258",
+    "form1:tbl:9:j_idt258"
+   ],
+   [
+    "DataTable",
+    "widget_form1_tbl",
+    "form1:tbl"
+   ],
+   [
+    "ExtTimer",
+    "widget_j_idt341_j_idt342",
+    "j_idt341:j_idt342"
+   ],
+   [
+    "AjaxStatus",
+    "widget_j_idt346",
+    "j_idt346"
+   ],
+   [
+    "Button",
+    "widget_j_idt352",
+    "j_idt352"
+   ],
+   [
+    "Dialog",
+    "sessionExp",
+    "j_idt349"
+   ]
+  ],
+  "tabelas": [
+   {
+    "id": "form1:tbl",
+    "linhas": 11,
+    "amostra": [
+     [
+      "",
+      "Nome do Servidor",
+      "Função",
+      "Lotação",
+      "Regime Jurídico",
+      "Admissão",
+      "Rescisão",
+      "Total de Proventos",
+      "Imprimir"
+     ],
+     [
+      "",
+      "Adriana Fátima Wosniak",
+      "Auxiliar de Serviços Gerais",
+      "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temp. Aux. de Serv. Gerais MDE",
+      "Contrato Temporário",
+      "02/02/2026",
+      "",
+      "R$ 2.474,06",
+      "Imprimir PDF XLS TXT ODT"
+     ],
+     [
+      "",
+      "Adriana Regina Gehlen",
+      "Agente Administrativo Auxiliar",
+      "SECRETARIA  MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+      "Efetivo",
+      "05/05/1998",
+      "",
+      "R$ 8.123,56",
+      "Imprimir PDF XLS TXT ODT"
+     ],
+     [
+      "",
+      "Adriana Salete Ianke Rzeznik",
+      "Atendente de Creche",
+      "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Servidores Educ. Infantil - Creche - FUNDEB",
+      "Efetivo",
+      "18/02/2019",
+      "",
+      "R$ 2.747,31",
+      "Imprimir PDF XLS TXT ODT"
+     ],
+     [
+      "",
+      "Adriane Antunes dos Santos",
+      "Monitor Escolar",
+      "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Monitor - Fundeb",
+      "Contrato Temporário",
+      "17/02/2025",
+      "",
+      "R$ 2.474,08",
+      "Imprimir PDF XLS TXT ODT"
+     ],
+     [
+      "",
+      "Alcemir José Reginski",
+      "Operário",
+      "SECRETARIA  MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Urbanos Ctrato Emergencial",
+      "Contrato Temporário",
+      "02/06/2025",
+      "",
+      "R$ 2.818,69",
+      "Imprimir PDF XLS TXT ODT"
+     ],
+     [
+      "",
+      "Alcir Elias De Morais",
+      "Conselheiro Tutelar",
+      "CONSELHO TUTELAR/Conselho Tutelar",
+      "Sem Enquadramento",
+      "10/01/2024",
+      "",
+      "R$ 1.621,00",
+      "Imprimir PDF XLS TXT ODT"
+     ],
+     [
+      "",
+      "Aldemio José Dallagnol",
+      "Agente Administrativo Auxiliar",
+      "GABINETE DO PREFEITO/Chefia de Gabinete - Livre",
+      "Efetivo",
+      "22/07/2014",
+      "",
+      "R$ 5.340,77",
+      "Imprimir PDF XLS TXT ODT"
+     ]
+    ]
+   }
+  ],
+  "tentativas": [
+   {
+    "botao": "Abrir Pesquisa  Abrir Pesquisa form1:j_idt112:btnPesquisar",
+    "modo": "post",
+    "bytes": 271018,
+    "tabelas": [
+     {
+      "id": "form1:tbl",
+      "linhas": 11,
+      "amostra": [
+       [
+        "",
+        "Nome do Servidor",
+        "Função",
+        "Lotação",
+        "Regime Jurídico",
+        "Admissão",
+        "Rescisão",
+        "Total de Proventos",
+        "Imprimir"
+       ],
+       [
+        "",
+        "Adriana Fátima Wosniak",
+        "Auxiliar de Serviços Gerais",
+        "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temp. Aux. de Serv. Gerais MDE",
+        "Contrato Temporário",
+        "02/02/2026",
+        "",
+        "R$ 2.474,06",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Adriana Regina Gehlen",
+        "Agente Administrativo Auxiliar",
+        "SECRETARIA  MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+        "Efetivo",
+        "05/05/1998",
+        "",
+        "R$ 8.123,56",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Adriana Salete Ianke Rzeznik",
+        "Atendente de Creche",
+        "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Servidores Educ. Infantil - Creche - FUNDEB",
+        "Efetivo",
+        "18/02/2019",
+        "",
+        "R$ 2.747,31",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Adriane Antunes dos Santos",
+        "Monitor Escolar",
+        "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Monitor - Fundeb",
+        "Contrato Temporário",
+        "17/02/2025",
+        "",
+        "R$ 2.474,08",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Alcemir José Reginski",
+        "Operário",
+        "SECRETARIA  MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Urbanos Ctrato Emergencial",
+        "Contrato Temporário",
+        "02/06/2025",
+        "",
+        "R$ 2.818,69",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Alcir Elias De Morais",
+        "Conselheiro Tutelar",
+        "CONSELHO TUTELAR/Conselho Tutelar",
+        "Sem Enquadramento",
+        "10/01/2024",
+        "",
+        "R$ 1.621,00",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Aldemio José Dallagnol",
+        "Agente Administrativo Auxiliar",
+        "GABINETE DO PREFEITO/Chefia de Gabinete - Livre",
+        "Efetivo",
+        "22/07/2014",
+        "",
+        "R$ 5.340,77",
+        "Imprimir PDF XLS TXT ODT"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "botao": "Abrir Pesquisa  Abrir Pesquisa form1:j_idt112:btnPesquisar",
+    "modo": "ajax",
+    "bytes": 268152,
+    "tabelas": []
+   },
+   {
+    "botao": "Abrir Pesquisa  Abrir Pesquisa form1:j_idt196:btnPesquisar",
+    "modo": "post",
+    "bytes": 271004,
+    "tabelas": [
+     {
+      "id": "form1:tbl",
+      "linhas": 11,
+      "amostra": [
+       [
+        "",
+        "Nome do Servidor",
+        "Função",
+        "Lotação",
+        "Regime Jurídico",
+        "Admissão",
+        "Rescisão",
+        "Total de Proventos",
+        "Imprimir"
+       ],
+       [
+        "",
+        "Adriana Fátima Wosniak",
+        "Auxiliar de Serviços Gerais",
+        "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temp. Aux. de Serv. Gerais MDE",
+        "Contrato Temporário",
+        "02/02/2026",
+        "",
+        "R$ 2.474,06",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Adriana Regina Gehlen",
+        "Agente Administrativo Auxiliar",
+        "SECRETARIA  MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+        "Efetivo",
+        "05/05/1998",
+        "",
+        "R$ 8.123,56",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Adriana Salete Ianke Rzeznik",
+        "Atendente de Creche",
+        "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Servidores Educ. Infantil - Creche - FUNDEB",
+        "Efetivo",
+        "18/02/2019",
+        "",
+        "R$ 2.747,31",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Adriane Antunes dos Santos",
+        "Monitor Escolar",
+        "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Monitor - Fundeb",
+        "Contrato Temporário",
+        "17/02/2025",
+        "",
+        "R$ 2.474,08",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Alcemir José Reginski",
+        "Operário",
+        "SECRETARIA  MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Urbanos Ctrato Emergencial",
+        "Contrato Temporário",
+        "02/06/2025",
+        "",
+        "R$ 2.818,69",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Alcir Elias De Morais",
+        "Conselheiro Tutelar",
+        "CONSELHO TUTELAR/Conselho Tutelar",
+        "Sem Enquadramento",
+        "10/01/2024",
+        "",
+        "R$ 1.621,00",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Aldemio José Dallagnol",
+        "Agente Administrativo Auxiliar",
+        "GABINETE DO PREFEITO/Chefia de Gabinete - Livre",
+        "Efetivo",
+        "22/07/2014",
+        "",
+        "R$ 5.340,77",
+        "Imprimir PDF XLS TXT ODT"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "botao": "Abrir Pesquisa  Abrir Pesquisa form1:j_idt196:btnPesquisar",
+    "modo": "ajax",
+    "bytes": 268138,
+    "tabelas": []
+   },
+   {
+    "botao": "Pesquisar  Clique para pesquisar form1:btnPesquisar:btnPesquisar",
+    "modo": "post",
+    "bytes": 270509,
+    "tabelas": [
+     {
+      "id": "form1:tbl",
+      "linhas": 11,
+      "amostra": [
+       [
+        "",
+        "Nome do Servidor",
+        "Função",
+        "Lotação",
+        "Regime Jurídico",
+        "Admissão",
+        "Rescisão",
+        "Total de Proventos",
+        "Imprimir"
+       ],
+       [
+        "",
+        "Adriana Fátima Wosniak",
+        "Auxiliar de Serviços Gerais",
+        "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temp. Aux. de Serv. Gerais MDE",
+        "Contrato Temporário",
+        "02/02/2026",
+        "",
+        "R$ 2.474,06",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Adriana Regina Gehlen",
+        "Agente Administrativo Auxiliar",
+        "SECRETARIA  MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+        "Efetivo",
+        "05/05/1998",
+        "",
+        "R$ 8.123,56",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Adriana Salete Ianke Rzeznik",
+        "Atendente de Creche",
+        "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Servidores Educ. Infantil - Creche - FUNDEB",
+        "Efetivo",
+        "18/02/2019",
+        "",
+        "R$ 2.747,31",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Adriane Antunes dos Santos",
+        "Monitor Escolar",
+        "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Monitor - Fundeb",
+        "Contrato Temporário",
+        "17/02/2025",
+        "",
+        "R$ 2.474,08",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Alcemir José Reginski",
+        "Operário",
+        "SECRETARIA  MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Urbanos Ctrato Emergencial",
+        "Contrato Temporário",
+        "02/06/2025",
+        "",
+        "R$ 2.818,69",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Alcir Elias De Morais",
+        "Conselheiro Tutelar",
+        "CONSELHO TUTELAR/Conselho Tutelar",
+        "Sem Enquadramento",
+        "10/01/2024",
+        "",
+        "R$ 1.621,00",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Aldemio José Dallagnol",
+        "Agente Administrativo Auxiliar",
+        "GABINETE DO PREFEITO/Chefia de Gabinete - Livre",
+        "Efetivo",
+        "22/07/2014",
+        "",
+        "R$ 5.340,77",
+        "Imprimir PDF XLS TXT ODT"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "botao": "Pesquisar  Clique para pesquisar form1:btnPesquisar:btnPesquisar",
+    "modo": "ajax",
+    "bytes": 267674,
+    "tabelas": []
+   }
+  ]
+ },
+ "remuneracaoFG": {
+  "forms": [
+   {
+    "id": "j_idt13:j_idt14",
+    "action": "/sys523/publico/remuneracaoFG.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:0",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "-3697913606888308469:6470650037506051340",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt21:j_idt22",
+    "action": "/sys523/publico/remuneracaoFG.xhtml",
+    "campos": [
+     {
+      "tag": "button",
+      "id": "j_idt21:j_idt22:j_idt32:btnFecharDlg",
+      "name": "j_idt21:j_idt22:j_idt32:btnFecharDlg",
+      "type": "button",
+      "value": "",
+      "texto": "Fechar",
+      "onclick": "PF('dlgViewRelat').hide()"
+     },
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:1",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "-3697913606888308469:6470650037506051340",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt43",
+    "action": "/sys523/publico/remuneracaoFG.xhtml",
+    "campos": [
+     {
+      "tag": "a",
+      "id": "j_idt43:j_idt52",
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "",
+      "onclick": "PrimeFaces.ab({s:\"j_idt43:j_idt52\",f:\"j_idt43\",p:\"j_idt43:j_idt52\",onco:function(xhr,status,args,data){location.reload();}});return false;"
+     },
+     {
+      "tag": "a",
+      "id": "j_idt43:j_idt54",
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "",
+      "onclick": "PrimeFaces.ab({s:\"j_idt43:j_idt54\",f:\"j_idt43\",p:\"j_idt43:j_idt54\",onco:function(xhr,status,args,data){location.reload();}});return false;"
+     },
+     {
+      "tag": "a",
+      "id": "j_idt43:j_idt56",
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "",
+      "onclick": "PrimeFaces.ab({s:\"j_idt43:j_idt56\",f:\"j_idt43\",p:\"j_idt43:j_idt56\",onco:function(xhr,status,args,data){location.reload();}});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "j_idt43:j_idt61",
+      "name": "j_idt43:j_idt61",
+      "type": "button",
+      "value": "",
+      "texto": "Fazer Login",
+      "onclick": "window.open('\\/sys523\\/login.xhtml','_self')"
+     },
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:2",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "-3697913606888308469:6470650037506051340",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt63",
+    "action": "/sys523/publico/remuneracaoFG.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:3",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "-3697913606888308469:6470650037506051340",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt90:j_idt91",
+    "action": "/sys523/publico/remuneracaoFG.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:5",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "-3697913606888308469:6470650037506051340",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "form1",
+    "action": "/sys523/publico/remuneracaoFG.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "form1:j_idt109_focus",
+      "name": "form1:j_idt109_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:j_idt109_input",
+      "name": "form1:j_idt109_input",
+      "type": null,
+      "value": "",
+      "texto": "MUNICIPIO DE GAURAMA CAMARA MUNICIPAL DE VEREADORES DE GAURAMA",
+      "onclick": "",
+      "opcoes": [
+       [
+        "0",
+        "MUNICIPIO DE GAURAMA",
+        true
+       ],
+       [
+        "1",
+        "CAMARA MUNICIPAL DE VEREADORES DE GAURAMA",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:desc_func",
+      "name": "form1:desc_func",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt112:codigo",
+      "name": "form1:j_idt112:codigo",
+      "type": "tel",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "button",
+      "id": "form1:j_idt112:btnPesquisar",
+      "name": "form1:j_idt112:btnPesquisar",
+      "type": "submit",
+      "value": "",
+      "texto": "Abrir Pesquisa",
+      "onclick": "PrimeFaces.bcn(this,event,[function(event){},function(event){PrimeFaces.ab({s:\"form1:j_idt112:btnPesquisar\",f:\"form1\",p:\"form1:j_idt112:btnPesquisar form1:j_idt112:btnPesquisar\",u:\"form1:j_idt112:btnPesquisar form1:mensagem\",onco:function(xhr,status,args,data){;}});return false;}]);"
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt112:j_idt118",
+      "name": "form1:j_idt112:j_idt118",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt185_focus",
+      "name": "form1:j_idt185_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:j_idt185_input",
+      "name": "form1:j_idt185_input",
+      "type": null,
+      "value": "",
+      "texto": "Janeiro Fevereiro Março Abril Maio Junho Julho Agosto Setembro Outubro Novembro ",
+      "onclick": "",
+      "opcoes": [
+       [
+        "1",
+        "Janeiro",
+        false
+       ],
+       [
+        "2",
+        "Fevereiro",
+        false
+       ],
+       [
+        "3",
+        "Março",
+        false
+       ],
+       [
+        "4",
+        "Abril",
+        false
+       ],
+       [
+        "5",
+        "Maio",
+        false
+       ],
+       [
+        "6",
+        "Junho",
+        false
+       ],
+       [
+        "7",
+        "Julho",
+        false
+       ],
+       [
+        "8",
+        "Agosto",
+        false
+       ],
+       [
+        "9",
+        "Setembro",
+        false
+       ],
+       [
+        "10",
+        "Outubro",
+        false
+       ],
+       [
+        "11",
+        "Novembro",
+        true
+       ],
+       [
+        "12",
+        "Dezembro",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt190_focus",
+      "name": "form1:j_idt190_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:j_idt190_input",
+      "name": "form1:j_idt190_input",
+      "type": null,
+      "value": "",
+      "texto": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 ",
+      "onclick": "",
+      "opcoes": [
+       [
+        "2026",
+        "2026",
+        true
+       ],
+       [
+        "2025",
+        "2025",
+        false
+       ],
+       [
+        "2024",
+        "2024",
+        false
+       ],
+       [
+        "2023",
+        "2023",
+        false
+       ],
+       [
+        "2022",
+        "2022",
+        false
+       ],
+       [
+        "2021",
+        "2021",
+        false
+       ],
+       [
+        "2020",
+        "2020",
+        false
+       ],
+       [
+        "2019",
+        "2019",
+        false
+       ],
+       [
+        "2018",
+        "2018",
+        false
+       ],
+       [
+        "2017",
+        "2017",
+        false
+       ],
+       [
+        "2016",
+        "2016",
+        false
+       ],
+       [
+        "2015",
+        "2015",
+        false
+       ],
+       [
+        "2014",
+        "2014",
+        false
+       ],
+       [
+        "2013",
+        "2013",
+        false
+       ],
+       [
+        "2012",
+        "2012",
+        false
+       ],
+       [
+        "2011",
+        "2011",
+        false
+       ],
+       [
+        "2010",
+        "2010",
+        false
+       ],
+       [
+        "2009",
+        "2009",
+        false
+       ],
+       [
+        "2008",
+        "2008",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:tipo_proc_focus",
+      "name": "form1:tipo_proc_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:tipo_proc_input",
+      "name": "form1:tipo_proc_input",
+      "type": null,
+      "value": "",
+      "texto": "Folha de Pagamento Adiantamento de Salário Férias Rescisões Adiantamento de 13o.",
+      "onclick": "",
+      "opcoes": [
+       [
+        "2",
+        "Folha de Pagamento",
+        true
+       ],
+       [
+        "3",
+        "Adiantamento de Salário",
+        false
+       ],
+       [
+        "4",
+        "Férias",
+        false
+       ],
+       [
+        "5",
+        "Rescisões",
+        false
+       ],
+       [
+        "6",
+        "Adiantamento de 13o. Salário",
+        false
+       ],
+       [
+        "7",
+        "13o. Salário",
+        false
+       ],
+       [
+        "8",
+        "Complemento de 13o. Salário",
+        false
+       ],
+       [
+        "9",
+        "Rescisões Complementares",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:tipo_proc_filter",
+      "name": "form1:tipo_proc_filter",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "input",
+      "id": "form1:vinculo_focus",
+      "name": "form1:vinculo_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:vinculo_input",
+      "name": "form1:vinculo_input",
+      "type": null,
+      "value": "",
+      "texto": "Todos Efetivos Cargos em Comissão Contratos Temporários Agentes Políticos Estagi",
+      "onclick": "",
+      "opcoes": [
+       [
+        "",
+        "Todos",
+        true
+       ],
+       [
+        "E",
+        "Efetivos",
+        false
+       ],
+       [
+        "C",
+        "Cargos em Comissão",
+        false
+       ],
+       [
+        "T",
+        "Contratos Temporários",
+        false
+       ],
+       [
+        "P",
+        "Agentes Políticos",
+        false
+       ],
+       [
+        "G",
+        "Estagiários",
+        false
+       ],
+       [
+        "L",
+        "Celetistas",
+        false
+       ],
+       [
+        "I",
+        "Inativos/Pensionistas",
+        false
+       ],
+       [
+        "N",
+        "Sem Enquadramento",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt196:codigo",
+      "name": "form1:j_idt196:codigo",
+      "type": "tel",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "button",
+      "id": "form1:j_idt196:btnPesquisar",
+      "name": "form1:j_idt196:btnPesquisar",
+      "type": "submit",
+      "value": "",
+      "texto": "Abrir Pesquisa",
+      "onclick": "PrimeFaces.bcn(this,event,[function(event){},function(event){PrimeFaces.ab({s:\"form1:j_idt196:btnPesquisar\",f:\"form1\",p:\"form1:j_idt196:btnPesquisar form1:j_idt196:btnPesquisar\",u:\"form1:j_idt196:btnPesquisar form1:mensagem\",onco:function(xhr,status,args,data){;}});return false;}]);"
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt196:j_idt202",
+      "name": "form1:j_idt196:j_idt202",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "button",
+      "id": "form1:btnPesquisar:btnPesquisar",
+      "name": "form1:btnPesquisar:btnPesquisar",
+      "type": "submit",
+      "value": "",
+      "texto": "Pesquisar",
+      "onclick": "PrimeFaces.bcn(this,event,[function(event){PF('dlgProcessando').show()},function(event){PrimeFaces.ab({s:\"form1:btnPesquisar:btnPesquisar\",f:\"form1\",p:\"form1:btnPesquisar:btnPesquisar form1:btnPesquisar:btnPesquisar form1:parametros\",u:\"form1:parametros form1:tabela1 form1:mensagem form1:dtAtual:dtHr form1:selectOrdenacao\",onco:function(xhr,status,args,data){PF('dlgProcessando').hide();}});return "
+     },
+     {
+      "tag": "button",
+      "id": "form1:j_idt219:btnReload",
+      "name": "form1:j_idt219:btnReload",
+      "type": "button",
+      "value": "",
+      "texto": "Limpar",
+      "onclick": "location.reload(true)"
+     },
+     {
+      "tag": "button",
+      "id": "form1:relatSintBt_button",
+      "name": "form1:relatSintBt_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:j_idt220\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:j_idt221\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:j_idt222\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:j_idt223\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "form1:j_idt224:j_idt225",
+      "name": "form1:j_idt224:j_idt225",
+      "type": "button",
+      "value": "",
+      "texto": "Início",
+      "onclick": "window.open('\\/sys523\\/publico\\/index.xhtml','_self')"
+     },
+     {
+      "tag": "select",
+      "id": "form1:tbl:j_id2",
+      "name": "form1:tbl_rppDD",
+      "type": null,
+      "value": "",
+      "texto": "10 15 20 30 50 100",
+      "onclick": "",
+      "opcoes": [
+       [
+        "10",
+        "10",
+        true
+       ],
+       [
+        "15",
+        "15",
+        false
+       ],
+       [
+        "20",
+        "20",
+        false
+       ],
+       [
+        "30",
+        "30",
+        false
+       ],
+       [
+        "50",
+        "50",
+        false
+       ],
+       [
+        "100",
+        "100",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:6",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "-3697913606888308469:6470650037506051340",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt341",
+    "action": "/sys523/publico/remuneracaoFG.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:7",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "-3697913606888308469:6470650037506051340",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   }
+  ],
+  "widgets": [
+   [
+    "Dialog",
+    "dlgProcessando",
+    "j_idt8"
+   ],
+   [
+    "Dialog",
+    "wvDlgMsg945198456",
+    "j_idt13:j_idt14:dlgMsg945198456"
+   ],
+   [
+    "CommandButton",
+    "widget_j_idt21_j_idt22_j_idt32_btnFecharDlg",
+    "j_idt21:j_idt22:j_idt32:btnFecharDlg"
+   ],
+   [
+    "Dialog",
+    "dlgViewRelat",
+    "j_idt21:j_idt22:j_idt24"
+   ],
+   [
+    "Button",
+    "widget_j_idt43_j_idt61",
+    "j_idt43:j_idt61"
+   ],
+   [
+    "ExtTimer",
+    "widget_j_idt63_j_idt64",
+    "j_idt63:j_idt64"
+   ],
+   [
+    "Verona",
+    "VeronaMenuWidget",
+    "menuform:menuItemId"
+   ],
+   [
+    "Verona",
+    "VeronaMenuWidget",
+    "menuform:menuItemId"
+   ],
+   [
+    "DefaultCommand",
+    "widget_form1_j_idt104",
+    "form1:j_idt104"
+   ],
+   [
+    "Growl",
+    "widget_form1_mensagem",
+    "form1:mensagem"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_j_idt109",
+    "form1:j_idt109"
+   ],
+   [
+    "InputText",
+    "widget_form1_desc_func",
+    "form1:desc_func"
+   ],
+   [
+    "KeyFilter",
+    "widget_form1_j_idt112_j_idt113",
+    "form1:j_idt112:j_idt113"
+   ],
+   [
+    "InputMask",
+    "widget_form1_j_idt112_codigo",
+    "form1:j_idt112:codigo"
+   ],
+   [
+    "CommandButton",
+    "widget_form1_j_idt112_btnPesquisar",
+    "form1:j_idt112:btnPesquisar"
+   ],
+   [
+    "InputText",
+    "widget_form1_j_idt112_j_idt118",
+    "form1:j_idt112:j_idt118"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_j_idt185",
+    "form1:j_idt185"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_j_idt190",
+    "form1:j_idt190"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_tipo_proc",
+    "form1:tipo_proc"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_vinculo",
+    "form1:vinculo"
+   ],
+   [
+    "KeyFilter",
+    "widget_form1_j_idt196_j_idt197",
+    "form1:j_idt196:j_idt197"
+   ],
+   [
+    "InputMask",
+    "widget_form1_j_idt196_codigo",
+    "form1:j_idt196:codigo"
+   ],
+   [
+    "CommandButton",
+    "widget_form1_j_idt196_btnPesquisar",
+    "form1:j_idt196:btnPesquisar"
+   ],
+   [
+    "InputText",
+    "widget_form1_j_idt196_j_idt202",
+    "form1:j_idt196:j_idt202"
+   ],
+   [
+    "CommandButton",
+    "widget_form1_btnPesquisar_btnPesquisar",
+    "form1:btnPesquisar:btnPesquisar"
+   ],
+   [
+    "CommandButton",
+    "widget_form1_j_idt219_btnReload",
+    "form1:j_idt219:btnReload"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_relatSintBt",
+    "form1:relatSintBt"
+   ],
+   [
+    "Button",
+    "widget_form1_j_idt224_j_idt225",
+    "form1:j_idt224:j_idt225"
+   ],
+   [
+    "Panel",
+    "widget_form1_parametros",
+    "form1:parametros"
+   ],
+   [
+    "DataTable",
+    "widget_form1_tbl",
+    "form1:tbl"
+   ],
+   [
+    "ExtTimer",
+    "widget_j_idt341_j_idt342",
+    "j_idt341:j_idt342"
+   ],
+   [
+    "AjaxStatus",
+    "widget_j_idt346",
+    "j_idt346"
+   ],
+   [
+    "Button",
+    "widget_j_idt352",
+    "j_idt352"
+   ],
+   [
+    "Dialog",
+    "sessionExp",
+    "j_idt349"
+   ]
+  ],
+  "tabelas": [
+   {
+    "id": "form1:tbl",
+    "linhas": 2,
+    "amostra": [
+     [
+      "",
+      "Nome do Servidor",
+      "Função",
+      "Lotação",
+      "Regime Jurídico",
+      "Admissão",
+      "Rescisão",
+      "Total de Proventos",
+      "Imprimir"
+     ],
+     [
+      "Não foi encontrada Remuneração com os filtros selecionados."
+     ]
+    ]
+   }
+  ],
+  "tentativas": [
+   {
+    "botao": "Abrir Pesquisa  Abrir Pesquisa form1:j_idt112:btnPesquisar",
+    "modo": "post",
+    "bytes": 239562,
+    "tabelas": [
+     {
+      "id": "form1:tbl",
+      "linhas": 2,
+      "amostra": [
+       [
+        "",
+        "Nome do Servidor",
+        "Função",
+        "Lotação",
+        "Regime Jurídico",
+        "Admissão",
+        "Rescisão",
+        "Total de Proventos",
+        "Imprimir"
+       ],
+       [
+        "Não foi encontrada Remuneração com os filtros selecionados."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "botao": "Abrir Pesquisa  Abrir Pesquisa form1:j_idt112:btnPesquisar",
+    "modo": "ajax",
+    "bytes": 236866,
+    "tabelas": []
+   },
+   {
+    "botao": "Abrir Pesquisa  Abrir Pesquisa form1:j_idt196:btnPesquisar",
+    "modo": "post",
+    "bytes": 239548,
+    "tabelas": [
+     {
+      "id": "form1:tbl",
+      "linhas": 2,
+      "amostra": [
+       [
+        "",
+        "Nome do Servidor",
+        "Função",
+        "Lotação",
+        "Regime Jurídico",
+        "Admissão",
+        "Rescisão",
+        "Total de Proventos",
+        "Imprimir"
+       ],
+       [
+        "Não foi encontrada Remuneração com os filtros selecionados."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "botao": "Abrir Pesquisa  Abrir Pesquisa form1:j_idt196:btnPesquisar",
+    "modo": "ajax",
+    "bytes": 236852,
+    "tabelas": []
+   },
+   {
+    "botao": "Pesquisar  Clique para pesquisar form1:btnPesquisar:btnPesquisar",
+    "modo": "post",
+    "bytes": 239142,
+    "tabelas": [
+     {
+      "id": "form1:tbl",
+      "linhas": 2,
+      "amostra": [
+       [
+        "",
+        "Nome do Servidor",
+        "Função",
+        "Lotação",
+        "Regime Jurídico",
+        "Admissão",
+        "Rescisão",
+        "Total de Proventos",
+        "Imprimir"
+       ],
+       [
+        "Não foi encontrada Remuneração com os filtros selecionados."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "botao": "Pesquisar  Clique para pesquisar form1:btnPesquisar:btnPesquisar",
+    "modo": "ajax",
+    "bytes": 236485,
+    "tabelas": []
+   }
+  ]
+ },
+ "rhSalarios": {
+  "forms": [
+   {
+    "id": "j_idt13:j_idt14",
+    "action": "/sys523/publico/rhSalarios.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:0",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "8585944648358014628:-1260021462232693857",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt21:j_idt22",
+    "action": "/sys523/publico/rhSalarios.xhtml",
+    "campos": [
+     {
+      "tag": "button",
+      "id": "j_idt21:j_idt22:j_idt32:btnFecharDlg",
+      "name": "j_idt21:j_idt22:j_idt32:btnFecharDlg",
+      "type": "button",
+      "value": "",
+      "texto": "Fechar",
+      "onclick": "PF('dlgViewRelat').hide()"
+     },
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:1",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "8585944648358014628:-1260021462232693857",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt43",
+    "action": "/sys523/publico/rhSalarios.xhtml",
+    "campos": [
+     {
+      "tag": "a",
+      "id": "j_idt43:j_idt52",
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "",
+      "onclick": "PrimeFaces.ab({s:\"j_idt43:j_idt52\",f:\"j_idt43\",p:\"j_idt43:j_idt52\",onco:function(xhr,status,args,data){location.reload();}});return false;"
+     },
+     {
+      "tag": "a",
+      "id": "j_idt43:j_idt54",
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "",
+      "onclick": "PrimeFaces.ab({s:\"j_idt43:j_idt54\",f:\"j_idt43\",p:\"j_idt43:j_idt54\",onco:function(xhr,status,args,data){location.reload();}});return false;"
+     },
+     {
+      "tag": "a",
+      "id": "j_idt43:j_idt56",
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "",
+      "onclick": "PrimeFaces.ab({s:\"j_idt43:j_idt56\",f:\"j_idt43\",p:\"j_idt43:j_idt56\",onco:function(xhr,status,args,data){location.reload();}});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "j_idt43:j_idt61",
+      "name": "j_idt43:j_idt61",
+      "type": "button",
+      "value": "",
+      "texto": "Fazer Login",
+      "onclick": "window.open('\\/sys523\\/login.xhtml','_self')"
+     },
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:2",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "8585944648358014628:-1260021462232693857",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt63",
+    "action": "/sys523/publico/rhSalarios.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:3",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "8585944648358014628:-1260021462232693857",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt90:j_idt91",
+    "action": "/sys523/publico/rhSalarios.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:5",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "8585944648358014628:-1260021462232693857",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "form1",
+    "action": "/sys523/publico/rhSalarios.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "form1:j_idt98_focus",
+      "name": "form1:j_idt98_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:j_idt98_input",
+      "name": "form1:j_idt98_input",
+      "type": null,
+      "value": "",
+      "texto": "MUNICIPIO DE GAURAMA CAMARA MUNICIPAL DE VEREADORES DE GAURAMA",
+      "onclick": "",
+      "opcoes": [
+       [
+        "0",
+        "MUNICIPIO DE GAURAMA",
+        true
+       ],
+       [
+        "1",
+        "CAMARA MUNICIPAL DE VEREADORES DE GAURAMA",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:cargoFun:codigo",
+      "name": "form1:cargoFun:codigo",
+      "type": "tel",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "button",
+      "id": "form1:cargoFun:btnPesquisar",
+      "name": "form1:cargoFun:btnPesquisar",
+      "type": "submit",
+      "value": "",
+      "texto": "Abrir Pesquisa",
+      "onclick": "PrimeFaces.bcn(this,event,[function(event){},function(event){PrimeFaces.ab({s:\"form1:cargoFun:btnPesquisar\",f:\"form1\",p:\"form1:cargoFun:btnPesquisar form1:cargoFun:btnPesquisar\",u:\"form1:cargoFun:btnPesquisar form1:mensagem\",onco:function(xhr,status,args,data){;}});return false;}]);"
+     },
+     {
+      "tag": "input",
+      "id": "form1:cargoFun:j_idt107",
+      "name": "form1:cargoFun:j_idt107",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt130_focus",
+      "name": "form1:j_idt130_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:j_idt130_input",
+      "name": "form1:j_idt130_input",
+      "type": null,
+      "value": "",
+      "texto": "Janeiro Fevereiro Março Abril Maio Junho Julho Agosto Setembro Outubro Novembro ",
+      "onclick": "",
+      "opcoes": [
+       [
+        "1",
+        "Janeiro",
+        false
+       ],
+       [
+        "2",
+        "Fevereiro",
+        false
+       ],
+       [
+        "3",
+        "Março",
+        false
+       ],
+       [
+        "4",
+        "Abril",
+        false
+       ],
+       [
+        "5",
+        "Maio",
+        false
+       ],
+       [
+        "6",
+        "Junho",
+        false
+       ],
+       [
+        "7",
+        "Julho",
+        false
+       ],
+       [
+        "8",
+        "Agosto",
+        false
+       ],
+       [
+        "9",
+        "Setembro",
+        false
+       ],
+       [
+        "10",
+        "Outubro",
+        false
+       ],
+       [
+        "11",
+        "Novembro",
+        true
+       ],
+       [
+        "12",
+        "Dezembro",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt135_focus",
+      "name": "form1:j_idt135_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:j_idt135_input",
+      "name": "form1:j_idt135_input",
+      "type": null,
+      "value": "",
+      "texto": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 ",
+      "onclick": "",
+      "opcoes": [
+       [
+        "2026",
+        "2026",
+        true
+       ],
+       [
+        "2025",
+        "2025",
+        false
+       ],
+       [
+        "2024",
+        "2024",
+        false
+       ],
+       [
+        "2023",
+        "2023",
+        false
+       ],
+       [
+        "2022",
+        "2022",
+        false
+       ],
+       [
+        "2021",
+        "2021",
+        false
+       ],
+       [
+        "2020",
+        "2020",
+        false
+       ],
+       [
+        "2019",
+        "2019",
+        false
+       ],
+       [
+        "2018",
+        "2018",
+        false
+       ],
+       [
+        "2017",
+        "2017",
+        false
+       ],
+       [
+        "2016",
+        "2016",
+        false
+       ],
+       [
+        "2015",
+        "2015",
+        false
+       ],
+       [
+        "2014",
+        "2014",
+        false
+       ],
+       [
+        "2013",
+        "2013",
+        false
+       ],
+       [
+        "2012",
+        "2012",
+        false
+       ],
+       [
+        "2011",
+        "2011",
+        false
+       ],
+       [
+        "2010",
+        "2010",
+        false
+       ],
+       [
+        "2009",
+        "2009",
+        false
+       ],
+       [
+        "2008",
+        "2008",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:regime_focus",
+      "name": "form1:regime_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:regime_input",
+      "name": "form1:regime_input",
+      "type": null,
+      "value": "",
+      "texto": "Todos Cargos em Comissão Efetivos Estagiários Sem Enquadramento Agentes Político",
+      "onclick": "",
+      "opcoes": [
+       [
+        "",
+        "Todos",
+        true
+       ],
+       [
+        "C",
+        "Cargos em Comissão",
+        false
+       ],
+       [
+        "E",
+        "Efetivos",
+        false
+       ],
+       [
+        "G",
+        "Estagiários",
+        false
+       ],
+       [
+        "N",
+        "Sem Enquadramento",
+        false
+       ],
+       [
+        "P",
+        "Agentes Políticos",
+        false
+       ],
+       [
+        "T",
+        "Contratos Temporários",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "button",
+      "id": "form1:btnPesquisar:btnPesquisar",
+      "name": "form1:btnPesquisar:btnPesquisar",
+      "type": "submit",
+      "value": "",
+      "texto": "Pesquisar",
+      "onclick": "PrimeFaces.bcn(this,event,[function(event){PF('dlgProcessando').show()},function(event){PrimeFaces.ab({s:\"form1:btnPesquisar:btnPesquisar\",f:\"form1\",p:\"form1:btnPesquisar:btnPesquisar form1:parametros\",u:\"form1:parametros form1:tblsalario form1:mensagem form1:dtAtual:dtHr\",onco:function(xhr,status,args,data){PF('dlgProcessando').hide();}});return false;}]);"
+     },
+     {
+      "tag": "button",
+      "id": "form1:j_idt146:btnReload",
+      "name": "form1:j_idt146:btnReload",
+      "type": "button",
+      "value": "",
+      "texto": "Limpar",
+      "onclick": "location.reload(true)"
+     },
+     {
+      "tag": "button",
+      "id": "form1:j_idt147:j_idt148_button",
+      "name": "form1:j_idt147:j_idt148_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.addSubmitParam('form1',{'form1:j_idt147:j_idt149':'form1:j_idt147:j_idt149','nomeRelat':'Relatório de Recursos Humanos'}).submit('form1');return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "CSV",
+      "onclick": "PrimeFaces.addSubmitParam('form1',{'form1:j_idt147:j_idt151':'form1:j_idt147:j_idt151'}).submit('form1');return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XML",
+      "onclick": "PrimeFaces.addSubmitParam('form1',{'form1:j_idt147:j_idt152':'form1:j_idt147:j_idt152'}).submit('form1');return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.addSubmitParam('form1',{'form1:j_idt147:j_idt153':'form1:j_idt147:j_idt153'}).submit('form1');return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.monitorDownload(sproc, hproc);PrimeFaces.addSubmitParam('form1',{'form1:j_idt147:j_idt154':'form1:j_idt147:j_idt154','type':'txt','nomeRelat':'Relatório de Recursos Humanos','target':':form1:tblsalario'}).submit('form1');return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.monitorDownload(sproc, hproc);PrimeFaces.addSubmitParam('form1',{'type':'odt','form1:j_idt147:j_idt158':'form1:j_idt147:j_idt158','nomeRelat':'Relatório de Recursos Humanos','target':':form1:tblsalario'}).submit('form1');return false;"
+     },
+     {
+      "tag": "button",
+      "id": "form1:j_idt177:j_idt178",
+      "name": "form1:j_idt177:j_idt178",
+      "type": "button",
+      "value": "",
+      "texto": "Início",
+      "onclick": "window.open('\\/sys523\\/publico\\/index.xhtml','_self')"
+     },
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:6",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "8585944648358014628:-1260021462232693857",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt228",
+    "action": "/sys523/publico/rhSalarios.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:7",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "8585944648358014628:-1260021462232693857",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   }
+  ],
+  "widgets": [
+   [
+    "Dialog",
+    "dlgProcessando",
+    "j_idt8"
+   ],
+   [
+    "Dialog",
+    "wvDlgMsg945198456",
+    "j_idt13:j_idt14:dlgMsg945198456"
+   ],
+   [
+    "CommandButton",
+    "widget_j_idt21_j_idt22_j_idt32_btnFecharDlg",
+    "j_idt21:j_idt22:j_idt32:btnFecharDlg"
+   ],
+   [
+    "Dialog",
+    "dlgViewRelat",
+    "j_idt21:j_idt22:j_idt24"
+   ],
+   [
+    "Button",
+    "widget_j_idt43_j_idt61",
+    "j_idt43:j_idt61"
+   ],
+   [
+    "ExtTimer",
+    "widget_j_idt63_j_idt64",
+    "j_idt63:j_idt64"
+   ],
+   [
+    "Verona",
+    "VeronaMenuWidget",
+    "menuform:menuItemId"
+   ],
+   [
+    "Verona",
+    "VeronaMenuWidget",
+    "menuform:menuItemId"
+   ],
+   [
+    "Growl",
+    "widget_form1_mensagem",
+    "form1:mensagem"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_j_idt98",
+    "form1:j_idt98"
+   ],
+   [
+    "KeyFilter",
+    "widget_form1_cargoFun_j_idt102",
+    "form1:cargoFun:j_idt102"
+   ],
+   [
+    "InputMask",
+    "widget_form1_cargoFun_codigo",
+    "form1:cargoFun:codigo"
+   ],
+   [
+    "CommandButton",
+    "widget_form1_cargoFun_btnPesquisar",
+    "form1:cargoFun:btnPesquisar"
+   ],
+   [
+    "InputText",
+    "widget_form1_cargoFun_j_idt107",
+    "form1:cargoFun:j_idt107"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_j_idt130",
+    "form1:j_idt130"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_j_idt135",
+    "form1:j_idt135"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_regime",
+    "form1:regime"
+   ],
+   [
+    "CommandButton",
+    "widget_form1_btnPesquisar_btnPesquisar",
+    "form1:btnPesquisar:btnPesquisar"
+   ],
+   [
+    "CommandButton",
+    "widget_form1_j_idt146_btnReload",
+    "form1:j_idt146:btnReload"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_j_idt147_j_idt148",
+    "form1:j_idt147:j_idt148"
+   ],
+   [
+    "Button",
+    "widget_form1_j_idt177_j_idt178",
+    "form1:j_idt177:j_idt178"
+   ],
+   [
+    "Panel",
+    "widget_form1_parametros",
+    "form1:parametros"
+   ],
+   [
+    "DataTable",
+    "widget_form1_tblsalario",
+    "form1:tblsalario"
+   ],
+   [
+    "ExtTimer",
+    "widget_j_idt228_j_idt229",
+    "j_idt228:j_idt229"
+   ],
+   [
+    "AjaxStatus",
+    "widget_j_idt233",
+    "j_idt233"
+   ],
+   [
+    "Button",
+    "widget_j_idt239",
+    "j_idt239"
+   ],
+   [
+    "Dialog",
+    "sessionExp",
+    "j_idt236"
+   ]
+  ],
+  "tabelas": [
+   {
+    "id": "form1:tblsalario",
+    "linhas": 187,
+    "amostra": [
+     [
+      "Descrição do Cargo ou Função/Classe",
+      "Valor no Mês de Referência: 11/2026"
+     ],
+     [
+      "Efetivos",
+      ""
+     ],
+     [
+      "Efetivos Padrão 1",
+      ""
+     ],
+     [
+      "0011.001 Classe A",
+      "R$ 2.151,36"
+     ],
+     [
+      "Cargos/Funções Vinculadas:",
+      ""
+     ],
+     [
+      "Auxiliar de Serviços Gerais",
+      ""
+     ],
+     [
+      "Contínuo",
+      ""
+     ],
+     [
+      "Operário",
+      ""
+     ]
+    ]
+   }
+  ],
+  "tentativas": [
+   {
+    "botao": "Abrir Pesquisa  Abrir Pesquisa form1:cargoFun:btnPesquisar",
+    "modo": "post",
+    "bytes": 271909,
+    "tabelas": [
+     {
+      "id": "form1:tblsalario",
+      "linhas": 187,
+      "amostra": [
+       [
+        "Descrição do Cargo ou Função/Classe",
+        "Valor no Mês de Referência: 11/2026"
+       ],
+       [
+        "Efetivos",
+        ""
+       ],
+       [
+        "Efetivos Padrão 1",
+        ""
+       ],
+       [
+        "0011.001 Classe A",
+        "R$ 2.151,36"
+       ],
+       [
+        "Cargos/Funções Vinculadas:",
+        ""
+       ],
+       [
+        "Auxiliar de Serviços Gerais",
+        ""
+       ],
+       [
+        "Contínuo",
+        ""
+       ],
+       [
+        "Operário",
+        ""
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "botao": "Abrir Pesquisa  Abrir Pesquisa form1:cargoFun:btnPesquisar",
+    "modo": "ajax",
+    "bytes": 269574,
+    "tabelas": []
+   },
+   {
+    "botao": "Pesquisar  Clique para pesquisar form1:btnPesquisar:btnPesquisar",
+    "modo": "post",
+    "bytes": 271423,
+    "tabelas": [
+     {
+      "id": "form1:tblsalario",
+      "linhas": 187,
+      "amostra": [
+       [
+        "Descrição do Cargo ou Função/Classe",
+        "Valor no Mês de Referência: 11/2026"
+       ],
+       [
+        "Efetivos",
+        ""
+       ],
+       [
+        "Efetivos Padrão 1",
+        ""
+       ],
+       [
+        "0011.001 Classe A",
+        "R$ 2.151,36"
+       ],
+       [
+        "Cargos/Funções Vinculadas:",
+        ""
+       ],
+       [
+        "Auxiliar de Serviços Gerais",
+        ""
+       ],
+       [
+        "Contínuo",
+        ""
+       ],
+       [
+        "Operário",
+        ""
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "botao": "Pesquisar  Clique para pesquisar form1:btnPesquisar:btnPesquisar",
+    "modo": "ajax",
+    "bytes": 269111,
+    "tabelas": []
+   }
+  ]
+ },
+ "remuneracaoEstagiarios": {
+  "forms": [
+   {
+    "id": "j_idt13:j_idt14",
+    "action": "/sys523/publico/remuneracaoEstagiarios.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:0",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "3177902877428515103:8261006210688987945",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt21:j_idt22",
+    "action": "/sys523/publico/remuneracaoEstagiarios.xhtml",
+    "campos": [
+     {
+      "tag": "button",
+      "id": "j_idt21:j_idt22:j_idt32:btnFecharDlg",
+      "name": "j_idt21:j_idt22:j_idt32:btnFecharDlg",
+      "type": "button",
+      "value": "",
+      "texto": "Fechar",
+      "onclick": "PF('dlgViewRelat').hide()"
+     },
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:1",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "3177902877428515103:8261006210688987945",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt43",
+    "action": "/sys523/publico/remuneracaoEstagiarios.xhtml",
+    "campos": [
+     {
+      "tag": "a",
+      "id": "j_idt43:j_idt52",
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "",
+      "onclick": "PrimeFaces.ab({s:\"j_idt43:j_idt52\",f:\"j_idt43\",p:\"j_idt43:j_idt52\",onco:function(xhr,status,args,data){location.reload();}});return false;"
+     },
+     {
+      "tag": "a",
+      "id": "j_idt43:j_idt54",
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "",
+      "onclick": "PrimeFaces.ab({s:\"j_idt43:j_idt54\",f:\"j_idt43\",p:\"j_idt43:j_idt54\",onco:function(xhr,status,args,data){location.reload();}});return false;"
+     },
+     {
+      "tag": "a",
+      "id": "j_idt43:j_idt56",
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "",
+      "onclick": "PrimeFaces.ab({s:\"j_idt43:j_idt56\",f:\"j_idt43\",p:\"j_idt43:j_idt56\",onco:function(xhr,status,args,data){location.reload();}});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "j_idt43:j_idt61",
+      "name": "j_idt43:j_idt61",
+      "type": "button",
+      "value": "",
+      "texto": "Fazer Login",
+      "onclick": "window.open('\\/sys523\\/login.xhtml','_self')"
+     },
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:2",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "3177902877428515103:8261006210688987945",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt63",
+    "action": "/sys523/publico/remuneracaoEstagiarios.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:3",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "3177902877428515103:8261006210688987945",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt90:j_idt91",
+    "action": "/sys523/publico/remuneracaoEstagiarios.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:5",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "3177902877428515103:8261006210688987945",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "form1",
+    "action": "/sys523/publico/remuneracaoEstagiarios.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "form1:j_idt109_focus",
+      "name": "form1:j_idt109_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:j_idt109_input",
+      "name": "form1:j_idt109_input",
+      "type": null,
+      "value": "",
+      "texto": "MUNICIPIO DE GAURAMA CAMARA MUNICIPAL DE VEREADORES DE GAURAMA",
+      "onclick": "",
+      "opcoes": [
+       [
+        "0",
+        "MUNICIPIO DE GAURAMA",
+        true
+       ],
+       [
+        "1",
+        "CAMARA MUNICIPAL DE VEREADORES DE GAURAMA",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:desc_func",
+      "name": "form1:desc_func",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt112:codigo",
+      "name": "form1:j_idt112:codigo",
+      "type": "tel",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "button",
+      "id": "form1:j_idt112:btnPesquisar",
+      "name": "form1:j_idt112:btnPesquisar",
+      "type": "submit",
+      "value": "",
+      "texto": "Abrir Pesquisa",
+      "onclick": "PrimeFaces.bcn(this,event,[function(event){},function(event){PrimeFaces.ab({s:\"form1:j_idt112:btnPesquisar\",f:\"form1\",p:\"form1:j_idt112:btnPesquisar form1:j_idt112:btnPesquisar\",u:\"form1:j_idt112:btnPesquisar form1:mensagem\",onco:function(xhr,status,args,data){;}});return false;}]);"
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt112:j_idt118",
+      "name": "form1:j_idt112:j_idt118",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt185_focus",
+      "name": "form1:j_idt185_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:j_idt185_input",
+      "name": "form1:j_idt185_input",
+      "type": null,
+      "value": "",
+      "texto": "Janeiro Fevereiro Março Abril Maio Junho Julho Agosto Setembro Outubro Novembro ",
+      "onclick": "",
+      "opcoes": [
+       [
+        "1",
+        "Janeiro",
+        false
+       ],
+       [
+        "2",
+        "Fevereiro",
+        false
+       ],
+       [
+        "3",
+        "Março",
+        false
+       ],
+       [
+        "4",
+        "Abril",
+        false
+       ],
+       [
+        "5",
+        "Maio",
+        false
+       ],
+       [
+        "6",
+        "Junho",
+        false
+       ],
+       [
+        "7",
+        "Julho",
+        false
+       ],
+       [
+        "8",
+        "Agosto",
+        false
+       ],
+       [
+        "9",
+        "Setembro",
+        false
+       ],
+       [
+        "10",
+        "Outubro",
+        false
+       ],
+       [
+        "11",
+        "Novembro",
+        true
+       ],
+       [
+        "12",
+        "Dezembro",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt190_focus",
+      "name": "form1:j_idt190_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:j_idt190_input",
+      "name": "form1:j_idt190_input",
+      "type": null,
+      "value": "",
+      "texto": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 ",
+      "onclick": "",
+      "opcoes": [
+       [
+        "2026",
+        "2026",
+        true
+       ],
+       [
+        "2025",
+        "2025",
+        false
+       ],
+       [
+        "2024",
+        "2024",
+        false
+       ],
+       [
+        "2023",
+        "2023",
+        false
+       ],
+       [
+        "2022",
+        "2022",
+        false
+       ],
+       [
+        "2021",
+        "2021",
+        false
+       ],
+       [
+        "2020",
+        "2020",
+        false
+       ],
+       [
+        "2019",
+        "2019",
+        false
+       ],
+       [
+        "2018",
+        "2018",
+        false
+       ],
+       [
+        "2017",
+        "2017",
+        false
+       ],
+       [
+        "2016",
+        "2016",
+        false
+       ],
+       [
+        "2015",
+        "2015",
+        false
+       ],
+       [
+        "2014",
+        "2014",
+        false
+       ],
+       [
+        "2013",
+        "2013",
+        false
+       ],
+       [
+        "2012",
+        "2012",
+        false
+       ],
+       [
+        "2011",
+        "2011",
+        false
+       ],
+       [
+        "2010",
+        "2010",
+        false
+       ],
+       [
+        "2009",
+        "2009",
+        false
+       ],
+       [
+        "2008",
+        "2008",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:tipo_proc_focus",
+      "name": "form1:tipo_proc_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:tipo_proc_input",
+      "name": "form1:tipo_proc_input",
+      "type": null,
+      "value": "",
+      "texto": "Folha de Pagamento Adiantamento de Salário Férias Rescisões Adiantamento de 13o.",
+      "onclick": "",
+      "opcoes": [
+       [
+        "2",
+        "Folha de Pagamento",
+        true
+       ],
+       [
+        "3",
+        "Adiantamento de Salário",
+        false
+       ],
+       [
+        "4",
+        "Férias",
+        false
+       ],
+       [
+        "5",
+        "Rescisões",
+        false
+       ],
+       [
+        "6",
+        "Adiantamento de 13o. Salário",
+        false
+       ],
+       [
+        "7",
+        "13o. Salário",
+        false
+       ],
+       [
+        "8",
+        "Complemento de 13o. Salário",
+        false
+       ],
+       [
+        "9",
+        "Rescisões Complementares",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:tipo_proc_filter",
+      "name": "form1:tipo_proc_filter",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "input",
+      "id": "form1:vinculo_focus",
+      "name": "form1:vinculo_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:vinculo_input",
+      "name": "form1:vinculo_input",
+      "type": null,
+      "value": "",
+      "texto": "Todos Efetivos Cargos em Comissão Contratos Temporários Agentes Políticos Estagi",
+      "onclick": "",
+      "opcoes": [
+       [
+        "",
+        "Todos",
+        false
+       ],
+       [
+        "E",
+        "Efetivos",
+        false
+       ],
+       [
+        "C",
+        "Cargos em Comissão",
+        false
+       ],
+       [
+        "T",
+        "Contratos Temporários",
+        false
+       ],
+       [
+        "P",
+        "Agentes Políticos",
+        false
+       ],
+       [
+        "G",
+        "Estagiários",
+        true
+       ],
+       [
+        "L",
+        "Celetistas",
+        false
+       ],
+       [
+        "I",
+        "Inativos/Pensionistas",
+        false
+       ],
+       [
+        "N",
+        "Sem Enquadramento",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt196:codigo",
+      "name": "form1:j_idt196:codigo",
+      "type": "tel",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "button",
+      "id": "form1:j_idt196:btnPesquisar",
+      "name": "form1:j_idt196:btnPesquisar",
+      "type": "submit",
+      "value": "",
+      "texto": "Abrir Pesquisa",
+      "onclick": "PrimeFaces.bcn(this,event,[function(event){},function(event){PrimeFaces.ab({s:\"form1:j_idt196:btnPesquisar\",f:\"form1\",p:\"form1:j_idt196:btnPesquisar form1:j_idt196:btnPesquisar\",u:\"form1:j_idt196:btnPesquisar form1:mensagem\",onco:function(xhr,status,args,data){;}});return false;}]);"
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt196:j_idt202",
+      "name": "form1:j_idt196:j_idt202",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "button",
+      "id": "form1:btnPesquisar:btnPesquisar",
+      "name": "form1:btnPesquisar:btnPesquisar",
+      "type": "submit",
+      "value": "",
+      "texto": "Pesquisar",
+      "onclick": "PrimeFaces.bcn(this,event,[function(event){PF('dlgProcessando').show()},function(event){PrimeFaces.ab({s:\"form1:btnPesquisar:btnPesquisar\",f:\"form1\",p:\"form1:btnPesquisar:btnPesquisar form1:btnPesquisar:btnPesquisar form1:parametros\",u:\"form1:parametros form1:tabela1 form1:mensagem form1:dtAtual:dtHr form1:selectOrdenacao\",onco:function(xhr,status,args,data){PF('dlgProcessando').hide();}});return "
+     },
+     {
+      "tag": "button",
+      "id": "form1:j_idt219:btnReload",
+      "name": "form1:j_idt219:btnReload",
+      "type": "button",
+      "value": "",
+      "texto": "Limpar",
+      "onclick": "location.reload(true)"
+     },
+     {
+      "tag": "button",
+      "id": "form1:relatSintBt_button",
+      "name": "form1:relatSintBt_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:j_idt220\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:j_idt221\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:j_idt222\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:j_idt223\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "form1:j_idt224:j_idt225",
+      "name": "form1:j_idt224:j_idt225",
+      "type": "button",
+      "value": "",
+      "texto": "Início",
+      "onclick": "window.open('\\/sys523\\/publico\\/index.xhtml','_self')"
+     },
+     {
+      "tag": "input",
+      "id": "form1:j_idt228_focus",
+      "name": "form1:j_idt228_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:j_idt228_input",
+      "name": "form1:j_idt228_input",
+      "type": null,
+      "value": "",
+      "texto": "Ordenar por Nome do Servidor Ordenar por Função Ordenar por Lotação Ordenar por ",
+      "onclick": "",
+      "opcoes": [
+       [
+        "0",
+        "Ordenar por Nome do Servidor",
+        true
+       ],
+       [
+        "1",
+        "Ordenar por Função",
+        false
+       ],
+       [
+        "2",
+        "Ordenar por Lotação",
+        false
+       ],
+       [
+        "3",
+        "Ordenar por Admissão",
+        false
+       ],
+       [
+        "4",
+        "Ordenar por Rescisão",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "form1:selectTipoOrdenacao_focus",
+      "name": "form1:selectTipoOrdenacao_focus",
+      "type": "text",
+      "value": "",
+      "texto": "",
+      "onclick": ""
+     },
+     {
+      "tag": "select",
+      "id": "form1:selectTipoOrdenacao_input",
+      "name": "form1:selectTipoOrdenacao_input",
+      "type": null,
+      "value": "",
+      "texto": "Crescente Decrescente",
+      "onclick": "",
+      "opcoes": [
+       [
+        "ASC",
+        "Crescente",
+        true
+       ],
+       [
+        "DESC",
+        "Decrescente",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "button",
+      "id": "form1:tbl:0:j_idt258_button",
+      "name": "form1:tbl:0:j_idt258_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:0:j_idt259\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:0:j_idt260\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:0:j_idt261\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:0:j_idt262\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "form1:tbl:1:j_idt258_button",
+      "name": "form1:tbl:1:j_idt258_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:1:j_idt259\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:1:j_idt260\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:1:j_idt261\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:1:j_idt262\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "button",
+      "id": "form1:tbl:2:j_idt258_button",
+      "name": "form1:tbl:2:j_idt258_button",
+      "type": "button",
+      "value": "",
+      "texto": "Imprimir",
+      "onclick": ""
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "PDF",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:2:j_idt259\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "XLS",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:2:j_idt260\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "TXT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:2:j_idt261\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "a",
+      "id": null,
+      "name": null,
+      "type": null,
+      "value": "",
+      "texto": "ODT",
+      "onclick": "PrimeFaces.ab({s:\"form1:tbl:2:j_idt262\",f:\"form1\"});return false;"
+     },
+     {
+      "tag": "select",
+      "id": "form1:tbl:j_id2",
+      "name": "form1:tbl_rppDD",
+      "type": null,
+      "value": "",
+      "texto": "10 15 20 30 50 100",
+      "onclick": "",
+      "opcoes": [
+       [
+        "10",
+        "10",
+        true
+       ],
+       [
+        "15",
+        "15",
+        false
+       ],
+       [
+        "20",
+        "20",
+        false
+       ],
+       [
+        "30",
+        "30",
+        false
+       ],
+       [
+        "50",
+        "50",
+        false
+       ],
+       [
+        "100",
+        "100",
+        false
+       ]
+      ]
+     },
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:6",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "3177902877428515103:8261006210688987945",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   },
+   {
+    "id": "j_idt341",
+    "action": "/sys523/publico/remuneracaoEstagiarios.xhtml",
+    "campos": [
+     {
+      "tag": "input",
+      "id": "j_id1:javax.faces.ViewState:7",
+      "name": "javax.faces.ViewState",
+      "type": "hidden",
+      "value": "3177902877428515103:8261006210688987945",
+      "texto": "",
+      "onclick": ""
+     }
+    ]
+   }
+  ],
+  "widgets": [
+   [
+    "Dialog",
+    "dlgProcessando",
+    "j_idt8"
+   ],
+   [
+    "Dialog",
+    "wvDlgMsg945198456",
+    "j_idt13:j_idt14:dlgMsg945198456"
+   ],
+   [
+    "CommandButton",
+    "widget_j_idt21_j_idt22_j_idt32_btnFecharDlg",
+    "j_idt21:j_idt22:j_idt32:btnFecharDlg"
+   ],
+   [
+    "Dialog",
+    "dlgViewRelat",
+    "j_idt21:j_idt22:j_idt24"
+   ],
+   [
+    "Button",
+    "widget_j_idt43_j_idt61",
+    "j_idt43:j_idt61"
+   ],
+   [
+    "ExtTimer",
+    "widget_j_idt63_j_idt64",
+    "j_idt63:j_idt64"
+   ],
+   [
+    "Verona",
+    "VeronaMenuWidget",
+    "menuform:menuItemId"
+   ],
+   [
+    "Verona",
+    "VeronaMenuWidget",
+    "menuform:menuItemId"
+   ],
+   [
+    "DefaultCommand",
+    "widget_form1_j_idt104",
+    "form1:j_idt104"
+   ],
+   [
+    "Growl",
+    "widget_form1_mensagem",
+    "form1:mensagem"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_j_idt109",
+    "form1:j_idt109"
+   ],
+   [
+    "InputText",
+    "widget_form1_desc_func",
+    "form1:desc_func"
+   ],
+   [
+    "KeyFilter",
+    "widget_form1_j_idt112_j_idt113",
+    "form1:j_idt112:j_idt113"
+   ],
+   [
+    "InputMask",
+    "widget_form1_j_idt112_codigo",
+    "form1:j_idt112:codigo"
+   ],
+   [
+    "CommandButton",
+    "widget_form1_j_idt112_btnPesquisar",
+    "form1:j_idt112:btnPesquisar"
+   ],
+   [
+    "InputText",
+    "widget_form1_j_idt112_j_idt118",
+    "form1:j_idt112:j_idt118"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_j_idt185",
+    "form1:j_idt185"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_j_idt190",
+    "form1:j_idt190"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_tipo_proc",
+    "form1:tipo_proc"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_vinculo",
+    "form1:vinculo"
+   ],
+   [
+    "KeyFilter",
+    "widget_form1_j_idt196_j_idt197",
+    "form1:j_idt196:j_idt197"
+   ],
+   [
+    "InputMask",
+    "widget_form1_j_idt196_codigo",
+    "form1:j_idt196:codigo"
+   ],
+   [
+    "CommandButton",
+    "widget_form1_j_idt196_btnPesquisar",
+    "form1:j_idt196:btnPesquisar"
+   ],
+   [
+    "InputText",
+    "widget_form1_j_idt196_j_idt202",
+    "form1:j_idt196:j_idt202"
+   ],
+   [
+    "CommandButton",
+    "widget_form1_btnPesquisar_btnPesquisar",
+    "form1:btnPesquisar:btnPesquisar"
+   ],
+   [
+    "CommandButton",
+    "widget_form1_j_idt219_btnReload",
+    "form1:j_idt219:btnReload"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_relatSintBt",
+    "form1:relatSintBt"
+   ],
+   [
+    "Button",
+    "widget_form1_j_idt224_j_idt225",
+    "form1:j_idt224:j_idt225"
+   ],
+   [
+    "Panel",
+    "widget_form1_parametros",
+    "form1:parametros"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_j_idt228",
+    "form1:j_idt228"
+   ],
+   [
+    "SelectOneMenu",
+    "widget_form1_selectTipoOrdenacao",
+    "form1:selectTipoOrdenacao"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_tbl_0_j_idt258",
+    "form1:tbl:0:j_idt258"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_tbl_1_j_idt258",
+    "form1:tbl:1:j_idt258"
+   ],
+   [
+    "MenuButton",
+    "widget_form1_tbl_2_j_idt258",
+    "form1:tbl:2:j_idt258"
+   ],
+   [
+    "DataTable",
+    "widget_form1_tbl",
+    "form1:tbl"
+   ],
+   [
+    "ExtTimer",
+    "widget_j_idt341_j_idt342",
+    "j_idt341:j_idt342"
+   ],
+   [
+    "AjaxStatus",
+    "widget_j_idt346",
+    "j_idt346"
+   ],
+   [
+    "Button",
+    "widget_j_idt352",
+    "j_idt352"
+   ],
+   [
+    "Dialog",
+    "sessionExp",
+    "j_idt349"
+   ]
+  ],
+  "tabelas": [
+   {
+    "id": "form1:tbl",
+    "linhas": 4,
+    "amostra": [
+     [
+      "",
+      "Nome do Servidor",
+      "Função",
+      "Lotação",
+      "Regime Jurídico",
+      "Admissão",
+      "Rescisão",
+      "Total de Proventos",
+      "Imprimir"
+     ],
+     [
+      "",
+      "Brenda Ogrodoski Mazur",
+      "Estagiário",
+      "SECRETARIA  MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+      "Estagiário",
+      "07/07/2026",
+      "",
+      "R$ 1.613,52",
+      "Imprimir PDF XLS TXT ODT"
+     ],
+     [
+      "",
+      "Fabíola dos Santos",
+      "Estagiário",
+      "SECRETARIA  MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+      "Estagiário",
+      "12/08/2025",
+      "",
+      "R$ 1.613,52",
+      "Imprimir PDF XLS TXT ODT"
+     ],
+     [
+      "",
+      "Mônica Krug de Queiroz",
+      "Estagiário",
+      "SECRETARIA  MUNICIPAL DE SAÚDE/Secretaria - ASPS",
+      "Estagiário",
+      "02/06/2025",
+      "",
+      "R$ 1.613,52",
+      "Imprimir PDF XLS TXT ODT"
+     ]
+    ]
+   }
+  ],
+  "tentativas": [
+   {
+    "botao": "Abrir Pesquisa  Abrir Pesquisa form1:j_idt112:btnPesquisar",
+    "modo": "post",
+    "bytes": 252121,
+    "tabelas": [
+     {
+      "id": "form1:tbl",
+      "linhas": 4,
+      "amostra": [
+       [
+        "",
+        "Nome do Servidor",
+        "Função",
+        "Lotação",
+        "Regime Jurídico",
+        "Admissão",
+        "Rescisão",
+        "Total de Proventos",
+        "Imprimir"
+       ],
+       [
+        "",
+        "Brenda Ogrodoski Mazur",
+        "Estagiário",
+        "SECRETARIA  MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+        "Estagiário",
+        "07/07/2026",
+        "",
+        "R$ 1.613,52",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Fabíola dos Santos",
+        "Estagiário",
+        "SECRETARIA  MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+        "Estagiário",
+        "12/08/2025",
+        "",
+        "R$ 1.613,52",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Mônica Krug de Queiroz",
+        "Estagiário",
+        "SECRETARIA  MUNICIPAL DE SAÚDE/Secretaria - ASPS",
+        "Estagiário",
+        "02/06/2025",
+        "",
+        "R$ 1.613,52",
+        "Imprimir PDF XLS TXT ODT"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "botao": "Abrir Pesquisa  Abrir Pesquisa form1:j_idt112:btnPesquisar",
+    "modo": "ajax",
+    "bytes": 249368,
+    "tabelas": []
+   },
+   {
+    "botao": "Abrir Pesquisa  Abrir Pesquisa form1:j_idt196:btnPesquisar",
+    "modo": "post",
+    "bytes": 252123,
+    "tabelas": [
+     {
+      "id": "form1:tbl",
+      "linhas": 4,
+      "amostra": [
+       [
+        "",
+        "Nome do Servidor",
+        "Função",
+        "Lotação",
+        "Regime Jurídico",
+        "Admissão",
+        "Rescisão",
+        "Total de Proventos",
+        "Imprimir"
+       ],
+       [
+        "",
+        "Brenda Ogrodoski Mazur",
+        "Estagiário",
+        "SECRETARIA  MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+        "Estagiário",
+        "07/07/2026",
+        "",
+        "R$ 1.613,52",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Fabíola dos Santos",
+        "Estagiário",
+        "SECRETARIA  MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+        "Estagiário",
+        "12/08/2025",
+        "",
+        "R$ 1.613,52",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Mônica Krug de Queiroz",
+        "Estagiário",
+        "SECRETARIA  MUNICIPAL DE SAÚDE/Secretaria - ASPS",
+        "Estagiário",
+        "02/06/2025",
+        "",
+        "R$ 1.613,52",
+        "Imprimir PDF XLS TXT ODT"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "botao": "Abrir Pesquisa  Abrir Pesquisa form1:j_idt196:btnPesquisar",
+    "modo": "ajax",
+    "bytes": 249354,
+    "tabelas": []
+   },
+   {
+    "botao": "Pesquisar  Clique para pesquisar form1:btnPesquisar:btnPesquisar",
+    "modo": "post",
+    "bytes": 251617,
+    "tabelas": [
+     {
+      "id": "form1:tbl",
+      "linhas": 4,
+      "amostra": [
+       [
+        "",
+        "Nome do Servidor",
+        "Função",
+        "Lotação",
+        "Regime Jurídico",
+        "Admissão",
+        "Rescisão",
+        "Total de Proventos",
+        "Imprimir"
+       ],
+       [
+        "",
+        "Brenda Ogrodoski Mazur",
+        "Estagiário",
+        "SECRETARIA  MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+        "Estagiário",
+        "07/07/2026",
+        "",
+        "R$ 1.613,52",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Fabíola dos Santos",
+        "Estagiário",
+        "SECRETARIA  MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+        "Estagiário",
+        "12/08/2025",
+        "",
+        "R$ 1.613,52",
+        "Imprimir PDF XLS TXT ODT"
+       ],
+       [
+        "",
+        "Mônica Krug de Queiroz",
+        "Estagiário",
+        "SECRETARIA  MUNICIPAL DE SAÚDE/Secretaria - ASPS",
+        "Estagiário",
+        "02/06/2025",
+        "",
+        "R$ 1.613,52",
+        "Imprimir PDF XLS TXT ODT"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "botao": "Pesquisar  Clique para pesquisar form1:btnPesquisar:btnPesquisar",
+    "modo": "ajax",
+    "bytes": 248879,
+    "tabelas": []
+   }
+  ]
+ }
+}
