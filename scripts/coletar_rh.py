@@ -104,6 +104,32 @@ def valor(t):
     return float(t.replace('.', '').replace(',', '.')) if re.fullmatch(r'-?[\d.]+,\d{2}', t) else None
 
 
+def ler_expansao(frag):
+    """Do detalhe da linha: cabeçalho (cargo/função/classe), proventos por evento e funções gratificadas.
+    Descontos não são lidos."""
+    info = {'cabecalho': '', 'eventos': [], 'fg': []}
+    cab = frag.find(string=re.compile('Informações Detalhadas'))
+    if cab:
+        bloco = cab.find_parent(['td', 'div', 'table'])
+        info['cabecalho'] = mascarar(re.sub(r'\s+', ' ', bloco.get_text(' ', strip=True)))[:600]
+    modo = None
+    for tr in frag.find_all('tr'):
+        c = [re.sub(r'\s+', ' ', td.get_text(' ', strip=True)) for td in tr.find_all(['td', 'th'], recursive=False)]
+        if not c or not any(c):
+            continue
+        if c[:3] == ['Evento', 'Proventos', 'Descontos']:
+            modo = 'eventos'; continue
+        if c[:3] == ['Data Inicial', 'Data Final', 'Descrição']:
+            modo = 'fg'; continue
+        if modo == 'eventos' and len(c) >= 2 and c[0] and not c[0].startswith('Total'):
+            v = valor(c[1])
+            if v is not None:
+                info['eventos'].append([c[0][:60], v])
+        elif modo == 'fg' and not re.search(r'nenhuma', ' '.join(c), re.I):
+            info['fg'].append(c[:4])
+    return info
+
+
 def servidores(pagina, filtros=None, expandir=False, rotulo=''):
     url = f'{BASE}/{pagina}.xhtml'
     html = req(url)
@@ -121,43 +147,31 @@ def servidores(pagina, filtros=None, expandir=False, rotulo=''):
         vazio = s.find(id='form1:tbl')
         log('   sem linhas:', vazio.get_text(' ', strip=True)[:200] if vazio else '')
         return []
-    xml = req(url, ajax_tabela(url, base, 'form1:tbl', 'page', {'form1:tbl_pagination': 'true', 'form1:tbl_first': '0', 'form1:tbl_rows': str(total)}), ajax=True)
-    viewstate(xml, base)
-    rows = linhas_tabela('<table>' + atualizacao(xml, 'form1:tbl') + '</table>')
-    log(f'   linhas recebidas: {len(rows)} de {total}')
-    lista = []
-    for ri, c in rows:
-        if len(c) < 8:
-            continue
-        lista.append({'ri': ri, 'nome': c[1], 'funcao': c[2], 'lotacao': c[3], 'regime': c[4], 'admissao': c[5], 'rescisao': c[6], 'proventos': valor(c[7])})
-    if not expandir:
-        return lista
-    rubricas = collections.Counter()
-    estrutura = None
-    for i, sv in enumerate(lista):
-        xml = req(url, ajax_tabela(url, base, 'form1:tbl', 'rowToggle', {'form1:tbl_rowExpansion': 'true', 'form1:tbl_expandedRowIndex': str(sv['ri'])}), ajax=True, silencioso=True)
+    lista, vistos, rubricas, primeira = [], set(), collections.Counter(), True
+    for first in range(0, total, 10):
+        xml = req(url, ajax_tabela(url, base, 'form1:tbl', 'page', {'form1:tbl_pagination': 'true', 'form1:tbl_first': str(first), 'form1:tbl_rows': '10'}), ajax=True, silencioso=True)
         viewstate(xml, base)
-        frag = BeautifulSoup(atualizacao(xml, 'form1:tbl'), 'html.parser')
-        if estrutura is None:  # só a forma (cabeçalhos e rótulos), sem valores e sem nome
-            estrutura = [[re.sub(r'[\d.,]+', '#', td.get_text(' ', strip=True))[:60] for td in tr.find_all(['th', 'td'])] for tr in frag.find_all('tr')][:60]
-        achados = []
-        for tr in frag.find_all('tr'):
-            c = [td.get_text(' ', strip=True) for td in tr.find_all(['td', 'th'])]
-            if len(c) < 2:
+        rows = linhas_tabela('<table>' + atualizacao(xml, 'form1:tbl') + '</table>')
+        if primeira:
+            log(f'   página first={first}: {len(rows)} linhas, data-ri {[r[0] for r in rows][:3]}...')
+            primeira = False
+        for ri, c in rows:
+            if len(c) < 8 or ri in vistos:
                 continue
-            nums = [valor(x) for x in c]
-            rotulo_r = next((x for x, n in zip(c, nums) if n is None and re.search(r'[A-Za-zÀ-ú]{3}', x)), '')
-            if not rotulo_r:
-                continue
-            rubricas[rotulo_r[:60]] += 1
-            if FG_RE.search(rotulo_r):
-                achados.append({'rubrica': rotulo_r[:80], 'valores': [n for n in nums if n is not None]})
-        sv['fg'] = achados
-        if i % 25 == 0:
-            log(f'   expandidas {i+1}/{len(lista)}')
-        time.sleep(0.3)
-    json.dump(estrutura, open(f'{OUT}/expansao-estrutura.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-    json.dump(rubricas.most_common(), open(f'{OUT}/rubricas.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+            vistos.add(ri)
+            sv = {'ri': ri, 'nome': c[1], 'funcao': c[2], 'lotacao': c[3], 'regime': c[4], 'admissao': c[5], 'rescisao': c[6], 'proventos': valor(c[7])}
+            if expandir:
+                x = req(url, ajax_tabela(url, base, 'form1:tbl', 'rowToggle', {'form1:tbl_rowExpansion': 'true', 'form1:tbl_expandedRowIndex': str(ri)}), ajax=True, silencioso=True)
+                viewstate(x, base)
+                det = ler_expansao(BeautifulSoup(atualizacao(x, 'form1:tbl'), 'html.parser'))
+                sv.update(det)
+                for e in det['eventos']:
+                    rubricas[e[0]] += 1
+                time.sleep(0.2)
+            lista.append(sv)
+        if first % 50 == 0:
+            log(f'   {len(lista)}/{total}')
+    json.dump(rubricas.most_common(), open(f'{OUT}/rubricas-proventos.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
     return lista
 
 
@@ -165,12 +179,6 @@ log('== Relação de Servidores/Remunerações (padrão do portal: mês mais rec
 lst = servidores('remuneracao', expandir=True)
 json.dump(lst, open(f'{OUT}/servidores-recente.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
 log('   regimes:', collections.Counter(s['regime'] for s in lst).most_common())
-log('   com rubrica FG/CC:', sum(1 for s in lst if s.get('fg')))
-
-log('== Funções Gratificadas ==')
-for ano, mes in [(2026, 11), (2026, 10), (2026, 6), (2025, 12)]:
-    f = servidores('remuneracaoFG', {'form1:j_idt185_input': str(mes), 'form1:j_idt190_input': str(ano)}, rotulo=f'{mes}/{ano}')
-    if f:
-        json.dump(f, open(f'{OUT}/fg-{ano}-{mes:02d}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-        break
+log('   com função gratificada:', sum(1 for s in lst if s.get('fg')))
+log('   exemplo de cabeçalho:', lst[0].get('cabecalho') if lst else '')
 log('== fim ==')
