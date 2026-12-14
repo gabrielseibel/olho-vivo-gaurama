@@ -1,26 +1,14 @@
 == Relação de Servidores/Remunerações (padrão do portal: mês mais recente) ==
-  200   269940b 3.0s GET https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml
+  200   269940b 2.8s GET https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml
   remuneracao : paginador = Registros: 1 - 10 / 270 F P 1 2 3 4 5 6 7 8 9 10 N E Exibir:
-  200    27275b 1.8s AJAX https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml
-   linhas recebidas: 10 de 270
-   expandidas 1/10
-   regimes: [('Efetivo', 5), ('Contrato Temporário', 4), ('Sem Enquadramento', 1)]
-   com rubrica FG/CC: 10
-== Funções Gratificadas ==
-  200   238611b 1.6s GET https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoFG.xhtml
-  200   238616b 1.6s POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoFG.xhtml
-  remuneracaoFG 11/2026: paginador = Registros: 0 - 0 / 0 F P N E Exibir: Rows Per Page 10 15 20 
-   sem linhas: Nome do Servidor Função Lotação Regime Jurídico Admissão Rescisão Total de Proventos Imprimir Não foi encontrada Remuneração com os filtros selecionados. Registros: 0 - 0 / 0 F P N E Exibir: Rows Per 
-  200   238595b 1.8s GET https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoFG.xhtml
-  200   238616b 2.1s POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoFG.xhtml
-  remuneracaoFG 10/2026: paginador = Registros: 0 - 0 / 0 F P N E Exibir: Rows Per Page 10 15 20 
-   sem linhas: Nome do Servidor Função Lotação Regime Jurídico Admissão Rescisão Total de Proventos Imprimir Não foi encontrada Remuneração com os filtros selecionados. Registros: 0 - 0 / 0 F P N E Exibir: Rows Per 
-  200   238603b 1.5s GET https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoFG.xhtml
-  200   238616b 2.0s POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoFG.xhtml
-  remuneracaoFG 6/2026: paginador = Registros: 0 - 0 / 0 F P N E Exibir: Rows Per Page 10 15 20 
-   sem linhas: Nome do Servidor Função Lotação Regime Jurídico Admissão Rescisão Total de Proventos Imprimir Não foi encontrada Remuneração com os filtros selecionados. Registros: 0 - 0 / 0 F P N E Exibir: Rows Per 
-  200   238587b 1.9s GET https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoFG.xhtml
-  200   238600b 1.6s POST https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracaoFG.xhtml
-  remuneracaoFG 12/2025: paginador = Registros: 0 - 0 / 0 F P N E Exibir: Rows Per Page 10 15 20 
-   sem linhas: Nome do Servidor Função Lotação Regime Jurídico Admissão Rescisão Total de Proventos Imprimir Não foi encontrada Remuneração com os filtros selecionados. Registros: 0 - 0 / 0 F P N E Exibir: Rows Per 
+   página first=0: 10 linhas, data-ri [0, 1, 2]...
+   10/270
+   60/270
+   110/270
+   160/270
+   210/270
+   260/270
+   regimes: [('Efetivo', 105), ('Contrato Temporário', 102), ('Cargo em Comissão', 33), ('Inativos/Pensionistas', 11), ('Sem Enquadramento', 8), ('Agente Político', 7), ('Estagiário', 3), ('Celetista', 1)]
+   com função gratificada: 0
+   exemplo de cabeçalho: Informações Detalhadas
 == fim ==
