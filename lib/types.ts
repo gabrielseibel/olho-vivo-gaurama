@@ -1,0 +1,155 @@
+// Formato que o frontend consome. Gerado por ingest/export.ts
+// (a partir dos dados oficiais ou dos fixtures de exemplo).
+
+export type Categoria =
+  | 'obras' | 'saude' | 'educacao' | 'eventos'
+  | 'combustivel' | 'diarias' | 'folha' | 'outros';
+
+export type TipoCredor = 'PJ' | 'PF' | 'ORGAO' | 'FOLHA';
+export type StatusGasto = 'reservado' | 'entregue' | 'pago';
+export type Severidade = 'info' | 'atencao';
+export type Regra =
+  | 'sem_licitacao_alto_valor' | 'compras_seguidas' | 'empresa_recente'
+  | 'aditivos_valor' | 'preco_unitario' | 'concentracao';
+
+export interface Gasto {
+  id: string;                 // "2026-1234" (ano-número)
+  ano: number;
+  numero: number;
+  data: string;               // AAAA-MM-DD
+  quemRecebeu: string;
+  documento: string | null;   // CNPJ formatado, CPF mascarado ou null (folha)
+  fornecedorId: number | null;
+  tipoCredor: TipoCredor;
+  descricao: string;          // descrição limpa
+  descricaoOriginal: string;  // como veio do sistema
+  secretaria: string;
+  categoria: Categoria;
+  modalidade: string | null;  // "Pregão Eletrônico", "Dispensa"...
+  semLicitacao: boolean;
+  licitacao: string | null;   // "Pregão Eletrônico nº 4/2026"
+  reservado: number;          // empenhado
+  entregue: number;           // liquidado
+  transferido: number;        // pago
+  status: StatusGasto;
+  fonteRecurso: string;
+  alertas: number[];
+}
+
+export interface Fornecedor {
+  id: number;
+  nome: string;
+  documento: string | null;
+  tipo: TipoCredor;
+  abertura: string | null;    // data de abertura do CNPJ
+  atividade: string | null;   // CNAE principal
+  cidade: string | null;
+  total: number;              // reservado no ano
+  transferido: number;
+  qtd: number;
+  semLicitacao: number;       // valor sem licitação
+  primeira: string;
+  ultima: string;
+  categorias: Categoria[];
+  posicao: number;
+  alertas: number[];
+}
+
+export interface Alerta {
+  id: number;
+  regra: Regra;
+  severidade: Severidade;
+  titulo: string;
+  resumo: string;
+  explicacao: string;
+  valor: number | null;
+  fornecedorId: number | null;
+  gastoIds: string[];
+  data: string;
+}
+
+export interface PrecoCompra {
+  data: string;
+  valor: number;
+  licitacao: string;
+  fornecedor: string | null;
+  acimaDaMediana: number;     // % (positivo = acima)
+}
+
+export interface PrecoItem {
+  item: string;               // "Óleo diesel S10"
+  unidade: string;            // "litro"
+  mediana: number;
+  compras: PrecoCompra[];
+}
+
+export interface Diaria {
+  id: string;
+  data: string;
+  cargo: string;
+  secretaria: string;
+  destino: string;
+  motivo: string;
+  quantidade: number;
+  valor: number;
+}
+
+export interface Aditivo {
+  contrato: string;
+  objeto: string;
+  fornecedorId: number | null;
+  fornecedor: string;
+  valorInicial: number;
+  acrescimos: number;
+  pct: number;
+  qtd: number;
+  alertaId: number | null;
+}
+
+export interface Resumo {
+  ano: number;
+  atualizadoEm: string;
+  ultimoGasto: string;
+  populacao: number;
+  total: number;
+  entregue: number;
+  transferido: number;
+  qtd: number;
+  porHabitante: number;
+  anterior: { ano: number; mesmoPeriodo: number; variacaoPct: number };
+  mes: { mes: number; total: number; anteriorMesmoMes: number };
+  porMes: { mes: number; atual: number; anterior: number }[];
+  porCategoria: { categoria: Categoria; valor: number; pct: number; qtd: number }[];
+  semLicitacao: { valor: number; qtd: number; pct: number };
+}
+
+export interface Radar {
+  diarias: {
+    total: number;
+    qtd: number;
+    porSecretaria: { secretaria: string; valor: number; qtd: number }[];
+    porDestino: { destino: string; valor: number; qtd: number }[];
+    lista: Diaria[];
+  };
+  combustivel: {
+    total: number;
+    porMes: { mes: number; valor: number }[];
+    fornecedores: { fornecedorId: number | null; nome: string; valor: number; pct: number }[];
+  };
+  precos: PrecoItem[];
+  aditivos: Aditivo[];
+  concentracao: { categoria: Categoria; fornecedorId: number; nome: string; pct: number; valor: number }[];
+}
+
+export interface Dataset {
+  geradoEm: string;
+  origem: 'exemplo' | 'oficial';
+  municipio: { nome: string; uf: string; ibge: string; populacao: number; fontePopulacao: string };
+  limitesDispensa: { ano: number; obras: number; compras: number; fonte: string };
+  links: { portal: string; despesas: string; licitacoes: string; dadosAbertos: string; apiEmpenho: string };
+  resumo: Resumo;
+  gastos: Gasto[];
+  fornecedores: Fornecedor[];
+  alertas: Alerta[];
+  radar: Radar;
+}

@@ -1,0 +1,7 @@
+node_modules
+.next
+out
+preview-dist
+ingest/.cache
+.env
+*.tsbuildinfo

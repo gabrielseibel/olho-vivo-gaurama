@@ -1,0 +1,276 @@
+// Bundle normalizado → Dataset que o frontend lê (data/*.json).
+// O mesmo código serve para os dados de exemplo e para o snapshot oficial diário.
+
+import type * as F from '../lib/types';
+import type { Bundle, Licitacao } from './types';
+import { ITENS_COMPARAVEIS } from './categorize';
+import { LINKS, MUNICIPIO, REGRAS, limitesDoAno } from './config';
+import { formatarDocumento, modalidadeCidada } from './normalize';
+import { mediana } from './rules';
+
+const r2 = (n: number) => Math.round(n * 100) / 100;
+const r1 = (n: number) => Math.round(n * 10) / 10;
+const mesDe = (iso: string) => Number(iso.slice(5, 7));
+const rotulo = (l: Licitacao) => `${modalidadeCidada(l.modalidade) ?? l.modalidade} nº ${l.numeroModalidade ?? l.numero}/${l.ano}`;
+
+export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; hoje: string; idsFornecedor?: Map<string, number> }): F.Dataset {
+  const ano = b.ano;
+  const emps = b.empenhos.filter((e) => e.ano === ano && e.dataEmpenho).sort((a, c) =>
+    c.dataEmpenho!.localeCompare(a.dataEmpenho!) || c.numero - a.numero);
+  const licPorKey = new Map(b.licitacoes.map((l) => [l.key, l]));
+  const fornPorDoc = new Map(b.fornecedores.map((f) => [f.cpfCnpj, f]));
+
+  // ---- fornecedores: ids públicos (no banco = fornecedores.id) ----
+  const totais = new Map<string, number>();
+  for (const e of emps) if (e.cpfCnpj) totais.set(e.cpfCnpj, (totais.get(e.cpfCnpj) ?? 0) + e.valorEmpenhado);
+  const ids = opts.idsFornecedor ?? new Map(
+    [...b.fornecedores].sort((a, c) => (totais.get(c.cpfCnpj) ?? 0) - (totais.get(a.cpfCnpj) ?? 0) || a.cpfCnpj.localeCompare(c.cpfCnpj))
+      .map((f, i) => [f.cpfCnpj, i + 1]),
+  );
+  const idDe = (doc: string | null) => (doc ? ids.get(doc) ?? null : null);
+
+  // ---- alertas ----
+  const alertas: F.Alerta[] = b.alertas.map((a, i) => ({
+    id: i + 1,
+    regra: a.regra,
+    severidade: a.severidade,
+    titulo: a.titulo,
+    resumo: a.resumo,
+    explicacao: a.explicacao,
+    valor: a.valorReferencia,
+    fornecedorId: idDe(a.cpfCnpj),
+    gastoIds: a.empenhoKeys,
+    data: a.data,
+  }));
+  const alertasPorGasto = new Map<string, number[]>();
+  for (const a of alertas) for (const g of a.gastoIds) alertasPorGasto.set(g, [...(alertasPorGasto.get(g) ?? []), a.id]);
+
+  // ---- gastos ----
+  const gastos: F.Gasto[] = emps.map((e) => {
+    const l = e.licitacaoKey ? licPorKey.get(e.licitacaoKey) : undefined;
+    const status: F.StatusGasto = e.valorPago > 0 && e.valorPago >= e.valorEmpenhado ? 'pago' : e.valorLiquidado > 0 ? 'entregue' : 'reservado';
+    return {
+      id: e.key,
+      ano: e.ano,
+      numero: e.numero,
+      data: e.dataEmpenho!,
+      quemRecebeu: e.credorNome,
+      documento: formatarDocumento(e.cpfCnpj, e.tipoCredor),
+      fornecedorId: e.tipoCredor === 'FOLHA' ? null : idDe(e.cpfCnpj),
+      tipoCredor: e.tipoCredor,
+      descricao: e.descricao,
+      descricaoOriginal: e.descricaoOriginal,
+      secretaria: e.secretaria ?? 'Não informada',
+      categoria: e.categoria,
+      modalidade: modalidadeCidada(e.modalidade),
+      semLicitacao: e.semLicitacao,
+      licitacao: l ? rotulo(l) : null,
+      reservado: e.valorEmpenhado,
+      entregue: e.valorLiquidado,
+      transferido: e.valorPago,
+      status,
+      fonteRecurso: e.fonteRecurso ?? '',
+      alertas: alertasPorGasto.get(e.key) ?? [],
+    };
+  });
+
+  // ---- fornecedores (ranking) ----
+  const porForn = new Map<string, F.Gasto[]>();
+  for (const g of gastos) {
+    if (g.tipoCredor === 'FOLHA' || g.categoria === 'diarias') continue;
+    const doc = emps.find((e) => e.key === g.id)!.cpfCnpj!;
+    porForn.set(doc, [...(porForn.get(doc) ?? []), g]);
+  }
+  const fornecedores: F.Fornecedor[] = [...porForn.entries()]
+    .map(([doc, gs]) => {
+      const f = fornPorDoc.get(doc)!;
+      const id = idDe(doc)!;
+      return {
+        id,
+        nome: f.nome,
+        documento: formatarDocumento(doc, f.tipo),
+        tipo: f.tipo,
+        abertura: f.dataAbertura,
+        atividade: f.cnae,
+        cidade: f.municipio ? `${f.municipio}${f.uf ? `/${f.uf}` : ''}` : null,
+        total: r2(gs.reduce((s, g) => s + g.reservado, 0)),
+        transferido: r2(gs.reduce((s, g) => s + g.transferido, 0)),
+        qtd: gs.length,
+        semLicitacao: r2(gs.filter((g) => g.semLicitacao).reduce((s, g) => s + g.reservado, 0)),
+        primeira: gs.map((g) => g.data).sort()[0],
+        ultima: gs.map((g) => g.data).sort().pop()!,
+        categorias: [...new Set(gs.map((g) => g.categoria))],
+        posicao: 0,
+        alertas: alertas.filter((a) => a.fornecedorId === id).map((a) => a.id),
+      };
+    })
+    .sort((a, c) => c.total - a.total)
+    .map((f, i) => ({ ...f, posicao: i + 1 }));
+
+  // ---- resumo ----
+  const total = gastos.reduce((s, g) => s + g.reservado, 0);
+  const ultimoGasto = gastos[0]?.data ?? opts.hoje;
+  const mesAtual = mesDe(ultimoGasto);
+  const diaAtual = Number(ultimoGasto.slice(8, 10));
+  const porMesAtual = Array.from({ length: 12 }, (_, i) => gastos.filter((g) => mesDe(g.data) === i + 1).reduce((s, g) => s + g.reservado, 0));
+  const anterior = b.historicoAnterior;
+  const antMes = (m: number) => anterior.find((h) => h.mes === m)?.valor ?? 0;
+  // mesmo período do ano anterior: meses fechados + fração do mês corrente
+  const diasNoMes = new Date(ano, mesAtual, 0).getDate();
+  const mesmoPeriodo = Array.from({ length: mesAtual - 1 }, (_, i) => antMes(i + 1)).reduce((a, c) => a + c, 0) + antMes(mesAtual) * (diaAtual / diasNoMes);
+  const cats = new Map<F.Categoria, { valor: number; qtd: number }>();
+  for (const g of gastos) {
+    const c = cats.get(g.categoria) ?? { valor: 0, qtd: 0 };
+    c.valor += g.reservado;
+    c.qtd++;
+    cats.set(g.categoria, c);
+  }
+  const semLic = gastos.filter((g) => g.semLicitacao);
+  const semLicValor = semLic.reduce((s, g) => s + g.reservado, 0);
+  const comprasLicitaveis = gastos.filter((g) => g.tipoCredor === 'PJ' || g.tipoCredor === 'PF').filter((g) => g.categoria !== 'diarias');
+  const resumo: F.Resumo = {
+    ano,
+    atualizadoEm: opts.hoje,
+    ultimoGasto,
+    populacao: MUNICIPIO.populacao,
+    total: r2(total),
+    entregue: r2(gastos.reduce((s, g) => s + g.entregue, 0)),
+    transferido: r2(gastos.reduce((s, g) => s + g.transferido, 0)),
+    qtd: gastos.length,
+    porHabitante: r2(total / MUNICIPIO.populacao),
+    anterior: { ano: ano - 1, mesmoPeriodo: r2(mesmoPeriodo), variacaoPct: mesmoPeriodo ? r1((100 * (total - mesmoPeriodo)) / mesmoPeriodo) : 0 },
+    mes: { mes: mesAtual, total: r2(porMesAtual[mesAtual - 1]), anteriorMesmoMes: r2(antMes(mesAtual) * (diaAtual / diasNoMes)) },
+    porMes: porMesAtual.map((v, i) => ({ mes: i + 1, atual: r2(v), anterior: r2(antMes(i + 1)) })).filter((m) => m.mes <= mesAtual),
+    porCategoria: [...cats.entries()]
+      .map(([categoria, c]) => ({ categoria, valor: r2(c.valor), qtd: c.qtd, pct: r1((100 * c.valor) / total) }))
+      .sort((a, c) => c.valor - a.valor),
+    semLicitacao: {
+      valor: r2(semLicValor),
+      qtd: semLic.length,
+      pct: r1((100 * semLicValor) / Math.max(1, comprasLicitaveis.reduce((s, g) => s + g.reservado, 0))),
+    },
+  };
+
+  // ---- radar: diárias ----
+  const diarias = b.diarias.filter((d) => d.ano === ano).sort((a, c) => c.dataSaida.localeCompare(a.dataSaida));
+  const agrupa = <K extends string>(lista: typeof diarias, k: (d: (typeof diarias)[number]) => K) => {
+    const m = new Map<K, { valor: number; qtd: number }>();
+    for (const d of lista) {
+      const x = m.get(k(d)) ?? { valor: 0, qtd: 0 };
+      x.valor += d.valorTotal;
+      x.qtd++;
+      m.set(k(d), x);
+    }
+    return [...m.entries()].map(([key, v]) => ({ key, valor: r2(v.valor), qtd: v.qtd })).sort((a, c) => c.valor - a.valor);
+  };
+
+  // ---- radar: combustível ----
+  const comb = gastos.filter((g) => g.categoria === 'combustivel');
+  const combTotal = comb.reduce((s, g) => s + g.reservado, 0);
+  const combForn = new Map<string, { id: number | null; valor: number }>();
+  for (const g of comb) {
+    const x = combForn.get(g.quemRecebeu) ?? { id: g.fornecedorId, valor: 0 };
+    x.valor += g.reservado;
+    combForn.set(g.quemRecebeu, x);
+  }
+
+  // ---- radar: preços unitários ----
+  const precos: F.PrecoItem[] = [];
+  for (const item of ITENS_COMPARAVEIS) {
+    const compras = b.licitacoes.flatMap((l) =>
+      l.itens.filter((i) => i.itemNormalizado === item.chave && (i.valorUnitario ?? 0) > 0).map((i) => ({ l, i })));
+    if (!compras.length) continue;
+    const med = mediana(compras.map((c) => c.i.valorUnitario!));
+    precos.push({
+      item: item.nome,
+      unidade: item.unidade,
+      mediana: r2(med),
+      compras: compras
+        .map(({ l, i }) => {
+          const e = emps.find((x) => x.licitacaoKey === l.key);
+          return {
+            data: l.homologacao ?? l.abertura ?? `${l.ano}-01-01`,
+            valor: r2(i.valorUnitario!),
+            licitacao: rotulo(l),
+            fornecedor: e?.credorNome ?? null,
+            acimaDaMediana: r1((100 * (i.valorUnitario! - med)) / med),
+          };
+        })
+        .sort((a, c) => a.data.localeCompare(c.data)),
+    });
+  }
+
+  // ---- radar: aditivos ----
+  const aditivos: F.Aditivo[] = b.contratos
+    .map((c) => {
+      const deValor = c.aditivos.filter((a) => (a.tipo === 'valor' || a.tipo === 'valor_prazo') && a.valor > 0);
+      const acrescimos = deValor.reduce((s, a) => s + a.valor, 0);
+      const al = b.alertas.findIndex((a) => a.contratoKey === c.key);
+      return {
+        contrato: `Contrato nº ${c.numero}`,
+        objeto: c.objeto,
+        fornecedorId: idDe(c.cpfCnpj),
+        fornecedor: fornPorDoc.get(c.cpfCnpj)?.nome ?? 'Não informado',
+        valorInicial: c.valorInicial,
+        acrescimos: r2(acrescimos),
+        pct: r1((100 * acrescimos) / c.valorInicial),
+        qtd: c.aditivos.length,
+        alertaId: al >= 0 ? al + 1 : null,
+      };
+    })
+    .filter((a) => a.qtd > 0)
+    .sort((a, c) => c.pct - a.pct);
+
+  // ---- radar: concentração (todas as categorias, para o gráfico) ----
+  const concentracao: F.Radar['concentracao'] = [];
+  for (const [cat] of cats) {
+    if (cat === 'folha' || cat === 'diarias') continue;
+    const doCat = gastos.filter((g) => g.categoria === cat && g.fornecedorId);
+    const tot = doCat.reduce((s, g) => s + g.reservado, 0);
+    if (!tot) continue;
+    const m = new Map<number, { nome: string; valor: number }>();
+    for (const g of doCat) {
+      const x = m.get(g.fornecedorId!) ?? { nome: g.quemRecebeu, valor: 0 };
+      x.valor += g.reservado;
+      m.set(g.fornecedorId!, x);
+    }
+    const [fid, top] = [...m.entries()].sort((a, c) => c[1].valor - a[1].valor)[0];
+    concentracao.push({ categoria: cat, fornecedorId: fid, nome: top.nome, pct: r1((100 * top.valor) / tot), valor: r2(top.valor) });
+  }
+  concentracao.sort((a, c) => c.pct - a.pct);
+
+  const lim = limitesDoAno(ano);
+  return {
+    geradoEm: opts.hoje,
+    origem: opts.origem,
+    municipio: { nome: MUNICIPIO.nome, uf: MUNICIPIO.uf, ibge: MUNICIPIO.ibge, populacao: MUNICIPIO.populacao, fontePopulacao: MUNICIPIO.fontePopulacao },
+    limitesDispensa: { ano: lim.ano, obras: lim.obras, compras: lim.compras, fonte: lim.fonte },
+    links: LINKS,
+    resumo,
+    gastos,
+    fornecedores,
+    alertas,
+    radar: {
+      diarias: {
+        total: r2(diarias.reduce((s, d) => s + d.valorTotal, 0)),
+        qtd: diarias.length,
+        porSecretaria: agrupa(diarias, (d) => d.secretaria).map(({ key, ...v }) => ({ secretaria: key, ...v })),
+        porDestino: agrupa(diarias, (d) => d.destino).map(({ key, ...v }) => ({ destino: key, ...v })),
+        lista: diarias.slice(0, 60).map((d) => ({
+          id: d.chave, data: d.dataSaida, cargo: d.cargo, secretaria: d.secretaria, destino: d.destino,
+          motivo: d.motivo, quantidade: d.quantidade, valor: d.valorTotal,
+        })),
+      },
+      combustivel: {
+        total: r2(combTotal),
+        porMes: Array.from({ length: mesAtual }, (_, i) => ({ mes: i + 1, valor: r2(comb.filter((g) => mesDe(g.data) === i + 1).reduce((s, g) => s + g.reservado, 0)) })),
+        fornecedores: [...combForn.entries()]
+          .map(([nome, x]) => ({ fornecedorId: x.id, nome, valor: r2(x.valor), pct: r1((100 * x.valor) / combTotal) }))
+          .sort((a, c) => c.valor - a.valor),
+      },
+      precos,
+      aditivos,
+      concentracao: concentracao.filter((c) => c.pct >= 0 && REGRAS.concentracao.minPct > 0),
+    },
+  };
+}
