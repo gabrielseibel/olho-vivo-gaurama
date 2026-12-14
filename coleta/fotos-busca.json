@@ -49,7 +49,11 @@
 },
 {
 "id": "prego",
-"busca": "nails"
+"busca": "nails",
+"categorias": [
+"Category:Nails (fasteners)",
+"Category:Wire nails"
+]
 },
 {
 "id": "broca",
@@ -81,7 +85,11 @@
 },
 {
 "id": "solvente",
-"busca": "turpentine"
+"busca": "turpentine",
+"categorias": [
+"Category:Turpentine",
+"Category:Paint thinners"
+]
 },
 {
 "id": "fita",
@@ -137,11 +145,19 @@
 },
 {
 "id": "combustivel",
-"busca": "fuel nozzle"
+"busca": "fuel nozzle",
+"categorias": [
+"Category:Fuel nozzles",
+"Category:Fuel dispensers"
+]
 },
 {
 "id": "arla",
-"busca": "diesel exhaust fluid"
+"busca": "diesel exhaust fluid",
+"categorias": [
+"Category:AdBlue",
+"Category:Diesel exhaust fluid"
+]
 },
 {
 "id": "pneu",
@@ -153,7 +169,11 @@
 },
 {
 "id": "lona",
-"busca": "tarpaulin"
+"busca": "tarpaulin",
+"categorias": [
+"Category:Tarpaulins",
+"Category:Blue tarpaulins"
+]
 },
 {
 "id": "cimento",
@@ -173,15 +193,27 @@
 },
 {
 "id": "asfalto",
-"busca": "asphalt paving"
+"busca": "asphalt paving",
+"categorias": [
+"Category:Asphalt paving",
+"Category:Road paving"
+]
 },
 {
 "id": "madeira",
-"busca": "lumber"
+"busca": "lumber",
+"categorias": [
+"Category:Lumber",
+"Category:Stacks of lumber"
+]
 },
 {
 "id": "porta",
-"busca": "wooden door"
+"busca": "wooden door",
+"categorias": [
+"Category:Wooden doors",
+"Category:Interior doors"
+]
 },
 {
 "id": "fechadura",
@@ -205,7 +237,11 @@
 },
 {
 "id": "uniforme",
-"busca": "t-shirts"
+"busca": "t-shirts",
+"categorias": [
+"Category:T-shirts",
+"Category:Association football kits"
+]
 },
 {
 "id": "bola",
@@ -213,7 +249,11 @@
 },
 {
 "id": "cadeira",
-"busca": "office chair"
+"busca": "office chair",
+"categorias": [
+"Category:Office chairs",
+"Category:Swivel chairs"
+]
 },
 {
 "id": "toalha",
@@ -285,7 +325,11 @@
 },
 {
 "id": "corda",
-"busca": "rope"
+"busca": "rope",
+"categorias": [
+"Category:Ropes",
+"Category:Coiled ropes"
+]
 },
 {
 "id": "extintor",
@@ -357,6 +401,10 @@
 },
 {
 "id": "semente",
-"busca": "seeds"
+"busca": "seeds",
+"categorias": [
+"Category:Seeds",
+"Category:Oat seeds"
+]
 }
 ]

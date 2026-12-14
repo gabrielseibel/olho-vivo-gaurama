@@ -37,14 +37,26 @@ for c in json.load(open('coleta/fotos-busca.json')):
     q = {'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': c['busca'] + ' filetype:bitmap', 'gsrnamespace': '6',
          'gsrlimit': '20', 'prop': 'imageinfo', 'iiprop': 'url|size|mime|extmetadata', 'iiurlwidth': '330',
          'iiextmetadatafilter': 'LicenseShortName|Artist|LicenseUrl'}
-    for tentativa in range(6):
+    if c.get('categorias'):  # lista de categorias do Commons: não usa o buscador (que às vezes recusa por excesso de acesso)
+        paginas = []
+        for cat in c['categorias']:
+            qc = {k: v for k, v in q.items() if not k.startswith('gsr')}
+            qc.update({'generator': 'categorymembers', 'gcmtitle': cat, 'gcmtype': 'file', 'gcmlimit': '40'})
+            bc = get(API + '?' + urllib.parse.urlencode(qc))
+            ps = list((json.loads(bc) if bc else {}).get('query', {}).get('pages', {}).values())
+            print(f'  {c["id"]}: {cat} -> {len(ps)} arquivos', flush=True)
+            paginas += ps
+            time.sleep(2)
+        c = dict(c, busca=c['busca'] + ' | ' + ' '.join(c['categorias']))
+    for tentativa in range(0 if c.get('categorias') else 6):
         b = get(API + '?' + urllib.parse.urlencode(q))
         if not (b and b'too-busy' in b[:300]):
             break
         print('  busca ocupada; esperando', 20 * (tentativa + 1), 's', flush=True)
         time.sleep(20 * (tentativa + 1))
-    print(f'  {c["id"]}: {len((json.loads(b) if b else {}).get("query", {}).get("pages", {}))} resultados brutos', flush=True)
-    paginas = sorted((json.loads(b) if b else {}).get('query', {}).get('pages', {}).values(), key=lambda p: p.get('index', 99))
+    if not c.get('categorias'):
+        print(f'  {c["id"]}: {len((json.loads(b) if b else {}).get("query", {}).get("pages", {}))} resultados brutos', flush=True)
+        paginas = sorted((json.loads(b) if b else {}).get('query', {}).get('pages', {}).values(), key=lambda p: p.get('index', 99))
     lista = []
     for p in paginas:
         ii = (p.get('imageinfo') or [{}])[0]
@@ -61,7 +73,7 @@ for c in json.load(open('coleta/fotos-busca.json')):
         lista.append({'n': n, 'titulo': p['title'], 'autor': limpo(meta.get('Artist', {}).get('value')), 'licenca': lic,
                       'licencaUrl': meta.get('LicenseUrl', {}).get('value', ''), 'pagina': ii.get('descriptionurl'), 'thumb': ii['thumburl']})
         time.sleep(8)
-        if len(lista) == 6:
+        if len(lista) == (12 if 'categorias' in c else 6):
             break
     for v in os.listdir(OUT):  # tira fotos antigas desta categoria que sobraram
         m = re.match(re.escape(c['id']) + r'__(\d+)\.jpg$', v)
