@@ -133,6 +133,8 @@ export interface Resumo {
   porMes: { mes: number; atual: number; anterior: number }[];
   porCategoria: { categoria: Categoria; valor: number; pct: number; qtd: number }[];
   semLicitacao: { valor: number; qtd: number; pct: number };
+  /** só nos dados de um mês (public/dados/<ano>/<mm>/): o mês escolhido e se ele já terminou */
+  periodo?: { mes: number; fechado: boolean } | null;
 }
 
 export interface Radar {
@@ -163,11 +165,13 @@ export interface Qualidade {
   pagamentos: boolean;               // há liquidação/pagamento (TCE-RS)
   secretarias: boolean;
   modalidades: 'completas' | 'parciais';
+  /** explicação das datas quando aproximadas (substitui o texto padrão) */
+  notaDatas?: string;
   fontes: string[];
 }
 
 // ---- servidores e salários (Portal da Transparência: Relação de Servidores/Remunerações) ----
-export type Vinculo = 'concursado' | 'contratado' | 'cc' | 'politico' | 'outro';
+export type Vinculo = 'concursado' | 'contratado' | 'cc' | 'politico' | 'outro' | 'aposentado';
 export type ParteSalario = 'salario' | 'adicionais' | 'extras' | 'gratificacoes' | 'outros';
 
 export interface VinculoServidor {
@@ -182,6 +186,8 @@ export interface VinculoServidor {
   bruto: number;
   partes: Partial<Record<ParteSalario, number>>;
   fg: string[];               // nomes das funções gratificadas/gratificações recebidas
+  /** descontos legais do mês (previdência e imposto de renda), quando a fonte publica; null = não publicado */
+  descontos?: number | null;
 }
 
 export interface Servidor {
@@ -192,6 +198,7 @@ export interface Servidor {
   vinculos: VinculoServidor[];
 }
 
+/** Folha publicada. `nota`: como os dados foram lidos, quando a fonte não diz tudo (ex.: PDF sem o vínculo). */
 export interface FolhaOrgao {
   referencia: string;         // "2026-11"
   servidores: Servidor[];
@@ -202,6 +209,8 @@ export interface FolhaOrgao {
 export interface Pessoal extends FolhaOrgao {
   coletadoEm: string;
   fonte: string;
+  /** como os dados foram lidos, quando a fonte não diz tudo (ex.: folha em PDF sem o vínculo) */
+  nota?: string | null;
   camara?: FolhaOrgao | null;
 }
 
@@ -223,7 +232,7 @@ export interface Dataset {
   qualidade: Qualidade;
   municipio: { nome: string; uf: string; ibge: string; populacao: number; fontePopulacao: string };
   limitesDispensa: { ano: number; obras: number; compras: number; fonte: string };
-  links: { portal: string; despesas: string; licitacoes: string; dadosAbertos: string; apiEmpenho: string; servidores?: string };
+  links: { portal: string; despesas: string; licitacoes: string; dadosAbertos: string; apiEmpenho: string; servidores?: string; servidoresCamara?: string };
   resumo: Resumo;
   gastos: Gasto[];
   fornecedores: Fornecedor[];
@@ -250,5 +259,7 @@ export interface InfoAno {
   geradoEm: string | null;    // ISO com hora, quando houver
   ultimoGasto: string;        // data do gasto mais recente nos dados
   completo: boolean;          // ano já encerrado
+  /** meses com dados próprios (public/dados/<ano>/<mm>/), em ordem */
+  meses?: number[];
 }
 export interface Anos { padrao: number; anos: InfoAno[] }

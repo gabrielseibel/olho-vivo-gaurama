@@ -1,0 +1,58 @@
+name: Folha de cada mês
+
+# Seletor de mês do site: a folha de pagamento de cada mês (Prefeitura e Câmara), lida aos poucos no portal
+# (uns 7 minutos por mês). Grava ingest/cache/folha/<ano>-<mm>.json; a publicação diária usa o que já houver.
+on:
+  schedule:
+    - cron: '37 */3 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: folhas-mensais
+  cancel-in-progress: false
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    if: vars.SINCRONIZAR != 'false'
+    steps:
+      - uses: actions/checkout@v4
+      - name: Folhas que faltam
+        run: |
+          pip install -q beautifulsoup4
+          mkdir -p ingest/cache/folha
+          INICIO=$(date +%s)
+          ATUAL=$(TZ=America/Sao_Paulo date +%Y); MES=$(TZ=America/Sao_Paulo date +%-m)
+          LISTA="${{ vars.ANOS_ANTERIORES }}"; [ -z "$LISTA" ] && LISTA="$((ATUAL-1)) $((ATUAL-2))"
+          FEITOS=0
+          for ANO in $ATUAL $LISTA; do
+            ULT=12; [ "$ANO" = "$ATUAL" ] && ULT=$((MES-1))
+            for M in $(seq $ULT -1 1); do
+              REF=$ANO-$(printf %02d $M); ARQ=ingest/cache/folha/$REF.json
+              if [ -f $ARQ ]; then
+                # mês sem folha publicada: só tenta de novo se for um dos dois últimos meses
+                grep -q '"semFolha"' $ARQ && [ "$ANO" = "$ATUAL" ] && [ $M -ge $((MES-2)) ] || continue
+              fi
+              if [ $(( $(date +%s) - INICIO )) -gt 2400 ]; then echo "Limite de tempo: o resto fica para a próxima rodada."; break 2; fi
+              echo "::group::$REF"
+              python3 -u scripts/servidores.py --ano $ANO --mes $M --saida $ARQ --forcar || true
+              # o portal devolve outro mês quando aquele não tem folha: fica um marcador, para não tentar de novo
+              if [ -f $ARQ ]; then
+                python3 -c "import json,sys;a,r=sys.argv[1:];d=json.load(open(a));(d.get('referencia')!=r) and (json.dump({'referencia':r,'pessoas':[],'semFolha':True},open(a,'w')),print(r+': sem folha publicada'))" $ARQ $REF
+              fi
+              echo "::endgroup::"
+              FEITOS=$((FEITOS+1))
+            done
+          done
+          echo "Meses lidos agora: $FEITOS"
+      - name: Guardar
+        run: |
+          git config user.name "olho-vivo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ingest/cache/folha
+          git commit -qm "folha: meses $(TZ=America/Sao_Paulo date '+%F %H:%M')" || exit 0
+          for i in 1 2 3; do git pull --rebase -X theirs -q origin main && git push -q origin HEAD:main && break; sleep 5; done

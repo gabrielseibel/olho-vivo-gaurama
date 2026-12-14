@@ -7,7 +7,7 @@
 // Sem o CSV do TCE-RS, o app funciona só com a API da prefeitura: datas estimadas pela numeração,
 // sem andamento do pagamento. Variáveis: veja .env.example
 
-import { mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import pg from 'pg';
 import { DB, MUNICIPIO, SYS523 } from './config';
 import { consultarEmpenhos, consultarLicitacoes } from './sources/sys523';
@@ -15,7 +15,7 @@ import { baixarEmpenhosTce } from './sources/tce-rs';
 import { enriquecerCnpjs } from './sources/cnpj';
 import { lerArquivoOpcional, lerContratosJson, lerDiariasCsv } from './sources/portal';
 import { montarBundle } from './merge';
-import { gravarArquivos, paraDataset } from './export';
+import { gravarArquivos, idsDosFornecedores, mesesComGastos, paraDataset } from './export';
 import { lerPessoal } from './pessoal';
 import { gravarAnos } from './anos';
 import { gravarBundle } from './load';
@@ -112,7 +112,8 @@ async function main() {
     console.log('    (sem DATABASE_URL: pulando o banco)');
   }
 
-  const ds = paraDataset(bundle, { origem: 'oficial', hoje, idsFornecedor });
+  const ids = idsFornecedor ?? idsDosFornecedores(bundle);
+  const ds = paraDataset(bundle, { origem: 'oficial', hoje, idsFornecedor: ids });
   ds.geradoEm = geradoEm;
   ds.pessoal = lerPessoal(arquivoFolha);
   console.log(ds.pessoal ? `    servidores: ${ds.pessoal.servidores.length} pessoas (folha ${ds.pessoal.referencia})` : '    servidores: sem dados (rode scripts/servidores.py)');
@@ -122,9 +123,39 @@ async function main() {
     process.exit(2);
   }
   const tamanhos = gravarArquivos(ds, saida);
+
+  // Um conjunto de arquivos por mês (seletor de mês do cabeçalho): public/dados/<ano>/<mm>/
+  const meses = mesesComGastos(bundle);
+  for (const n of existsSync(saida) ? readdirSync(saida) : []) {
+    if (/^\d{2}$/.test(n) && !meses.includes(Number(n))) rmSync(`${saida}/${n}`, { recursive: true, force: true });
+  }
+  for (const m of meses) {
+    const dm = paraDataset(bundle, { origem: 'oficial', hoje, idsFornecedor: ids, mes: m });
+    dm.geradoEm = geradoEm;
+    dm.pessoal = folhaDoMes(ano, m);
+    gravarArquivos(dm, `${saida}/${String(m).padStart(2, '0')}`);
+  }
+  console.log(`    meses: ${meses.length}; com folha: ${meses.filter((m) => existsSync(`${saida}/${String(m).padStart(2, '0')}/pessoal.json`) && readFileSync(`${saida}/${String(m).padStart(2, '0')}/pessoal.json`, 'utf8') !== 'null').map((m) => String(m).padStart(2, '0')).join(' ') || 'nenhum'}`);
   const anos = gravarAnos();
   console.log(`✔ ${saida} (${tamanhos}); anos no site: ${anos.anos.map((a) => a.ano).join(', ')}`);
   console.log(`✔ ${saida}: ${ds.gastos.length} gastos, ${ds.alertas.length} alertas, em ${((Date.now() - t0) / 1000).toFixed(0)} s`);
+}
+
+/**
+ * Folha de um mês: ingest/cache/folha/<ano>-<mm>.json (scripts/servidores.py --ano --mes), ou o arquivo do ano
+ * (servidores.json / servidores-<ano>.json) quando ele for daquele mês. Só vale se o portal devolveu o mês pedido.
+ */
+function folhaDoMes(a: number, m: number) {
+  const ref = `${a}-${String(m).padStart(2, '0')}`;
+  for (const arq of [`ingest/cache/folha/${ref}.json`, 'ingest/cache/servidores.json', `ingest/cache/servidores-${a}.json`]) {
+    if (!existsSync(arq)) continue;
+    try {
+      if ((JSON.parse(readFileSync(arq, 'utf8')) as { referencia?: string }).referencia !== ref) continue;
+    } catch { continue; }
+    const p = lerPessoal(arq);
+    if (p) return p;
+  }
+  return null;
 }
 
 main().catch((e) => {
