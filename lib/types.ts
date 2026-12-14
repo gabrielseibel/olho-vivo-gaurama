@@ -217,6 +217,8 @@ export interface DadosCompras { compras: Record<string, Compra>; fotos: Record<s
 
 export interface Dataset {
   geradoEm: string;
+  /** até quando vão os dados na fonte (ex.: "Base de dados atualizada até" do portal) */
+  dadosAte?: string | null;
   origem: 'exemplo' | 'oficial';
   qualidade: Qualidade;
   municipio: { nome: string; uf: string; ibge: string; populacao: number; fontePopulacao: string };

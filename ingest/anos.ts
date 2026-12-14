@@ -18,7 +18,7 @@ export function listarAnos(dir = 'public/dados'): Anos {
       ano: Number(nome),
       atualizadoEm,
       geradoEm: r.geradoEm && r.geradoEm.includes('T') ? r.geradoEm : null,
-      ultimoGasto: r.resumo.ultimoGasto,
+      ultimoGasto: r.dadosAte ?? r.resumo.ultimoGasto,
       completo: Number(nome) < Number(atualizadoEm.slice(0, 4)),
     });
   }

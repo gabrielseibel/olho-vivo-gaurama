@@ -39,7 +39,7 @@ export function quandoAtualizou(ds: Pick<Dataset, 'geradoEm' | 'resumo'>) {
  * Seletor de ano + data dos dados, logo abaixo do nome do site. Trocar o ano abre a mesma aba
  * com os dados daquele ano (cada ano tem as suas páginas: /2025/gastos/…).
  */
-function FaixaDoAno({ aba, params, ds }: { aba: Aba; params?: Params; ds: Pick<Dataset, 'geradoEm' | 'resumo'> }) {
+function FaixaDoAno({ aba, params, ds }: { aba: Aba; params?: Params; ds: Pick<Dataset, 'geradoEm' | 'resumo' | 'dadosAte'> }) {
   const { ano: anoNav, anos, irAno } = useNav();
   const ano = anoNav ?? ds.resumo.ano;
   const [carregando, setCarregando] = useState<number | null>(null);
@@ -65,7 +65,7 @@ function FaixaDoAno({ aba, params, ds }: { aba: Aba; params?: Params; ds: Pick<D
       <p className="min-w-0 text-[12.5px] leading-snug text-suave" aria-live="polite">
         {carregando ? <>Carregando os dados de <b className="text-tinta">{carregando}</b>…</> : (
           <>
-            <span className="block">{completo ? <>Ano completo, de janeiro a dezembro</> : <>Dados até <b className="num font-semibold text-tinta">{dataCurta(ds.resumo.ultimoGasto)}</b></>}</span>
+            <span className="block">{completo ? <>Ano completo, de janeiro a dezembro</> : <>Dados até <b className="num font-semibold text-tinta">{dataCurta(ds.dadosAte ?? ds.resumo.ultimoGasto)}</b></>}</span>
             <span className="block">Atualizado em <b className="num whitespace-nowrap font-semibold text-tinta">{quandoAtualizou(ds)}</b></span>
           </>
         )}
@@ -74,7 +74,7 @@ function FaixaDoAno({ aba, params, ds }: { aba: Aba; params?: Params; ds: Pick<D
   );
 }
 
-export function Shell({ aba, ds, params, children }: { aba: Aba; ds: Pick<Dataset, 'origem' | 'municipio' | 'resumo' | 'geradoEm'>; params?: Params; children: ReactNode }) {
+export function Shell({ aba, ds, params, children }: { aba: Aba; ds: Pick<Dataset, 'origem' | 'municipio' | 'resumo' | 'geradoEm' | 'dadosAte'>; params?: Params; children: ReactNode }) {
   const { Link } = useNav();
   const [glossario, setGlossario] = useState(false);
   return (
