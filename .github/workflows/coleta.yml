@@ -3,7 +3,7 @@ name: Coletar dados brutos oficiais
 on:
   push:
     branches: [coleta]
-    paths: [scripts/coletar_brutos.py, .github/workflows/coleta.yml]
+    paths: [scripts/coletar_rh.py, .github/workflows/coleta.yml]
   workflow_dispatch:
 
 permissions:
@@ -19,10 +19,12 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: Coletar (TCE-RS e API da prefeitura)
-        timeout-minutes: 22
+      - name: Coletar páginas de Recursos Humanos do portal
+        timeout-minutes: 20
         continue-on-error: true
-        run: python3 -u scripts/coletar_brutos.py
+        run: |
+          pip install -q beautifulsoup4
+          python3 -u scripts/coletar_rh.py
       - name: Salvar na branch coleta (mesmo se a coleta parar no meio)
         if: always()
         run: |
