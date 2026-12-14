@@ -26,7 +26,7 @@ const somaFg = (s: Servidor) => s.vinculos.reduce((t, v) => t + (v.partes.gratif
 
 function Selos({ s }: { s: Servidor }) {
   const v = s.vinculos[0];
-  const fg = s.vinculos.flatMap((x) => x.fg);
+  const fg = [...new Set(s.vinculos.flatMap((x) => x.fg))];
   return (
     <span className="mt-2 flex flex-wrap gap-1.5">
       <Selo tom={v.vinculo === 'cc' || v.vinculo === 'politico' ? 'marca' : 'neutro'}>{v.cc ?? VINCULOS[v.vinculo].curto}</Selo>
