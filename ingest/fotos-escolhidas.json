@@ -31,6 +31,30 @@
   "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "pagina": "https://commons.wikimedia.org/wiki/File:Gravel_Stones.jpg"
  },
+ "arla": {
+  "nome": "Arla 32",
+  "titulo": "AdBlue retail containers.jpg",
+  "autor": "Lenborje",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:AdBlue_retail_containers.jpg"
+ },
+ "asfalto": {
+  "nome": "Asfalto",
+  "titulo": "85th Street on-ramp paving 2026 02.jpg",
+  "autor": "Bri",
+  "licenca": "CC BY 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:85th_Street_on-ramp_paving_2026_02.jpg"
+ },
+ "bateria": {
+  "nome": "Bateria",
+  "titulo": "Auxiliary Battery & CTEK charger.jpg",
+  "autor": "Stephan Ridgway from Brisbane, Australia",
+  "licenca": "CC BY 2.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Auxiliary_Battery_%26_CTEK_charger.jpg"
+ },
  "bola": {
   "nome": "Bola",
   "titulo": "Soccer Ball (46208304925).jpg",
@@ -63,6 +87,14 @@
   "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Cable_wires.jpg"
  },
+ "cabo-hdmi": {
+  "nome": "Cabo de vídeo/rede",
+  "titulo": "Computer HDMI cable (2026).jpg",
+  "autor": "Gpkp",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Computer_HDMI_cable_(2026).jpg"
+ },
  "cadeado": {
   "nome": "Cadeado",
   "titulo": "Solex 99 30 padlock with keys (DSCF2659).jpg",
@@ -70,6 +102,14 @@
   "licenca": "CC BY 4.0",
   "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg"
+ },
+ "cadeira": {
+  "nome": "Cadeira",
+  "titulo": "Buerostuhl (fcm).jpg",
+  "autor": "Photograph:  Frank C. Müller, Baden-Baden",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Buerostuhl_(fcm).jpg"
  },
  "caderno": {
   "nome": "Cadernos",
@@ -151,6 +191,14 @@
   "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "pagina": "https://commons.wikimedia.org/wiki/File:T%C3%A9s_de_plomberie.jpg"
  },
+ "corda": {
+  "nome": "Corda",
+  "titulo": "2024-03-07 Dauerausstellung des Alpinen Museums München 44.jpg",
+  "autor": "Burkhard Mücke",
+  "licenca": "CC BY 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:2024-03-07_Dauerausstellung_des_Alpinen_Museums_M%C3%BCnchen_44.jpg"
+ },
  "corrente": {
   "nome": "Corrente",
   "titulo": "Chain Macro.jpg",
@@ -231,6 +279,14 @@
   "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "pagina": "https://commons.wikimedia.org/wiki/File:Tools_66.jpg"
  },
+ "filtro": {
+  "nome": "Filtro de veículo",
+  "titulo": "Olejový filtr s těsněním.jpg",
+  "autor": "Voton.cz autodíly",
+  "licenca": "CC BY-SA 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Olejov%C3%BD_filtr_s_t%C4%9Bsn%C4%9Bn%C3%ADm.jpg"
+ },
  "fita": {
   "nome": "Fitas",
   "titulo": "Electrical-tape black.jpg",
@@ -310,6 +366,14 @@
   "licenca": "CC BY 2.0",
   "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Waseda_University_recycling_bins_20080625.jpg"
+ },
+ "lona": {
+  "nome": "Lona",
+  "titulo": "Archaelogical Site, Farmlands Trail, PEI (16156390191).jpg",
+  "autor": "Larry from Charlottetown, PEI, Canada",
+  "licenca": "CC BY 2.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Archaelogical_Site,_Farmlands_Trail,_PEI_(16156390191).jpg"
  },
  "luminaria": {
   "nome": "Luminária",
@@ -447,6 +511,22 @@
   "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Bolts_Nuts_and_Washers_3D.JPG"
  },
+ "porta": {
+  "nome": "Porta",
+  "titulo": "4105 2nd fl. bath east door.jpg",
+  "autor": "hiles.reinhardt",
+  "licenca": "CC BY 2.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:4105_2nd_fl._bath_east_door.jpg"
+ },
+ "prego": {
+  "nome": "Pregos",
+  "titulo": "Clous Rivierre de tapisserie.jpg",
+  "autor": "Rivierre",
+  "licenca": "CC BY-SA 3.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Clous_Rivierre_de_tapisserie.jpg"
+ },
  "refeicao": {
   "nome": "Refeições e lanches",
   "titulo": "Dinner meal MyPlate 20210810-FNS-UNC-0016.jpg",
@@ -487,6 +567,14 @@
   "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "pagina": "https://commons.wikimedia.org/wiki/File:ELECOM_WRC-300FEBK_WPS_WiFi_router_2.jpg"
  },
+ "semente": {
+  "nome": "Sementes",
+  "titulo": "2016.12.02 22.48.35 IMG 8044 - Flickr - andrey zharkikh.jpg",
+  "autor": "Andrey Zharkikh from Salt Lake City, USA",
+  "licenca": "CC BY 2.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:2016.12.02_22.48.35_IMG_8044_-_Flickr_-_andrey_zharkikh.jpg"
+ },
  "sinalizacao": {
   "nome": "Placa de sinalização",
   "titulo": "Malaysia Traffic-signs Warning-sign-24.jpg",
@@ -494,6 +582,14 @@
   "licenca": "CC BY-SA 3.0",
   "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Malaysia_Traffic-signs_Warning-sign-24.jpg"
+ },
+ "solvente": {
+  "nome": "Solvente",
+  "titulo": "Beckers A distilled turpentine, back.jpg",
+  "autor": "W.carter",
+  "licenca": "CC BY 4.0",
+  "licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Beckers_A_distilled_turpentine,_back.jpg"
  },
  "som": {
   "nome": "Som",
@@ -582,6 +678,14 @@
   "licenca": "CC BY-SA 3.0",
   "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
   "pagina": "https://commons.wikimedia.org/wiki/File:Various_concrete_pipes,_wood.jpg"
+ },
+ "uniforme": {
+  "nome": "Uniforme esportivo",
+  "titulo": "02123jfClothes shirts pants in Philippinesfvf 05.jpg",
+  "autor": "Judgefloro",
+  "licenca": "CC0",
+  "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "pagina": "https://commons.wikimedia.org/wiki/File:02123jfClothes_shirts_pants_in_Philippinesfvf_05.jpg"
  },
  "vassoura": {
   "nome": "Vassoura e rodo",
