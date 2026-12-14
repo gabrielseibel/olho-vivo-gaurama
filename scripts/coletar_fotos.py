@@ -38,6 +38,9 @@ for c in json.load(open('coleta/fotos-busca.json')):
          'gsrlimit': '20', 'prop': 'imageinfo', 'iiprop': 'url|size|mime|extmetadata', 'iiurlwidth': '330',
          'iiextmetadatafilter': 'LicenseShortName|Artist|LicenseUrl'}
     b = get(API + '?' + urllib.parse.urlencode(q))
+    if b and b'"error"' in b[:200]:
+        print('  API:', b[:200], flush=True)
+    print(f'  {c["id"]}: {len((json.loads(b) if b else {}).get("query", {}).get("pages", {}))} resultados brutos', flush=True)
     paginas = sorted((json.loads(b) if b else {}).get('query', {}).get('pages', {}).values(), key=lambda p: p.get('index', 99))
     lista = []
     for p in paginas:
@@ -54,10 +57,14 @@ for c in json.load(open('coleta/fotos-busca.json')):
         open(f'{OUT}/{c["id"]}__{n}.jpg', 'wb').write(img)
         lista.append({'n': n, 'titulo': p['title'], 'autor': limpo(meta.get('Artist', {}).get('value')), 'licenca': lic,
                       'licencaUrl': meta.get('LicenseUrl', {}).get('value', ''), 'pagina': ii.get('descriptionurl'), 'thumb': ii['thumburl']})
-        time.sleep(0.5)
+        time.sleep(2)
         if len(lista) == 6:
             break
+    for v in os.listdir(OUT):  # tira fotos antigas desta categoria que sobraram
+        m = re.match(re.escape(c['id']) + r'__(\d+)\.jpg$', v)
+        if m and int(m.group(1)) >= len(lista):
+            os.remove(f'{OUT}/{v}')
     cand[c['id']] = {'busca': c['busca'], 'opcoes': lista}
     print(f'{c["id"]:16} {len(lista)} candidatas', flush=True)
     json.dump(cand, open(arq, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-    time.sleep(1)
+    time.sleep(2)

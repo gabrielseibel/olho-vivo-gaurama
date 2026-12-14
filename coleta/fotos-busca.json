@@ -5,7 +5,7 @@
 },
 {
 "id": "gas",
-"busca": "gas cylinders"
+"busca": "propane gas cylinders"
 },
 {
 "id": "informatica",
@@ -17,7 +17,7 @@
 },
 {
 "id": "conexao-pvc",
-"busca": "PVC pipe fittings"
+"busca": "PVC fittings"
 },
 {
 "id": "cano-pvc",
@@ -25,15 +25,15 @@
 },
 {
 "id": "tubo-concreto",
-"busca": "concrete culvert pipes"
+"busca": "concrete pipes"
 },
 {
 "id": "mangueira",
-"busca": "black polyethylene irrigation pipe coil"
+"busca": "garden hose"
 },
 {
 "id": "luva-epi",
-"busca": "work gloves"
+"busca": "nitrile gloves"
 },
 {
 "id": "parafuso",
@@ -49,7 +49,7 @@
 },
 {
 "id": "prego",
-"busca": "nails pile"
+"busca": "nails"
 },
 {
 "id": "broca",
@@ -65,11 +65,11 @@
 },
 {
 "id": "lixa",
-"busca": "sandpaper sheets"
+"busca": "sandpaper"
 },
 {
 "id": "tinta",
-"busca": "paint cans"
+"busca": "paint bucket"
 },
 {
 "id": "rolo-pintura",
@@ -81,11 +81,11 @@
 },
 {
 "id": "solvente",
-"busca": "paint thinner can"
+"busca": "turpentine"
 },
 {
 "id": "fita",
-"busca": "electrical tape rolls"
+"busca": "insulating tape"
 },
 {
 "id": "cola",
@@ -105,7 +105,7 @@
 },
 {
 "id": "tela-arame",
-"busca": "wire mesh fence roll"
+"busca": "wire mesh"
 },
 {
 "id": "cabo-eletrico",
@@ -129,19 +129,19 @@
 },
 {
 "id": "filtro",
-"busca": "oil filter automotive"
+"busca": "oil filter"
 },
 {
 "id": "oleo",
-"busca": "motor oil bottles"
+"busca": "motor oil"
 },
 {
 "id": "combustivel",
-"busca": "fuel pump nozzle"
+"busca": "fuel nozzle"
 },
 {
 "id": "arla",
-"busca": "AdBlue"
+"busca": "diesel exhaust fluid"
 },
 {
 "id": "pneu",
@@ -153,7 +153,7 @@
 },
 {
 "id": "lona",
-"busca": "black plastic tarpaulin"
+"busca": "tarpaulin"
 },
 {
 "id": "cimento",
@@ -161,7 +161,7 @@
 },
 {
 "id": "areia-brita",
-"busca": "crushed stone gravel pile"
+"busca": "gravel"
 },
 {
 "id": "tijolo",
@@ -173,11 +173,11 @@
 },
 {
 "id": "asfalto",
-"busca": "asphalt road paving"
+"busca": "asphalt paving"
 },
 {
 "id": "madeira",
-"busca": "lumber planks stack"
+"busca": "lumber"
 },
 {
 "id": "porta",
@@ -201,11 +201,11 @@
 },
 {
 "id": "trofeu",
-"busca": "trophy cups"
+"busca": "trophies"
 },
 {
 "id": "uniforme",
-"busca": "football jerseys"
+"busca": "t-shirts"
 },
 {
 "id": "bola",
@@ -213,7 +213,7 @@
 },
 {
 "id": "mesa",
-"busca": "wooden table"
+"busca": "folding table"
 },
 {
 "id": "cadeira",
@@ -225,7 +225,7 @@
 },
 {
 "id": "calendario",
-"busca": "desk calendar"
+"busca": "wall calendar"
 },
 {
 "id": "papel",
@@ -241,7 +241,7 @@
 },
 {
 "id": "computador",
-"busca": "laptop computer"
+"busca": "laptop"
 },
 {
 "id": "monitor",
@@ -249,7 +249,7 @@
 },
 {
 "id": "impressora",
-"busca": "office printer"
+"busca": "laser printer"
 },
 {
 "id": "roteador",
@@ -261,7 +261,7 @@
 },
 {
 "id": "oxigenio",
-"busca": "oxygen cylinders"
+"busca": "oxygen cylinder"
 },
 {
 "id": "limpeza",
@@ -289,7 +289,7 @@
 },
 {
 "id": "corda",
-"busca": "rope coil"
+"busca": "rope"
 },
 {
 "id": "extintor",
@@ -297,7 +297,7 @@
 },
 {
 "id": "epi",
-"busca": "personal protective equipment"
+"busca": "hard hat"
 },
 {
 "id": "inflavel",
@@ -317,7 +317,7 @@
 },
 {
 "id": "alimento",
-"busca": "groceries vegetables fruits"
+"busca": "vegetables"
 },
 {
 "id": "refeicao",
@@ -333,7 +333,7 @@
 },
 {
 "id": "pneu-ferramenta-veiculo",
-"busca": "car parts"
+"busca": "brake pads"
 },
 {
 "id": "cozinha",
@@ -341,11 +341,11 @@
 },
 {
 "id": "movel",
-"busca": "office cabinet shelves"
+"busca": "bookshelf"
 },
 {
 "id": "metal",
-"busca": "steel rebar bundle"
+"busca": "rebar"
 },
 {
 "id": "som",
@@ -357,14 +357,14 @@
 },
 {
 "id": "adubo",
-"busca": "fertilizer bags"
+"busca": "fertilizer"
 },
 {
 "id": "semente",
-"busca": "grass seeds"
+"busca": "seeds"
 },
 {
 "id": "brinquedo",
-"busca": "educational toys"
+"busca": "toys"
 }
 ]
