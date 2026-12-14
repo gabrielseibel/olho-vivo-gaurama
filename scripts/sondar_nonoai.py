@@ -114,8 +114,24 @@ for pag in ['DadosAbertos.aspx', 'Despesas.aspx', 'Licitacoes.aspx', 'WebPessoal
     b, info = req(pag)
     html = b.decode('utf-8', 'replace')
     resumo[pag] = estrutura(html)
+    sp = BeautifulSoup(html, 'html.parser')
+    main = sp.find(id=re.compile('MainContent')) or sp.body
+    # trecho do conteúdo principal + scripts que redirecionam/carregam dados (para entender as grades DevExpress)
+    scripts = [masc(x.get_text())[:1500] for x in sp.find_all('script') if re.search(r'location|Callback|aspx|Export|GridView', x.get_text() or '')]
+    open(f'{OUT}/{pag}.trecho.html', 'w', encoding='utf-8').write(masc(str(main))[:60000] + '\n<!-- SCRIPTS -->\n' + '\n----\n'.join(scripts)[:20000])
     json.dump(resumo, open(f'{OUT}/estrutura.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
     time.sleep(1)
+
+# páginas para onde Despesas redireciona
+b, _ = req('Despesas.aspx')
+alvos = sorted(set(re.findall(r'''(?:location(?:\.href)?\s*=\s*|url=|window\.open\()['"]?([A-Za-z0-9_./-]+\.aspx[^'" )>]*)''', b.decode('utf-8', 'replace'))))
+log('  Despesas redireciona para:', alvos)
+for a in alvos[:4]:
+    b2, info2 = req(a.lstrip('/'))
+    h2 = b2.decode('utf-8', 'replace')
+    resumo['redir:' + a] = estrutura(h2)
+    sp2 = BeautifulSoup(h2, 'html.parser'); m2 = sp2.find(id=re.compile('MainContent')) or sp2.body
+    open(f'{OUT}/redir-{re.sub(r"[^A-Za-z0-9]+", "_", a)[:40]}.trecho.html', 'w', encoding='utf-8').write(masc(str(m2))[:60000])
 
 # botão "Dados abertos por API": POST com o exercício e o botão; guarda o que voltar (só a forma)
 log('== Dados abertos: botão')
@@ -145,7 +161,7 @@ for k, el in enumerate(botoes[:3]):
         resumo_dados(r, info, f'dadosabertos-resposta{k}')
 log('== API pagamentos-efetuados')
 API = 'https://solucoes.sinsoft.com.br/api/pagamentos-efetuados/porAno/{ano}?banco=NONOAI&numero={n}'
-for n in (1, 2, 3):
+for n in (1,):
     url = API.format(ano=2026, n=n)
     corpo = json.dumps({'banco': {'banco': 'NONOAI', 'numero': n}}).encode()
     try:
