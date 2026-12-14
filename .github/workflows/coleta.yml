@@ -9,15 +9,22 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: coleta
+  cancel-in-progress: true
+
 jobs:
   coletar:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: Coletar (API da prefeitura, portal e TCE-RS)
-        run: python3 scripts/coletar_brutos.py
-      - name: Salvar na branch coleta
+      - name: Coletar (TCE-RS e API da prefeitura)
+        timeout-minutes: 22
+        continue-on-error: true
+        run: python3 -u scripts/coletar_brutos.py
+      - name: Salvar na branch coleta (mesmo se a coleta parar no meio)
+        if: always()
         run: |
           git config user.name "olho-vivo-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

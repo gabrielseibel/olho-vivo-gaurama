@@ -32,6 +32,31 @@ def mascarar_cpf(d):
     return '000' + d[3:9] + '00'
 
 
+# ----------------------------------------------------------------------------- diagnóstico
+def diagnostico():
+    """Testa DNS + conexão TCP rápida a cada servidor, para saber o que está alcançável daqui."""
+    alvos = [(HOST, PORT), (HOST, 443), ('www.gaurama.rs.gov.br', 443), ('portal.gaurama.rs.gov.br', 8090),
+             ('dados.tce.rs.gov.br', 443)]
+    ok = {}
+    for h, p in alvos:
+        t0 = time.time()
+        try:
+            ip = socket.gethostbyname(h)
+            with socket.create_connection((h, p), timeout=12):
+                pass
+            ok[(h, p)] = True
+            log(f'  conecta  {h}:{p} ({ip}) em {time.time() - t0:.1f}s')
+        except Exception as e:
+            ok[(h, p)] = False
+            log(f'  FALHA    {h}:{p} :: {e!r} após {time.time() - t0:.1f}s')
+    try:
+        ip_runner = urllib.request.urlopen('https://api.ipify.org', timeout=10).read().decode()
+        log('  IP de saída deste servidor:', ip_runner)
+    except Exception:
+        pass
+    return ok
+
+
 # ----------------------------------------------------------------------------- TLS
 def contexto_tls():
     ctx = ssl.create_default_context()
@@ -124,8 +149,8 @@ def json_mascarado(corpo):
 # ----------------------------------------------------------------------------- sys523
 def coletar_sys523():
     ctx = contexto_tls()
-    for pagina in ['dadosPublicos', 'despesas', 'diarias', 'licitacoes', 'contratoseConvenios', 'index']:
-        st, corpo = baixar(f'{BASE}/publico/{pagina}.xhtml', ctx, accept='text/html')
+    for pagina in ['dadosPublicos', 'despesas', 'diarias']:
+        st, corpo = baixar(f'{BASE}/publico/{pagina}.xhtml', ctx, accept='text/html', tentativas=1, timeout=60)
         if corpo:
             salvar(f'portal-{pagina}.html', corpo)
             texto = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', corpo.decode('utf-8', 'replace')))
@@ -134,11 +159,11 @@ def coletar_sys523():
     resumo = {}
     for ano in ANOS:
         for ep in ['consultar-empenhos', 'consultar-licitacoes']:
-            st, corpo = baixar(f'{BASE}/webresources/api/{ep}?ano={ano}', ctx, sys523=True)
+            st, corpo = baixar(f'{BASE}/webresources/api/{ep}?ano={ano}', ctx, sys523=True, tentativas=2, timeout=200)
             dados = json_mascarado(corpo) if st == 200 else None
             if dados is None or dados == []:
                 log(f'  {ep} {ano}: vazio ou erro; tentando com entidade=1')
-                st, corpo = baixar(f'{BASE}/webresources/api/{ep}?entidade=1&ano={ano}', ctx, sys523=True)
+                st, corpo = baixar(f'{BASE}/webresources/api/{ep}?entidade=1&ano={ano}', ctx, sys523=True, tentativas=1, timeout=200)
                 dados = json_mascarado(corpo) if st == 200 else None
             if dados is not None:
                 salvar(f'sys523-{ep.split("-")[1]}-{ano}.json', json.dumps(dados, ensure_ascii=False))
@@ -224,14 +249,22 @@ def coletar_tce():
 
 
 if __name__ == '__main__':
-    log('== sys523 (prefeitura) ==')
-    try:
-        coletar_sys523()
-    except Exception as e:
-        log('falha sys523:', repr(e))
+    log('== diagnóstico de conexão ==')
+    ok = diagnostico()
     log('== TCE-RS ==')
-    try:
-        coletar_tce()
-    except Exception as e:
-        log('falha TCE:', repr(e))
+    if ok.get(('dados.tce.rs.gov.br', 443)):
+        try:
+            coletar_tce()
+        except Exception as e:
+            log('falha TCE:', repr(e))
+    else:
+        log('  pulado: sem conexão com dados.tce.rs.gov.br')
+    log('== sys523 (prefeitura) ==')
+    if ok.get((HOST, PORT)):
+        try:
+            coletar_sys523()
+        except Exception as e:
+            log('falha sys523:', repr(e))
+    else:
+        log(f'  pulado: a porta {PORT} de {HOST} não aceita conexão a partir deste servidor')
     log('== fim ==')
