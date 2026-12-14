@@ -1,8 +1,0 @@
-{
- "status": 400,
- "tipo": "",
- "disposicao": "",
- "bytes": 42,
- "inicio": "\"Não foi possível conectar-se ao banco!\"",
- "json": "Não foi possível conectar-se ao banco!"
-}
