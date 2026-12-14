@@ -234,10 +234,12 @@ export function AcoesGasto({ g, ds }: { g: Gasto; ds: Pick<Dataset, 'links' | 'm
           <ExternalLink size={17} aria-hidden /> Documento oficial
         </a>
       </div>
-      <a href={`${ds.links.apiEmpenho}?ano=${g.ano}&numero=${g.numero}`} target="_blank" rel="noopener noreferrer"
-        className="flex items-center justify-center gap-1.5 py-1 text-[13px] font-semibold text-suave">
-        <FileJson size={15} aria-hidden /> Registro do empenho nos dados abertos da prefeitura
-      </a>
+      {ds.links.apiEmpenho && (
+        <a href={`${ds.links.apiEmpenho}?ano=${g.ano}&numero=${g.numero}`} target="_blank" rel="noopener noreferrer"
+          className="flex items-center justify-center gap-1.5 py-1 text-[13px] font-semibold text-suave">
+          <FileJson size={15} aria-hidden /> Registro do empenho nos dados abertos da prefeitura
+        </a>
+      )}
     </div>
   );
 }
