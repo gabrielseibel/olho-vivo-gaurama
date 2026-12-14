@@ -1,0 +1,7 @@
+  200 69765b text/html; charset=utf-8  Inicio.aspx
+  200 160158b text/html; charset=utf-8  Emp_Empresas.aspx
+  200 165416b text/html; charset=utf-8  Emp_DespFuncao.aspx
+  200 517118b text/html; charset=utf-8  Licitacoes.aspx
+  200 70219b text/html; charset=utf-8  WebPessoal.aspx
+  200 128768b text/html; charset=utf-8  Diarias.aspx
+== fim

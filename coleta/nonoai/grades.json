@@ -1,0 +1,787 @@
+{
+ "Emp_Empresas.aspx": {
+  "grades": [
+   {
+    "id": "MainContent_ASPxPageControl1_ASPxGridView1",
+    "linhas": 19,
+    "cabecalho": [
+     "#",
+     "CREDOR",
+     "CODIGO",
+     "EMPENHADO",
+     "LIQUIDADO",
+     "PAGO",
+     "PGTO RESTOS",
+     ""
+    ],
+    "pager": "Page 1 of 123 (1226 items)",
+    "amostra": [
+     [
+      "",
+      "62.633.707 LTDA",
+      "9883",
+      "596,70",
+      "596,70",
+      "596,70",
+      "0,00",
+      ""
+     ],
+     [
+      "",
+      "A&B MANUTENCAO E MONTAGENS ELETRICAS LTD",
+      "10283",
+      "12500,00",
+      "12500,00",
+      "0,00",
+      "0,00",
+      ""
+     ],
+     [
+      "",
+      "A&R TRUST ESTRUTURAS METÁLICAS LTDA",
+      "9737",
+      "28493,00",
+      "28493,00",
+      "28493,00",
+      "0,00",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "MainContent_ASPxPageControl1_ASPxGridView2",
+    "linhas": 0,
+    "cabecalho": [
+     "Orgão - Departamento/Sub Departamento",
+     "Empenhado",
+     "Liquidado",
+     "Pago",
+     "Pgto Restos",
+     ""
+    ],
+    "pager": null,
+    "amostra": []
+   },
+   {
+    "id": "MainContent_ASPxPageControl1_ASPxGridView3",
+    "linhas": 0,
+    "cabecalho": [
+     "Rubrica",
+     "Descrição",
+     "Proj",
+     "Descrição",
+     "Vinculo",
+     "Car.Peculiar",
+     "No",
+     "Data",
+     "Empenhado",
+     "Liquidado",
+     "Pago",
+     "Pgto Restos",
+     "Historico",
+     ""
+    ],
+    "pager": null,
+    "amostra": []
+   }
+  ],
+  "botoes": [
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton3",
+    "IMAGENS/PDF.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton4",
+    "IMAGENS/excell.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton5",
+    "IMAGENS/word.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton6",
+    "IMAGENS/txt.jpg",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxButton2",
+    "submit",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxButton3",
+    "submit",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$header1$TC$ImageButton18",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_7$TC$ImageButton18",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_7$TC$ImageButton18",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_7$TC$ImageButton18",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell3_7$TC$ImageButton18",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell4_7$TC$ImageButton18",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell5_7$TC$ImageButton18",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell6_7$TC$ImageButton18",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell7_7$TC$ImageButton18",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell8_7$TC$ImageButton18",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell9_7$TC$ImageButton18",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton11",
+    "IMAGENS/anterior.png",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton7",
+    "IMAGENS/PDF.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton8",
+    "IMAGENS/excell.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton9",
+    "IMAGENS/word.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton10",
+    "IMAGENS/txt.jpg",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView2$header6$TC$ImageButton19",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton12",
+    "IMAGENS/anterior.png",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton13",
+    "IMAGENS/PDF.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton15",
+    "IMAGENS/word.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton14",
+    "IMAGENS/excell.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton16",
+    "IMAGENS/txt.jpg",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton17",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton21",
+    "IMAGENS/anterior.png",
+    null
+   ]
+  ],
+  "links": [
+   "Emp_DespFuncao.aspx | Por Função",
+   "Emp_Desp_Orgao.aspx | Por Orgão"
+  ]
+ },
+ "Emp_DespFuncao.aspx": {
+  "grades": [
+   {
+    "id": "MainContent_ASPxPageControl1_ASPxGridView1",
+    "linhas": 37,
+    "cabecalho": [
+     "FUNCAO",
+     "DESCRICAO",
+     "EMPENHADO",
+     "LIQUIDADO",
+     "PAGO",
+     ""
+    ],
+    "pager": null,
+    "amostra": [
+     [
+      "06",
+      "Segurança Pública",
+      "118189,40",
+      "105689,40",
+      "105689,38",
+      ""
+     ],
+     [
+      "08",
+      "Assistência Social",
+      "4960196,81",
+      "4842650,22",
+      "4773037,41",
+      ""
+     ],
+     [
+      "09",
+      "Previdência Social",
+      "17158508,99",
+      "17156557,17",
+      "16583875,38",
+      ""
+     ]
+    ]
+   }
+  ],
+  "botoes": [
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton17",
+    "IMAGENS/PDF.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton18",
+    "IMAGENS/word.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton19",
+    "IMAGENS/excell.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton20",
+    "IMAGENS/txt.jpg",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell3_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell4_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell5_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell6_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell7_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell8_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell9_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell10_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell11_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell12_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell13_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell14_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell15_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell16_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell17_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell18_6$TC$btnDetalhes",
+    "IMAGENS/Search44.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton11",
+    "IMAGENS/anterior.png",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton7",
+    "IMAGENS/PDF.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton8",
+    "IMAGENS/excell.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton9",
+    "IMAGENS/word.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton10",
+    "IMAGENS/txt.jpg",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridViewMovimento$cell0_14$TC$btnFichaDetalhes0",
+    "IMAGENS/btn_procura.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridViewMovimento$cell1_14$TC$btnFichaDetalhes0",
+    "IMAGENS/btn_procura.bmp",
+    null
+   ]
+  ],
+  "links": [
+   "Emp_Desp_Orgao.aspx | Por Orgão",
+   "Emp_Empresas.aspx | Por Fornecedor"
+  ]
+ },
+ "Licitacoes.aspx": {
+  "grades": [
+   {
+    "id": "MainContent_ASPxPageControl1_ASPxGridView1",
+    "linhas": 39,
+    "cabecalho": [
+     "CODIGO",
+     "ANO",
+     "SITUACAO",
+     "DATA_ABERTURA",
+     "OBJETIVO",
+     "MODALIDADE",
+     "Itens",
+     "Editais",
+     "Contrato(s)",
+     "Empenho(s)"
+    ],
+    "pager": "Page 1 of 5 (87 items)",
+    "amostra": [
+     [
+      "47",
+      "26",
+      "HOMOLOGADA",
+      "11/11/2026",
+      "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA COM ABRANGÊNCIA REGIONA",
+      "Dispensa",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "46",
+      "26",
+      "HOMOLOGADA",
+      "10/11/2026",
+      "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SER",
+      "Dispensa",
+      "",
+      "",
+      "",
+      ""
+     ],
+     [
+      "45",
+      "26",
+      "HOMOLOGADA",
+      "05/11/2026",
+      "CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A PRESTAÇÃO DE SER",
+      "Dispensa",
+      "",
+      "",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "id": "MainContent_ASPxPageControl1_ASPxGridView2",
+    "linhas": 0,
+    "cabecalho": [
+     "DATA_HOMOLOGACAO",
+     "VENCEDOR",
+     "CPF_CNPJ",
+     "VALOR"
+    ],
+    "pager": null,
+    "amostra": []
+   },
+   {
+    "id": "MainContent_ASPxPageControl1_ASPxGridView3",
+    "linhas": 0,
+    "cabecalho": [
+     "TERMO",
+     "Nº",
+     "ASSINATURA",
+     "Inicio",
+     "Final",
+     "MODALIDADE",
+     "OBJETO",
+     "DESCRICAO",
+     "CNPJ",
+     "CPF",
+     "VALOR",
+     "Contrato"
+    ],
+    "pager": null,
+    "amostra": []
+   }
+  ],
+  "botoes": [
+   [
+    "ctl00$MainContent$ImageButton42",
+    "IMAGENS/Licitacon.png",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton13",
+    "IMAGENS/PDF.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton15",
+    "IMAGENS/word.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton14",
+    "IMAGENS/excell.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ImageButton16",
+    "IMAGENS/txt.jpg",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_8$TC$btnLicita",
+    "IMAGENS/btn_procura.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_9$TC$ASPxButton13",
+    "submit",
+    "Ata de Abertura de Licitação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_9$TC$ASPxButton16",
+    "submit",
+    "Edital de Licitação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_9$TC$ASPxButton14",
+    "submit",
+    "Ata de Reunião da Comissão"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_9$TC$ASPxButton15",
+    "submit",
+    "Termo de Homologação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_11$TC$ASPxButtonContrato",
+    "submit",
+    "Contratos desta Licitação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_10$TC$ASPxButton17",
+    "submit",
+    "Empenhos desta Licitação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_8$TC$btnLicita",
+    "IMAGENS/btn_procura.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_9$TC$ASPxButton13",
+    "submit",
+    "Ata de Abertura de Licitação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_9$TC$ASPxButton16",
+    "submit",
+    "Edital de Licitação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_9$TC$ASPxButton14",
+    "submit",
+    "Ata de Reunião da Comissão"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_9$TC$ASPxButton15",
+    "submit",
+    "Termo de Homologação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_11$TC$ASPxButtonContrato",
+    "submit",
+    "Contratos desta Licitação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_10$TC$ASPxButton17",
+    "submit",
+    "Empenhos desta Licitação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_8$TC$btnLicita",
+    "IMAGENS/btn_procura.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_9$TC$ASPxButton13",
+    "submit",
+    "Ata de Abertura de Licitação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_9$TC$ASPxButton16",
+    "submit",
+    "Edital de Licitação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_9$TC$ASPxButton14",
+    "submit",
+    "Ata de Reunião da Comissão"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_9$TC$ASPxButton15",
+    "submit",
+    "Termo de Homologação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_11$TC$ASPxButtonContrato",
+    "submit",
+    "Contratos desta Licitação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_10$TC$ASPxButton17",
+    "submit",
+    "Empenhos desta Licitação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell3_8$TC$btnLicita",
+    "IMAGENS/btn_procura.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell3_9$TC$ASPxButton13",
+    "submit",
+    "Ata de Abertura de Licitação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell3_9$TC$ASPxButton16",
+    "submit",
+    "Edital de Licitação"
+   ],
+   [
+    "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell3_9$TC$ASPxButton14",
+    "submit",
+    "Ata de Reunião da Comissão"
+   ]
+  ],
+  "links": []
+ },
+ "WebPessoal.aspx": {
+  "grades": [
+   {
+    "id": "MainContent_ASPxGridView1",
+    "linhas": 0,
+    "cabecalho": [
+     "Nome",
+     "Tamanho",
+     "Modificado",
+     "Tipo",
+     ""
+    ],
+    "pager": null,
+    "amostra": []
+   }
+  ],
+  "botoes": [
+   [
+    "ctl00$MainContent$Confirma",
+    "Confirma",
+    null
+   ]
+  ],
+  "links": []
+ },
+ "Diarias.aspx": {
+  "grades": [
+   {
+    "id": "MainContent_ASPxGridView1",
+    "linhas": 19,
+    "cabecalho": [
+     "IDENTIFICAÇÃO",
+     "CARGO / BENEFICIADO",
+     "DATA INICIAL",
+     "DATA FINAL",
+     "MOTIVO",
+     "NUM. DIARIAS",
+     "DESTINO",
+     "VALOR"
+    ],
+    "pager": "Page 1 of 31 (305 items)",
+    "amostra": [
+     [
+      "EVANDRO CARLOS BERLET RIBAS",
+      "MOTORISTA",
+      "07/01/2026",
+      "08/01/2026",
+      "REFERENTE 01 DIARIA E MEIA A PORTO ALEGRE-RS, NOS DIAS\r\n07/0",
+      "1,50",
+      "PORTO ALEGRE-RS",
+      "450,63"
+     ],
+     [
+      "EDILSO ROBERTO RISSOTTO",
+      "MOTORISTA",
+      "09/01/2026",
+      "09/01/2026",
+      "REFERENTE 01 DIARIA  A PORTO ALEGRE-RS, NO DIA 09/01/2026, C",
+      "1,00",
+      "PORTO ALEGRE-RS",
+      "300,42"
+     ],
+     [
+      "MAURI ARAUJO",
+      "MOTORISTA",
+      "10/01/2026",
+      "11/01/2026",
+      "REFERENTE 01 DIARIA E MEIA A PORTO ALEGRE-RS, NOS DIAS\r\n10/0",
+      "1,50",
+      "PORTO ALEGRE-RS",
+      "450,63"
+     ]
+    ]
+   }
+  ],
+  "botoes": [
+   [
+    "ctl00$MainContent$ImageButton13",
+    "IMAGENS/PDF.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ImageButton15",
+    "IMAGENS/word.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ImageButton14",
+    "IMAGENS/excell.bmp",
+    null
+   ],
+   [
+    "ctl00$MainContent$ImageButton16",
+    "IMAGENS/txt.jpg",
+    null
+   ]
+  ],
+  "links": []
+ }
+}
