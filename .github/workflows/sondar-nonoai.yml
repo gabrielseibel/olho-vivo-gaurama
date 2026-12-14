@@ -3,7 +3,7 @@ name: Sondar portal de Nonoai
 on:
   push:
     branches: [coleta]
-    paths: [scripts/sondar_nonoai.py, scripts/sondar_nonoai2.py, scripts/sondar_nonoai3.py, scripts/sondar_nonoai4.py, .github/workflows/sondar-nonoai.yml]
+    paths: [scripts/sondar_nonoai.py, scripts/sondar_nonoai2.py, scripts/sondar_nonoai3.py, scripts/sondar_nonoai4.py, scripts/sondar_nonoai5.py, .github/workflows/sondar-nonoai.yml]
   workflow_dispatch:
 
 permissions:
@@ -24,7 +24,7 @@ jobs:
         continue-on-error: true
         run: |
           pip install -q beautifulsoup4; sudo apt-get install -y -qq poppler-utils >/dev/null
-          python3 -u scripts/sondar_nonoai4.py
+          python3 -u scripts/sondar_nonoai5.py
       - name: Salvar
         if: always()
         run: |
