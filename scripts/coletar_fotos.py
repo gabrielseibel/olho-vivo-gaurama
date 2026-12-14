@@ -32,14 +32,17 @@ def limpo(t):
 arq = f'{OUT}/candidatos.json'
 cand = json.load(open(arq)) if os.path.exists(arq) else {}
 for c in json.load(open('coleta/fotos-busca.json')):
-    if c['id'] in cand and cand[c['id']].get('busca') == c['busca']:
+    if c['id'] in cand and cand[c['id']].get('busca') == c['busca'] and cand[c['id']].get('opcoes'):
         continue
     q = {'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': c['busca'] + ' filetype:bitmap', 'gsrnamespace': '6',
          'gsrlimit': '20', 'prop': 'imageinfo', 'iiprop': 'url|size|mime|extmetadata', 'iiurlwidth': '330',
          'iiextmetadatafilter': 'LicenseShortName|Artist|LicenseUrl'}
-    b = get(API + '?' + urllib.parse.urlencode(q))
-    if b and b'"error"' in b[:200]:
-        print('  API:', b[:200], flush=True)
+    for tentativa in range(6):
+        b = get(API + '?' + urllib.parse.urlencode(q))
+        if not (b and b'too-busy' in b[:300]):
+            break
+        print('  busca ocupada; esperando', 20 * (tentativa + 1), 's', flush=True)
+        time.sleep(20 * (tentativa + 1))
     print(f'  {c["id"]}: {len((json.loads(b) if b else {}).get("query", {}).get("pages", {}))} resultados brutos', flush=True)
     paginas = sorted((json.loads(b) if b else {}).get('query', {}).get('pages', {}).values(), key=lambda p: p.get('index', 99))
     lista = []
@@ -57,7 +60,7 @@ for c in json.load(open('coleta/fotos-busca.json')):
         open(f'{OUT}/{c["id"]}__{n}.jpg', 'wb').write(img)
         lista.append({'n': n, 'titulo': p['title'], 'autor': limpo(meta.get('Artist', {}).get('value')), 'licenca': lic,
                       'licencaUrl': meta.get('LicenseUrl', {}).get('value', ''), 'pagina': ii.get('descriptionurl'), 'thumb': ii['thumburl']})
-        time.sleep(2)
+        time.sleep(8)
         if len(lista) == 6:
             break
     for v in os.listdir(OUT):  # tira fotos antigas desta categoria que sobraram
@@ -67,4 +70,4 @@ for c in json.load(open('coleta/fotos-busca.json')):
     cand[c['id']] = {'busca': c['busca'], 'opcoes': lista}
     print(f'{c["id"]:16} {len(lista)} candidatas', flush=True)
     json.dump(cand, open(arq, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-    time.sleep(2)
+    time.sleep(8)

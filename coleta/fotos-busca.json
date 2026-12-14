@@ -212,10 +212,6 @@
 "busca": "football ball grass"
 },
 {
-"id": "mesa",
-"busca": "folding table"
-},
-{
 "id": "cadeira",
 "busca": "office chair"
 },
@@ -362,9 +358,5 @@
 {
 "id": "semente",
 "busca": "seeds"
-},
-{
-"id": "brinquedo",
-"busca": "toys"
 }
 ]
