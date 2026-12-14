@@ -1,0 +1,4 @@
+ERRO <HTTPError 500: 'Internal Server Error'> 1.0s https://sistema.sinsoft.com.br/portal.nonoai-rs/Inicio.aspx b'<!DOCTYPE html>\r\n<html>\r\n    <head>\r\n        <title>Runtime Error</title>\r\n        <meta name="viewport" content="width=device-width" />\r\n        <style>\r\n         body {font-family:"Verdana";font-weight:normal;font-size: .7em;color:black;} \r\n         p {font-family:"Verdana";font-weight:normal;colo'
+ERRO <HTTPError 500: 'Internal Server Error'> 0.8s https://sistema.sinsoft.com.br/portal.nonoai-rs/Emp_Empresas.aspx b'<!DOCTYPE html>\r\n<html>\r\n    <head>\r\n        <title>Runtime Error</title>\r\n        <meta name="viewport" content="width=device-width" />\r\n        <style>\r\n         body {font-family:"Verdana";font-weight:normal;font-size: .7em;color:black;} \r\n         p {font-family:"Verdana";font-weight:normal;colo'
+200 175668 1.0s https://www.nonoai.rs.gov.br/
+API 200 3050367
