@@ -59,8 +59,63 @@
 ]
 },
 "gas": {
-"busca": "gas cylinders",
-"opcoes": []
+"busca": "propane gas cylinders",
+"opcoes": [
+{
+"n": 0,
+"titulo": "File:Propane gas cylinders at Eddlestone - geograph.org.uk - 1172047.jpg",
+"autor": "Morley Sewell",
+"licenca": "CC BY-SA 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Propane_gas_cylinders_at_Eddlestone_-_geograph.org.uk_-_1172047.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Propane_gas_cylinders_at_Eddlestone_-_geograph.org.uk_-_1172047.jpg/330px-Propane_gas_cylinders_at_Eddlestone_-_geograph.org.uk_-_1172047.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Campingaz C206 pierceable gas cylinder.jpg",
+"autor": "Dmitry G",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Campingaz_C206_pierceable_gas_cylinder.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Campingaz_C206_pierceable_gas_cylinder.jpg/330px-Campingaz_C206_pierceable_gas_cylinder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:-2019-12-11 Calor 47kg propane gas cylinders, Loop Road, Triningham.JPG",
+"autor": "Kolforn (Kolforn)\nI'd appreciate if you could mail me (Kolforn@gmail.com) if you want to use this picture out of the Wik",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:-2019-12-11_Calor_47kg_propane_gas_cylinders,_Loop_Road,_Triningham.JPG",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/-2019-12-11_Calor_47kg_propane_gas_cylinders%2C_Loop_Road%2C_Triningham.JPG/330px--2019-12-11_Calor_47kg_propane_gas_cylinders%2C_Loop_Road%2C_Triningham.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:Empty gas cylinder.JPG",
+"autor": "Dmitry G",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Empty_gas_cylinder.JPG",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Empty_gas_cylinder.JPG/330px-Empty_gas_cylinder.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:Casually Discarded Propane Cylinder - geograph.org.uk - 723255.jpg",
+"autor": "Andy Beecroft",
+"licenca": "CC BY-SA 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Casually_Discarded_Propane_Cylinder_-_geograph.org.uk_-_723255.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Casually_Discarded_Propane_Cylinder_-_geograph.org.uk_-_723255.jpg/330px-Casually_Discarded_Propane_Cylinder_-_geograph.org.uk_-_723255.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:Korea Liquefied petroleum gas cylinders.jpg",
+"autor": "Mykim5902",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Korea_Liquefied_petroleum_gas_cylinders.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Korea_Liquefied_petroleum_gas_cylinders.jpg/330px-Korea_Liquefied_petroleum_gas_cylinders.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
+]
 },
 "informatica": {
 "busca": "hard disk drive",
@@ -181,43 +236,61 @@
 ]
 },
 "conexao-pvc": {
-"busca": "PVC pipe fittings",
+"busca": "PVC fittings",
 "opcoes": [
 {
 "n": 0,
+"titulo": "File:PVC plumbing fittings in Awka.jpg",
+"autor": "Johnnybam",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:PVC_plumbing_fittings_in_Awka.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/PVC_plumbing_fittings_in_Awka.jpg/330px-PVC_plumbing_fittings_in_Awka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Fitting for piping PVC 1,5\", Class C (5363882922).jpg",
+"autor": "SuSanA Secretariat",
+"licenca": "CC BY 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Fitting_for_piping_PVC_1,5%22,_Class_C_(5363882922).jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Fitting_for_piping_PVC_1%2C5%22%2C_Class_C_%285363882922%29.jpg/330px-Fitting_for_piping_PVC_1%2C5%22%2C_Class_C_%285363882922%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Raccords PVC.jpg",
+"autor": "Rieul Techer",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Raccords_PVC.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Raccords_PVC.jpg/330px-Raccords_PVC.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:PVC-Farme Smart Pot Urban Raised Bed.jpg",
+"autor": "Smart Pot",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:PVC-Farme_Smart_Pot_Urban_Raised_Bed.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/PVC-Farme_Smart_Pot_Urban_Raised_Bed.jpg/330px-PVC-Farme_Smart_Pot_Urban_Raised_Bed.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:Tés de plomberie.jpg",
+"autor": "Mini.fb",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:T%C3%A9s_de_plomberie.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/T%C3%A9s_de_plomberie.jpg/330px-T%C3%A9s_de_plomberie.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
 "titulo": "File:Fitting motor.JPG",
 "autor": "MauryMartinez",
 "licenca": "CC BY-SA 3.0",
 "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
 "pagina": "https://commons.wikimedia.org/wiki/File:Fitting_motor.JPG",
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Fitting_motor.JPG/330px-Fitting_motor.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-},
-{
-"n": 1,
-"titulo": "File:PVCFencingGalveston.jpg",
-"autor": "P/\\UL / Paul Randall",
-"licenca": "CC BY-SA 2.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:PVCFencingGalveston.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/PVCFencingGalveston.jpg/330px-PVCFencingGalveston.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-},
-{
-"n": 2,
-"titulo": "File:GRINNELL's G-MINE.jpg",
-"autor": "Krystal Friel",
-"licenca": "CC BY-SA 3.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:GRINNELL%27s_G-MINE.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/GRINNELL%27s_G-MINE.jpg/330px-GRINNELL%27s_G-MINE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-},
-{
-"n": 3,
-"titulo": "File:Tanks (116577465).jpeg",
-"autor": "Fusion",
-"licenca": "CC BY 3.0",
-"licencaUrl": "https://creativecommons.org/licenses/by/3.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Tanks_(116577465).jpeg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Tanks_%28116577465%29.jpeg/330px-Tanks_%28116577465%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 ]
 },
@@ -281,16 +354,181 @@
 ]
 },
 "tubo-concreto": {
-"busca": "concrete culvert pipes",
-"opcoes": []
+"busca": "concrete pipes",
+"opcoes": [
+{
+"n": 0,
+"titulo": "File:Dülmen, Kirchspiel, Börnste, Neusträßer Graben -- 2022 -- 9891.jpg",
+"autor": "Dietmar Rabich",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_B%C3%B6rnste,_Neustr%C3%A4%C3%9Fer_Graben_--_2022_--_9891.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/D%C3%BClmen%2C_Kirchspiel%2C_B%C3%B6rnste%2C_Neustr%C3%A4%C3%9Fer_Graben_--_2022_--_9891.jpg/330px-D%C3%BClmen%2C_Kirchspiel%2C_B%C3%B6rnste%2C_Neustr%C3%A4%C3%9Fer_Graben_--_2022_--_9891.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Several concrete pipes are neatly stacked next to a gravel road surrounded by vibrant autumn foliage.jpg",
+"autor": "Shixart1985",
+"licenca": "CC BY 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Several_concrete_pipes_are_neatly_stacked_next_to_a_gravel_road_surrounded_by_vibrant_autumn_foliage.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Several_concrete_pipes_are_neatly_stacked_next_to_a_gravel_road_surrounded_by_vibrant_autumn_foliage.jpg/330px-Several_concrete_pipes_are_neatly_stacked_next_to_a_gravel_road_surrounded_by_vibrant_autumn_foliage.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Dülmen, Börnste, Zulauf zum Neusträßer Graben -- 2021 -- 4631.jpg",
+"autor": "Dietmar Rabich",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_B%C3%B6rnste,_Zulauf_zum_Neustr%C3%A4%C3%9Fer_Graben_--_2021_--_4631.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/D%C3%BClmen%2C_B%C3%B6rnste%2C_Zulauf_zum_Neustr%C3%A4%C3%9Fer_Graben_--_2021_--_4631.jpg/330px-D%C3%BClmen%2C_B%C3%B6rnste%2C_Zulauf_zum_Neustr%C3%A4%C3%9Fer_Graben_--_2021_--_4631.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:Dülmen, Kirchspiel, Börnste, Neusträßer Bruch -- 2021 -- 4928.jpg",
+"autor": "Dietmar Rabich",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_B%C3%B6rnste,_Neustr%C3%A4%C3%9Fer_Bruch_--_2021_--_4928.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/D%C3%BClmen%2C_Kirchspiel%2C_B%C3%B6rnste%2C_Neustr%C3%A4%C3%9Fer_Bruch_--_2021_--_4928.jpg/330px-D%C3%BClmen%2C_Kirchspiel%2C_B%C3%B6rnste%2C_Neustr%C3%A4%C3%9Fer_Bruch_--_2021_--_4928.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:Pipes in concrete - geograph.org.uk - 5707247.jpg",
+"autor": "Neil Owen",
+"licenca": "CC BY-SA 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Pipes_in_concrete_-_geograph.org.uk_-_5707247.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Pipes_in_concrete_-_geograph.org.uk_-_5707247.jpg/330px-Pipes_in_concrete_-_geograph.org.uk_-_5707247.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:Various concrete pipes, wood.jpg",
+"autor": "Herzi Pinki",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Various_concrete_pipes,_wood.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Various_concrete_pipes%2C_wood.jpg/330px-Various_concrete_pipes%2C_wood.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
+]
 },
 "mangueira": {
-"busca": "black polyethylene irrigation pipe coil",
-"opcoes": []
+"busca": "garden hose",
+"opcoes": [
+{
+"n": 0,
+"titulo": "File:Melnor Garden Hose Water Nozzle 5 LR.jpg",
+"autor": "PumpkinSky",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Melnor_Garden_Hose_Water_Nozzle_5_LR.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Melnor_Garden_Hose_Water_Nozzle_5_LR.jpg/330px-Melnor_Garden_Hose_Water_Nozzle_5_LR.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Garden hose.jpg",
+"autor": "Nandhp",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"pagina": "https://commons.wikimedia.org/wiki/File:Garden_hose.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Garden_hose.jpg/330px-Garden_hose.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Garden hose nozzle.jpg",
+"autor": "Ivan Radic",
+"licenca": "CC BY 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Garden_hose_nozzle.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Garden_hose_nozzle.jpg/330px-Garden_hose_nozzle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:Hose reel with hanging water nozzle.jpg",
+"autor": "PumpkinSky",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Hose_reel_with_hanging_water_nozzle.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Hose_reel_with_hanging_water_nozzle.jpg/330px-Hose_reel_with_hanging_water_nozzle.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:Picture of a Garden Tap.jpg",
+"autor": "AnIrish..Leprechaun",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Picture_of_a_Garden_Tap.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Picture_of_a_Garden_Tap.jpg/330px-Picture_of_a_Garden_Tap.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:Garden hose pistol.JPG",
+"autor": "Hyena",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:Garden_hose_pistol.JPG",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Garden_hose_pistol.JPG/330px-Garden_hose_pistol.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
+]
 },
 "luva-epi": {
-"busca": "work gloves",
-"opcoes": []
+"busca": "nitrile gloves",
+"opcoes": [
+{
+"n": 0,
+"titulo": "File:Nitrile Gloves holder 20230316 110111.jpg",
+"autor": "Kiran891",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Nitrile_Gloves_holder_20230316_110111.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Nitrile_Gloves_holder_20230316_110111.jpg/330px-Nitrile_Gloves_holder_20230316_110111.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Nitrile Glove for Clean Room.jpg",
+"autor": "BlueThunderTechnologies",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Nitrile_Glove_for_Clean_Room.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Nitrile_Glove_for_Clean_Room.jpg/330px-Nitrile_Glove_for_Clean_Room.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Extended Cuff Purple Nitrile Glove.jpg",
+"autor": "SpoonCivicTypeR",
+"licenca": "CC BY 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Extended_Cuff_Purple_Nitrile_Glove.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Extended_Cuff_Purple_Nitrile_Glove.jpg/330px-Extended_Cuff_Purple_Nitrile_Glove.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:Nitrile rubber balles.jpg",
+"autor": "Cjp24",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Nitrile_rubber_balles.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Nitrile_rubber_balles.jpg/330px-Nitrile_rubber_balles.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:Extended Cuff Blue Nitrile Glove.jpg",
+"autor": "SpoonCivicTypeR",
+"licenca": "CC BY 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Extended_Cuff_Blue_Nitrile_Glove.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Extended_Cuff_Blue_Nitrile_Glove.jpg/330px-Extended_Cuff_Blue_Nitrile_Glove.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:Ozonecr1.jpg",
+"autor": "Peterlewis at English Wikipedia",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:Ozonecr1.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Ozonecr1.jpg/330px-Ozonecr1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
+]
 },
 "parafuso": {
 "busca": "screws bolts hardware",
@@ -470,7 +708,7 @@
 ]
 },
 "prego": {
-"busca": "nails pile",
+"busca": "nails",
 "opcoes": []
 },
 "broca": {
@@ -624,12 +862,122 @@
 ]
 },
 "lixa": {
-"busca": "sandpaper sheets",
-"opcoes": []
+"busca": "sandpaper",
+"opcoes": [
+{
+"n": 0,
+"titulo": "File:Schleifpapier verschiedene Sorten.jpg",
+"autor": "Simon Eugster – Simon / ?! 12:43, 14 May 2008 (UTC)",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"pagina": "https://commons.wikimedia.org/wiki/File:Schleifpapier_verschiedene_Sorten.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Schleifpapier_verschiedene_Sorten.jpg/330px-Schleifpapier_verschiedene_Sorten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Wet n Dry Paper.jpg",
+"autor": "Luke Milburn",
+"licenca": "CC BY 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Wet_n_Dry_Paper.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Wet_n_Dry_Paper.jpg/330px-Wet_n_Dry_Paper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Glass Paper.jpg",
+"autor": "Luke Milburn",
+"licenca": "CC BY 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Glass_Paper.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Glass_Paper.jpg/330px-Glass_Paper.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:Sandpaper closeup.jpg",
+"autor": "No machine-readable author provided. Ranveig assumed (based on copyright claims).",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:Sandpaper_closeup.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Sandpaper_closeup.jpg/330px-Sandpaper_closeup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:Sandpaper 3 types.jpg",
+"autor": "No machine-readable author provided. Ranveig assumed (based on copyright claims).",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:Sandpaper_3_types.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sandpaper_3_types.jpg/330px-Sandpaper_3_types.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:Project with sandpaper on the board.jpg",
+"autor": "Caroline Norman24",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Project_with_sandpaper_on_the_board.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Project_with_sandpaper_on_the_board.jpg/330px-Project_with_sandpaper_on_the_board.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
+]
 },
 "tinta": {
-"busca": "paint cans",
-"opcoes": []
+"busca": "paint bucket",
+"opcoes": [
+{
+"n": 0,
+"titulo": "File:Paint bucket and brush.jpg",
+"autor": "Ionenlaser",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Paint_bucket_and_brush.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Paint_bucket_and_brush.jpg/330px-Paint_bucket_and_brush.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:ARRANGED PAINT BUCKET IN GOMBE.jpg",
+"autor": "Yahuzaishat",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:ARRANGED_PAINT_BUCKET_IN_GOMBE.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/ARRANGED_PAINT_BUCKET_IN_GOMBE.jpg/330px-ARRANGED_PAINT_BUCKET_IN_GOMBE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Used paint cans after renovation of a small company building in Shibuya-ku.jpg",
+"autor": "Syced",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Used_paint_cans_after_renovation_of_a_small_company_building_in_Shibuya-ku.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Used_paint_cans_after_renovation_of_a_small_company_building_in_Shibuya-ku.jpg/330px-Used_paint_cans_after_renovation_of_a_small_company_building_in_Shibuya-ku.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:Behr paint bucket.jpg",
+"autor": "Jordano53",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Behr_paint_bucket.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Behr_paint_bucket.jpg/330px-Behr_paint_bucket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:001- PINTURAS TITANLUX - ESMALTE BRILLANTE.jpg",
+"autor": "RAQUIJO",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:001-_PINTURAS_TITANLUX_-_ESMALTE_BRILLANTE.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/001-_PINTURAS_TITANLUX_-_ESMALTE_BRILLANTE.jpg/330px-001-_PINTURAS_TITANLUX_-_ESMALTE_BRILLANTE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:Moscow, Durova Street, paving, bitumen buckets Sept 2025 04.jpg",
+"autor": "Retired electrician",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Moscow,_Durova_Street,_paving,_bitumen_buckets_Sept_2025_04.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Moscow%2C_Durova_Street%2C_paving%2C_bitumen_buckets_Sept_2025_04.jpg/330px-Moscow%2C_Durova_Street%2C_paving%2C_bitumen_buckets_Sept_2025_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
+]
 },
 "rolo-pintura": {
 "busca": "paint roller",
@@ -750,12 +1098,67 @@
 ]
 },
 "solvente": {
-"busca": "paint thinner can",
+"busca": "turpentine",
 "opcoes": []
 },
 "fita": {
-"busca": "electrical tape rolls",
-"opcoes": []
+"busca": "insulating tape",
+"opcoes": [
+{
+"n": 0,
+"titulo": "File:Electrical-tape black.jpg",
+"autor": "Jonas Bergsten",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:Electrical-tape_black.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Electrical-tape_black.jpg/330px-Electrical-tape_black.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Ca 1970 roll of polyethylene electrical insulating tape by Norgesplaster AS Mosby Norway.jpg",
+"autor": "R. Henrik Nilsson",
+"licenca": "CC BY 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Ca_1970_roll_of_polyethylene_electrical_insulating_tape_by_Norgesplaster_AS_Mosby_Norway.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Ca_1970_roll_of_polyethylene_electrical_insulating_tape_by_Norgesplaster_AS_Mosby_Norway.jpg/330px-Ca_1970_roll_of_polyethylene_electrical_insulating_tape_by_Norgesplaster_AS_Mosby_Norway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Circa 1940 UGA Ulvsunda Gummifabriks AB Extra Prima insulating tape tin Sweden.jpg",
+"autor": "R. Henrik Nilsson",
+"licenca": "CC BY 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Circa_1940_UGA_Ulvsunda_Gummifabriks_AB_Extra_Prima_insulating_tape_tin_Sweden.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Circa_1940_UGA_Ulvsunda_Gummifabriks_AB_Extra_Prima_insulating_tape_tin_Sweden.jpg/330px-Circa_1940_UGA_Ulvsunda_Gummifabriks_AB_Extra_Prima_insulating_tape_tin_Sweden.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:Electrical-tape green-yellow.jpg",
+"autor": "Jonas Bergsten",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:Electrical-tape_green-yellow.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Electrical-tape_green-yellow.jpg/330px-Electrical-tape_green-yellow.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:Hockey stick tape and electrical tape (274311386).jpg",
+"autor": "Nate Vack",
+"licenca": "CC BY-SA 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Hockey_stick_tape_and_electrical_tape_(274311386).jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Hockey_stick_tape_and_electrical_tape_%28274311386%29.jpg/330px-Hockey_stick_tape_and_electrical_tape_%28274311386%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:Electrical tape for safety =).jpg",
+"autor": "Mcyr5397",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Electrical_tape_for_safety_%3D).jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Electrical_tape_for_safety_%3D%29.jpg/330px-Electrical_tape_for_safety_%3D%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
+]
 },
 "cola": {
 "busca": "glue tube",
@@ -994,16 +1397,61 @@
 ]
 },
 "tela-arame": {
-"busca": "wire mesh fence roll",
+"busca": "wire mesh",
 "opcoes": [
 {
 "n": 0,
-"titulo": "File:Manns' superior seeds (16202470938).jpg",
-"autor": "Henry G. Gilbert Nursery and Seed Trade Catalog Collection.; J. Manns & Co.",
-"licenca": "CC BY 2.0",
-"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Manns%27_superior_seeds_(16202470938).jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Manns%27_superior_seeds_%2816202470938%29.jpg/330px-Manns%27_superior_seeds_%2816202470938%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Черные чулки.jpg",
+"autor": "Alexander Klepnev",
+"licenca": "CC BY 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:%D0%A7%D0%B5%D1%80%D0%BD%D1%8B%D0%B5_%D1%87%D1%83%D0%BB%D0%BA%D0%B8.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/%D0%A7%D0%B5%D1%80%D0%BD%D1%8B%D0%B5_%D1%87%D1%83%D0%BB%D0%BA%D0%B8.jpg/330px-%D0%A7%D0%B5%D1%80%D0%BD%D1%8B%D0%B5_%D1%87%D1%83%D0%BB%D0%BA%D0%B8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:20101009 Arrested refugees immigrants in Fylakio detention center Thrace Evros Greece restored.jpg",
+"autor": "Photo by Ggia, dust spots/scratches removed by Kim Hansen. Edges cropped due to scan. Further restoration improvements u",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:20101009_Arrested_refugees_immigrants_in_Fylakio_detention_center_Thrace_Evros_Greece_restored.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/20101009_Arrested_refugees_immigrants_in_Fylakio_detention_center_Thrace_Evros_Greece_restored.jpg/330px-20101009_Arrested_refugees_immigrants_in_Fylakio_detention_center_Thrace_Evros_Greece_restored.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Crimped wire mesh machine.jpg",
+"autor": "Roman Fursa",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Crimped_wire_mesh_machine.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Crimped_wire_mesh_machine.jpg/330px-Crimped_wire_mesh_machine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:Crimped wire mesh III type.png",
+"autor": "Roman Fursa",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Crimped_wire_mesh_III_type.png",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Crimped_wire_mesh_III_type.png/330px-Crimped_wire_mesh_III_type.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:Crimped wire mesh V type.png",
+"autor": "Roman Fursa",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Crimped_wire_mesh_V_type.png",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Crimped_wire_mesh_V_type.png/330px-Crimped_wire_mesh_V_type.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:Crimped wire mesh I type.png",
+"autor": "Roman Fursa",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Crimped_wire_mesh_I_type.png",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Crimped_wire_mesh_I_type.png/330px-Crimped_wire_mesh_I_type.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 ]
 },
@@ -1193,47 +1641,74 @@
 "opcoes": []
 },
 "filtro": {
-"busca": "oil filter automotive",
+"busca": "oil filter",
+"opcoes": []
+},
+"oleo": {
+"busca": "motor oil",
 "opcoes": [
 {
 "n": 0,
-"titulo": "File:Oilfilter Automotive Internal.png",
-"autor": "Sebastian Wendel",
+"titulo": "File:SIGAUS aceite.jpg",
+"autor": "SIGAUS",
 "licenca": "CC BY-SA 4.0",
 "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Oilfilter_Automotive_Internal.png",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Oilfilter_Automotive_Internal.png/330px-Oilfilter_Automotive_Internal.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"pagina": "https://commons.wikimedia.org/wiki/File:SIGAUS_aceite.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/SIGAUS_aceite.jpg/330px-SIGAUS_aceite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 1,
-"titulo": "File:Ölfilter.png",
-"autor": "Sebastian Wendel",
+"titulo": "File:020220816 121314 motor oil Galkar.jpg",
+"autor": "Silar",
 "licenca": "CC BY-SA 4.0",
 "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:%C3%96lfilter.png",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/%C3%96lfilter.png/330px-%C3%96lfilter.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"pagina": "https://commons.wikimedia.org/wiki/File:020220816_121314_motor_oil_Galkar.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/020220816_121314_motor_oil_Galkar.jpg/330px-020220816_121314_motor_oil_Galkar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 2,
-"titulo": "File:Specials galore during Military Family Month (8380794491).jpg",
-"autor": "Fort Rucker",
-"licenca": "CC BY 2.0",
-"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Specials_galore_during_Military_Family_Month_(8380794491).jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Specials_galore_during_Military_Family_Month_%288380794491%29.jpg/330px-Specials_galore_during_Military_Family_Month_%288380794491%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Motor oil for cars and motorcycles from various producers in German hardware store.jpg",
+"autor": "Pittigrilli",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Motor_oil_for_cars_and_motorcycles_from_various_producers_in_German_hardware_store.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Motor_oil_for_cars_and_motorcycles_from_various_producers_in_German_hardware_store.jpg/330px-Motor_oil_for_cars_and_motorcycles_from_various_producers_in_German_hardware_store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:Motor oil.JPG",
+"autor": "originally Interiot; retouched by Where next Columbus?; brand name removed by H Padleckas",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:Motor_oil.JPG",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Motor_oil.JPG/330px-Motor_oil.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:Pouring engine oil to motor.jpg",
+"autor": "Santeri Viinamäki",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Pouring_engine_oil_to_motor.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pouring_engine_oil_to_motor.jpg/330px-Pouring_engine_oil_to_motor.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:Mobil 1 motor oil.jpg",
+"autor": "No machine-readable author provided. Interiot~commonswiki assumed (based on copyright claims).",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:Mobil_1_motor_oil.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Mobil_1_motor_oil.jpg/330px-Mobil_1_motor_oil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 ]
 },
-"oleo": {
-"busca": "motor oil bottles",
-"opcoes": []
-},
 "combustivel": {
-"busca": "fuel pump nozzle",
+"busca": "fuel nozzle",
 "opcoes": []
 },
 "arla": {
-"busca": "AdBlue",
+"busca": "diesel exhaust fluid",
 "opcoes": []
 },
 "pneu": {
@@ -1355,45 +1830,8 @@
 ]
 },
 "lona": {
-"busca": "black plastic tarpaulin",
-"opcoes": [
-{
-"n": 0,
-"titulo": "File:ごみの分別にご協力願います (437617199).jpg",
-"autor": "くーさん",
-"licenca": "CC BY 2.0",
-"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:%E3%81%94%E3%81%BF%E3%81%AE%E5%88%86%E5%88%A5%E3%81%AB%E3%81%94%E5%8D%94%E5%8A%9B%E9%A1%98%E3%81%84%E3%81%BE%E3%81%99_(437617199).jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/%E3%81%94%E3%81%BF%E3%81%AE%E5%88%86%E5%88%A5%E3%81%AB%E3%81%94%E5%8D%94%E5%8A%9B%E9%A1%98%E3%81%84%E3%81%BE%E3%81%99_%28437617199%29.jpg/330px-%E3%81%94%E3%81%BF%E3%81%AE%E5%88%86%E5%88%A5%E3%81%AB%E3%81%94%E5%8D%94%E5%8A%9B%E9%A1%98%E3%81%84%E3%81%BE%E3%81%99_%28437617199%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-},
-{
-"n": 1,
-"titulo": "File:岩本町駅 Iwamotocho Sta. (55561846707).jpg",
-"autor": "nagi usano",
-"licenca": "CC BY 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:%E5%B2%A9%E6%9C%AC%E7%94%BA%E9%A7%85_Iwamotocho_Sta._(55561846707).jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/%E5%B2%A9%E6%9C%AC%E7%94%BA%E9%A7%85_Iwamotocho_Sta._%2855561846707%29.jpg/330px-%E5%B2%A9%E6%9C%AC%E7%94%BA%E9%A7%85_Iwamotocho_Sta._%2855561846707%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-},
-{
-"n": 2,
-"titulo": "File:Black Vulture - Coragyps atratus, Everglades National Park, Homestead, Florida - 15365464494.jpg",
-"autor": "Judy Gallagher",
-"licenca": "CC BY 2.0",
-"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Black_Vulture_-_Coragyps_atratus,_Everglades_National_Park,_Homestead,_Florida_-_15365464494.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Black_Vulture_-_Coragyps_atratus%2C_Everglades_National_Park%2C_Homestead%2C_Florida_-_15365464494.jpg/330px-Black_Vulture_-_Coragyps_atratus%2C_Everglades_National_Park%2C_Homestead%2C_Florida_-_15365464494.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-},
-{
-"n": 3,
-"titulo": "File:উৎসব ও জীবিকা.png",
-"autor": "Latentlife.archive",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:%E0%A6%89%E0%A7%8E%E0%A6%B8%E0%A6%AC_%E0%A6%93_%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%BE.png",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/%E0%A6%89%E0%A7%8E%E0%A6%B8%E0%A6%AC_%E0%A6%93_%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%BE.png/330px-%E0%A6%89%E0%A7%8E%E0%A6%B8%E0%A6%AC_%E0%A6%93_%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A6%BF%E0%A6%95%E0%A6%BE.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-}
-]
+"busca": "tarpaulin",
+"opcoes": []
 },
 "cimento": {
 "busca": "cement bags",
@@ -1455,8 +1893,63 @@
 ]
 },
 "areia-brita": {
-"busca": "crushed stone gravel pile",
-"opcoes": []
+"busca": "gravel",
+"opcoes": [
+{
+"n": 0,
+"titulo": "File:Owl moth (Automeris belti belti).jpg",
+"autor": "Charles J. Sharp",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Owl_moth_(Automeris_belti_belti).jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Owl_moth_%28Automeris_belti_belti%29.jpg/330px-Owl_moth_%28Automeris_belti_belti%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Pachygrapsus marmoratus 2008 G1.jpg",
+"autor": "George Chernilevsky",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:Pachygrapsus_marmoratus_2008_G1.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Pachygrapsus_marmoratus_2008_G1.jpg/330px-Pachygrapsus_marmoratus_2008_G1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Gravel on a beach in Thirasia, Santorini, Greece.jpg",
+"autor": "Stan Zurek",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"pagina": "https://commons.wikimedia.org/wiki/File:Gravel_on_a_beach_in_Thirasia,_Santorini,_Greece.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Gravel_on_a_beach_in_Thirasia%2C_Santorini%2C_Greece.jpg/330px-Gravel_on_a_beach_in_Thirasia%2C_Santorini%2C_Greece.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:Gravel035 16K Color.png",
+"autor": "ambientCG.com / Lennart Demes",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Gravel035_16K_Color.png",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Gravel035_16K_Color.png/330px-Gravel035_16K_Color.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:Gravel Stones.jpg",
+"autor": "Saral Shots",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Gravel_Stones.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Gravel_Stones.jpg/330px-Gravel_Stones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:Varieties of Gravel in different shapes and size. 01.jpg",
+"autor": "Sabina Bajracharya",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Varieties_of_Gravel_in_different_shapes_and_size._01.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Varieties_of_Gravel_in_different_shapes_and_size._01.jpg/330px-Varieties_of_Gravel_in_different_shapes_and_size._01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
+]
 },
 "tijolo": {
 "busca": "bricks stack",
@@ -1577,11 +2070,11 @@
 ]
 },
 "asfalto": {
-"busca": "asphalt road paving",
+"busca": "asphalt paving",
 "opcoes": []
 },
 "madeira": {
-"busca": "lumber planks stack",
+"busca": "lumber",
 "opcoes": []
 },
 "porta": {
@@ -1825,122 +2318,67 @@
 ]
 },
 "trofeu": {
-"busca": "trophy cups",
+"busca": "trophies",
 "opcoes": [
 {
 "n": 0,
-"titulo": "File:FIFA World Cup Trophy (Ank Kumar, Infosys Limited) 01.jpg",
-"autor": "Ank Kumar",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_Trophy_(Ank_Kumar,_Infosys_Limited)_01.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/FIFA_World_Cup_Trophy_%28Ank_Kumar%2C_Infosys_Limited%29_01.jpg/330px-FIFA_World_Cup_Trophy_%28Ank_Kumar%2C_Infosys_Limited%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:MLG Columbus CSGO Major cup.jpg",
+"autor": "SteelSeries",
+"licenca": "CC BY 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:MLG_Columbus_CSGO_Major_cup.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/MLG_Columbus_CSGO_Major_cup.jpg/330px-MLG_Columbus_CSGO_Major_cup.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 1,
-"titulo": "File:FIFA World Cup Trophy (Ank Kumar, Infosys Limited) 03.jpg",
-"autor": "Ank Kumar",
+"titulo": "File:Blue Darter Trophy.jpg",
+"autor": "RoyalxOptimum",
 "licenca": "CC BY-SA 4.0",
 "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_Trophy_(Ank_Kumar,_Infosys_Limited)_03.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/FIFA_World_Cup_Trophy_%28Ank_Kumar%2C_Infosys_Limited%29_03.jpg/330px-FIFA_World_Cup_Trophy_%28Ank_Kumar%2C_Infosys_Limited%29_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"pagina": "https://commons.wikimedia.org/wiki/File:Blue_Darter_Trophy.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Blue_Darter_Trophy.jpg/330px-Blue_Darter_Trophy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 2,
-"titulo": "File:FIFA World Cup Trophy (Jules Rimet Trophy) at National Football Museum, Manchester 01.jpg",
-"autor": "Ank Kumar",
+"titulo": "File:Professional MotorSport World Expo Awards 2024, Cologne (P1031282).jpg",
+"autor": "Matti Blume",
 "licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_Trophy_(Jules_Rimet_Trophy)_at_National_Football_Museum,_Manchester_01.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/FIFA_World_Cup_Trophy_%28Jules_Rimet_Trophy%29_at_National_Football_Museum%2C_Manchester_01.jpg/330px-FIFA_World_Cup_Trophy_%28Jules_Rimet_Trophy%29_at_National_Football_Museum%2C_Manchester_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Professional_MotorSport_World_Expo_Awards_2024,_Cologne_(P1031282).jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Professional_MotorSport_World_Expo_Awards_2024%2C_Cologne_%28P1031282%29.jpg/330px-Professional_MotorSport_World_Expo_Awards_2024%2C_Cologne_%28P1031282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 3,
-"titulo": "File:FIFA World Cup Trophy (Ank Kumar, Infosys Limited) 04.jpg",
-"autor": "Ank Kumar",
+"titulo": "File:Bruce Mahoney Trophy 2022.jpg",
+"autor": "MLGDatBoi1738",
 "licenca": "CC BY-SA 4.0",
 "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_Trophy_(Ank_Kumar,_Infosys_Limited)_04.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/FIFA_World_Cup_Trophy_%28Ank_Kumar%2C_Infosys_Limited%29_04.jpg/330px-FIFA_World_Cup_Trophy_%28Ank_Kumar%2C_Infosys_Limited%29_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"pagina": "https://commons.wikimedia.org/wiki/File:Bruce_Mahoney_Trophy_2022.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Bruce_Mahoney_Trophy_2022.jpg/330px-Bruce_Mahoney_Trophy_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 4,
-"titulo": "File:FIFA World Cup Trophy photo by Djuradj Vujcic.jpg",
-"autor": "Djuradj Vujcic",
-"licenca": "CC BY 2.0",
-"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg/330px-FIFA_World_Cup_Trophy_photo_by_Djuradj_Vujcic.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Examining trophies in Tallahassee.jpg",
+"autor": "Florida Memory",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:Examining_trophies_in_Tallahassee.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Examining_trophies_in_Tallahassee.jpg/330px-Examining_trophies_in_Tallahassee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 5,
-"titulo": "File:Ousmane Dembélé World Cup Trophy.jpg",
-"autor": "Антон Зайцев",
-"licenca": "CC BY-SA 3.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Ousmane_Demb%C3%A9l%C3%A9_World_Cup_Trophy.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Ousmane_Demb%C3%A9l%C3%A9_World_Cup_Trophy.jpg/330px-Ousmane_Demb%C3%A9l%C3%A9_World_Cup_Trophy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Best Admin Trophy.png",
+"autor": "Arief Azazie Zain",
+"licenca": "CC BY 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Best_Admin_Trophy.png",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Best_Admin_Trophy.png/330px-Best_Admin_Trophy.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 ]
 },
 "uniforme": {
-"busca": "football jerseys",
-"opcoes": [
-{
-"n": 0,
-"titulo": "File:Football jerseys, Berlin (LRM 20240812 142514).jpg",
-"autor": "Matti Blume",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-"pagina": "https://commons.wikimedia.org/wiki/File:Football_jerseys,_Berlin_(LRM_20240812_142514).jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Football_jerseys%2C_Berlin_%28LRM_20240812_142514%29.jpg/330px-Football_jerseys%2C_Berlin_%28LRM_20240812_142514%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-},
-{
-"n": 1,
-"titulo": "File:Football jerseys, Berlin (LRM 20240812 142055).jpg",
-"autor": "Matti Blume",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-"pagina": "https://commons.wikimedia.org/wiki/File:Football_jerseys,_Berlin_(LRM_20240812_142055).jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Football_jerseys%2C_Berlin_%28LRM_20240812_142055%29.jpg/330px-Football_jerseys%2C_Berlin_%28LRM_20240812_142055%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-},
-{
-"n": 2,
-"titulo": "File:Bar Kochba 1937,Football jerseys, Berlin (LRM 20240812 142313).jpg",
-"autor": "Matti Blume",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-"pagina": "https://commons.wikimedia.org/wiki/File:Bar_Kochba_1937,Football_jerseys,_Berlin_(LRM_20240812_142313).jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Bar_Kochba_1937%2CFootball_jerseys%2C_Berlin_%28LRM_20240812_142313%29.jpg/330px-Bar_Kochba_1937%2CFootball_jerseys%2C_Berlin_%28LRM_20240812_142313%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-},
-{
-"n": 3,
-"titulo": "File:Football jerseys, Berlin (LRM 20240812 142455).jpg",
-"autor": "Matti Blume",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-"pagina": "https://commons.wikimedia.org/wiki/File:Football_jerseys,_Berlin_(LRM_20240812_142455).jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Football_jerseys%2C_Berlin_%28LRM_20240812_142455%29.jpg/330px-Football_jerseys%2C_Berlin_%28LRM_20240812_142455%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-},
-{
-"n": 4,
-"titulo": "File:Football jerseys, Berlin (LRM 20240812 142628).jpg",
-"autor": "Matti Blume",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-"pagina": "https://commons.wikimedia.org/wiki/File:Football_jerseys,_Berlin_(LRM_20240812_142628).jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Football_jerseys%2C_Berlin_%28LRM_20240812_142628%29.jpg/330px-Football_jerseys%2C_Berlin_%28LRM_20240812_142628%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-},
-{
-"n": 5,
-"titulo": "File:Football jerseys, Berlin (LRM 20240812 142107).jpg",
-"autor": "Matti Blume",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0/deed.en",
-"pagina": "https://commons.wikimedia.org/wiki/File:Football_jerseys,_Berlin_(LRM_20240812_142107).jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Football_jerseys%2C_Berlin_%28LRM_20240812_142107%29.jpg/330px-Football_jerseys%2C_Berlin_%28LRM_20240812_142107%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-}
-]
+"busca": "t-shirts",
+"opcoes": []
 },
 "bola": {
 "busca": "football ball grass",
@@ -2002,61 +2440,61 @@
 ]
 },
 "mesa": {
-"busca": "wooden table",
+"busca": "folding table",
 "opcoes": [
 {
 "n": 0,
-"titulo": "File:Carved wooden bench furniture and crafts at Heuan Chan heritage house in Luang Prabang Laos.jpg",
-"autor": "Basile Morin",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Carved_wooden_bench_furniture_and_crafts_at_Heuan_Chan_heritage_house_in_Luang_Prabang_Laos.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Carved_wooden_bench_furniture_and_crafts_at_Heuan_Chan_heritage_house_in_Luang_Prabang_Laos.jpg/330px-Carved_wooden_bench_furniture_and_crafts_at_Heuan_Chan_heritage_house_in_Luang_Prabang_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Folding Table MET 125477.jpg",
+"autor": "",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Folding_Table_MET_125477.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Folding_Table_MET_125477.jpg/330px-Folding_Table_MET_125477.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 1,
-"titulo": "File:Hal Blakeley, Wooden Table, c. 1953, NGA 20059.jpg",
-"autor": "Hal Blakeley",
+"titulo": "File:Folding table MET DT241732.jpg",
+"autor": "",
 "licenca": "CC0",
 "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"pagina": "https://commons.wikimedia.org/wiki/File:Hal_Blakeley,_Wooden_Table,_c._1953,_NGA_20059.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Hal_Blakeley%2C_Wooden_Table%2C_c._1953%2C_NGA_20059.jpg/330px-Hal_Blakeley%2C_Wooden_Table%2C_c._1953%2C_NGA_20059.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"pagina": "https://commons.wikimedia.org/wiki/File:Folding_table_MET_DT241732.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Folding_table_MET_DT241732.jpg/330px-Folding_table_MET_DT241732.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 2,
-"titulo": "File:Wooden table and chairs over the Mekong at sunrise in Don Det Si Phan Don Laos.jpg",
-"autor": "Basile Morin",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Wooden_table_and_chairs_over_the_Mekong_at_sunrise_in_Don_Det_Si_Phan_Don_Laos.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Wooden_table_and_chairs_over_the_Mekong_at_sunrise_in_Don_Det_Si_Phan_Don_Laos.jpg/330px-Wooden_table_and_chairs_over_the_Mekong_at_sunrise_in_Don_Det_Si_Phan_Don_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Folding Table MET sf41-100-135s1.jpg",
+"autor": "",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Folding_Table_MET_sf41-100-135s1.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Folding_Table_MET_sf41-100-135s1.jpg/330px-Folding_Table_MET_sf41-100-135s1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 3,
-"titulo": "File:Wooden table and chairs on a balcony over the Mekong at sunrise in Don Det Si Phan Don Laos.jpg",
-"autor": "Basile Morin",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Wooden_table_and_chairs_on_a_balcony_over_the_Mekong_at_sunrise_in_Don_Det_Si_Phan_Don_Laos.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Wooden_table_and_chairs_on_a_balcony_over_the_Mekong_at_sunrise_in_Don_Det_Si_Phan_Don_Laos.jpg/330px-Wooden_table_and_chairs_on_a_balcony_over_the_Mekong_at_sunrise_in_Don_Det_Si_Phan_Don_Laos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Folding Table MET sf41-100-135d2.jpg",
+"autor": "",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Folding_Table_MET_sf41-100-135d2.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Folding_Table_MET_sf41-100-135d2.jpg/330px-Folding_Table_MET_sf41-100-135d2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 4,
-"titulo": "File:Old Wooden table extract.jpg",
-"autor": "Mia Gaitanidis",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Old_Wooden_table_extract.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Old_Wooden_table_extract.jpg/330px-Old_Wooden_table_extract.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Folding Table MET sf41-100-135d1.jpg",
+"autor": "",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Folding_Table_MET_sf41-100-135d1.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Folding_Table_MET_sf41-100-135d1.jpg/330px-Folding_Table_MET_sf41-100-135d1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 5,
-"titulo": "File:Abstract wooden table.jpg",
-"autor": "QueenCityCebu",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Abstract_wooden_table.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Abstract_wooden_table.jpg/330px-Abstract_wooden_table.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Folding table MET ADA6331.jpg",
+"autor": "",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Folding_table_MET_ADA6331.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Folding_table_MET_ADA6331.jpg/330px-Folding_table_MET_ADA6331.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 ]
 },
@@ -2124,10 +2562,37 @@
 ]
 },
 "calendario": {
-"busca": "desk calendar",
+"busca": "wall calendar",
 "opcoes": [
 {
 "n": 0,
+"titulo": "File:WallCalendar.jpg",
+"autor": "Claudio Elias",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:WallCalendar.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/WallCalendar.jpg/330px-WallCalendar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Triner's Bitter Wine.jpg",
+"autor": "Unknown authorUnknown author",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:Triner%27s_Bitter_Wine.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Triner%27s_Bitter_Wine.jpg/330px-Triner%27s_Bitter_Wine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Manual scrollable wooden wall calendar.jpg",
+"autor": "Amitbalani",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Manual_scrollable_wooden_wall_calendar.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Manual_scrollable_wooden_wall_calendar.jpg/330px-Manual_scrollable_wooden_wall_calendar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
 "titulo": "File:Einstellbarer Wandkalender mit Werbung für Fewa BW 2026-07-14 16-54-04 N.jpg",
 "autor": "Berthold Werner",
 "licenca": "CC BY-SA 4.0",
@@ -2136,49 +2601,22 @@
 "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Einstellbarer_Wandkalender_mit_Werbung_f%C3%BCr_Fewa_BW_2026-07-14_16-54-04_N.jpg/330px-Einstellbarer_Wandkalender_mit_Werbung_f%C3%BCr_Fewa_BW_2026-07-14_16-54-04_N.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
-"n": 1,
-"titulo": "File:Circular solar calendar.png",
-"autor": "Douginamug",
+"n": 4,
+"titulo": "File:Hooded wall clock with calendar MET DP352258.jpg",
+"autor": "Ahasuerus Fromanteel",
 "licenca": "CC0",
 "licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"pagina": "https://commons.wikimedia.org/wiki/File:Circular_solar_calendar.png",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Circular_solar_calendar.png/330px-Circular_solar_calendar.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-},
-{
-"n": 2,
-"titulo": "File:Desk calendar 2022 July 11 - 03-53PM.jpeg",
-"autor": "Nesnad",
-"licenca": "CC BY 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Desk_calendar_2022_July_11_-_03-53PM.jpeg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Desk_calendar_2022_July_11_-_03-53PM.jpeg/330px-Desk_calendar_2022_July_11_-_03-53PM.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-},
-{
-"n": 3,
-"titulo": "File:Clock calendar.jpg",
-"autor": "Bob auroch",
-"licenca": "Public domain",
-"licencaUrl": "",
-"pagina": "https://commons.wikimedia.org/wiki/File:Clock_calendar.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Clock_calendar.jpg/330px-Clock_calendar.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
-},
-{
-"n": 4,
-"titulo": "File:Zentralbibliothek Zürich - Reprod.- Wandkalender F. Lohbauer - 991041416399705501.jpg",
-"autor": "Robert Breitinger",
-"licenca": "Public domain",
-"licencaUrl": "",
-"pagina": "https://commons.wikimedia.org/wiki/File:Zentralbibliothek_Z%C3%BCrich_-_Reprod.-_Wandkalender_F._Lohbauer_-_991041416399705501.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Zentralbibliothek_Z%C3%BCrich_-_Reprod.-_Wandkalender_F._Lohbauer_-_991041416399705501.jpg/330px-Zentralbibliothek_Z%C3%BCrich_-_Reprod.-_Wandkalender_F._Lohbauer_-_991041416399705501.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"pagina": "https://commons.wikimedia.org/wiki/File:Hooded_wall_clock_with_calendar_MET_DP352258.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Hooded_wall_clock_with_calendar_MET_DP352258.jpg/330px-Hooded_wall_clock_with_calendar_MET_DP352258.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 5,
-"titulo": "File:SMT D081 Maya calendar table 16.jpg",
-"autor": "Unknown authorUnknown author",
-"licenca": "Public domain",
-"licencaUrl": "",
-"pagina": "https://commons.wikimedia.org/wiki/File:SMT_D081_Maya_calendar_table_16.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/SMT_D081_Maya_calendar_table_16.jpg/330px-SMT_D081_Maya_calendar_table_16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Hooded wall clock with calendar MET DP340884.jpg",
+"autor": "Ahasuerus Fromanteel",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Hooded_wall_clock_with_calendar_MET_DP340884.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Hooded_wall_clock_with_calendar_MET_DP340884.jpg/330px-Hooded_wall_clock_with_calendar_MET_DP340884.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 ]
 },
@@ -2360,8 +2798,63 @@
 ]
 },
 "computador": {
-"busca": "laptop computer",
-"opcoes": []
+"busca": "laptop",
+"opcoes": [
+{
+"n": 0,
+"titulo": "File:IBM Thinkpad R51.jpg",
+"autor": "André Karwath aka Aka",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:IBM_Thinkpad_R51.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/IBM_Thinkpad_R51.jpg/330px-IBM_Thinkpad_R51.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Notebook computer.jpeg",
+"autor": "KK IN HK",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Notebook_computer.jpeg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Notebook_computer.jpeg/330px-Notebook_computer.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Notebook computer.jpg",
+"autor": "KK IN HK",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Notebook_computer.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Notebook_computer.jpg/330px-Notebook_computer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:Laptop picture.jpg",
+"autor": "Solutionservice21",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Laptop_picture.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Laptop_picture.jpg/330px-Laptop_picture.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:Laptop base repair.jpg",
+"autor": "Solutionservice21",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Laptop_base_repair.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Laptop_base_repair.jpg/330px-Laptop_base_repair.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:Laptop-2411303 960 720.jpg",
+"autor": "Mediamodifier",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Laptop-2411303_960_720.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Laptop-2411303_960_720.jpg/330px-Laptop-2411303_960_720.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
+]
 },
 "monitor": {
 "busca": "computer monitor",
@@ -2423,61 +2916,61 @@
 ]
 },
 "impressora": {
-"busca": "office printer",
+"busca": "laser printer",
 "opcoes": [
 {
 "n": 0,
-"titulo": "File:Government Printing Office printer's devil George St Brisbane P1030691.jpg",
-"autor": "John Robert McPherson",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1030691.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1030691.jpg/330px-Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1030691.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Laser printer 7 (8657124662).jpg",
+"autor": "Robbie Sproule from Montreal, Canada",
+"licenca": "CC BY 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Laser_printer_7_(8657124662).jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Laser_printer_7_%288657124662%29.jpg/330px-Laser_printer_7_%288657124662%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 1,
-"titulo": "File:Government Printing Office printer's devil George St Brisbane P1190952.jpg",
-"autor": "John Robert McPherson",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1190952.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1190952.jpg/330px-Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1190952.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Laser Printer Top Open.JPG",
+"autor": "Connor.delaney6",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Laser_Printer_Top_Open.JPG",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Laser_Printer_Top_Open.JPG/330px-Laser_Printer_Top_Open.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 2,
-"titulo": "File:Government Printing Office printer's devil George St Brisbane P1190938.jpg",
-"autor": "John Robert McPherson",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1190938.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1190938.jpg/330px-Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1190938.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Color Laser Printer Magnified.jpg",
+"autor": "MrCrackers",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Color_Laser_Printer_Magnified.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Color_Laser_Printer_Magnified.jpg/330px-Color_Laser_Printer_Magnified.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 3,
-"titulo": "File:Government Printing Office printer's devil George St Brisbane P1190946.jpg",
-"autor": "John Robert McPherson",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1190946.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1190946.jpg/330px-Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1190946.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Brother HL-2070N Network Laser Printer ports.jpg",
+"autor": "Cheon Fong Liew from Kluang, Malaysia",
+"licenca": "CC BY-SA 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Brother_HL-2070N_Network_Laser_Printer_ports.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Brother_HL-2070N_Network_Laser_Printer_ports.jpg/330px-Brother_HL-2070N_Network_Laser_Printer_ports.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 4,
-"titulo": "File:Government Printing Office printer's devil George St Brisbane P1190949.jpg",
-"autor": "John Robert McPherson",
+"titulo": "File:Samsung SL-M2070FW.jpg",
+"autor": "Túllio F",
 "licenca": "CC BY-SA 4.0",
 "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1190949.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1190949.jpg/330px-Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1190949.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"pagina": "https://commons.wikimedia.org/wiki/File:Samsung_SL-M2070FW.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Samsung_SL-M2070FW.jpg/330px-Samsung_SL-M2070FW.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 5,
-"titulo": "File:Government Printing Office printer's devil George St Brisbane P1030690.jpg",
-"autor": "John Robert McPherson",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1030690.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1030690.jpg/330px-Government_Printing_Office_printer%27s_devil_George_St_Brisbane_P1030690.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Dell Color Laser Network Printer 1320cn ports.jpg",
+"autor": "Cheon Fong Liew from Kluang, Malaysia",
+"licenca": "CC BY-SA 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Dell_Color_Laser_Network_Printer_1320cn_ports.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Dell_Color_Laser_Network_Printer_1320cn_ports.jpg/330px-Dell_Color_Laser_Network_Printer_1320cn_ports.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 ]
 },
@@ -2600,8 +3093,63 @@
 ]
 },
 "oxigenio": {
-"busca": "oxygen cylinders",
-"opcoes": []
+"busca": "oxygen cylinder",
+"opcoes": [
+{
+"n": 0,
+"titulo": "File:BOC Medical oxygen tanks Royal Women's Hospital.jpg",
+"autor": "Sgroey",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:BOC_Medical_oxygen_tanks_Royal_Women%27s_Hospital.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/BOC_Medical_oxygen_tanks_Royal_Women%27s_Hospital.jpg/330px-BOC_Medical_oxygen_tanks_Royal_Women%27s_Hospital.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Diving cylinder oxygen label.JPG",
+"autor": "Conversion script at English Wikipedia",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:Diving_cylinder_oxygen_label.JPG",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Diving_cylinder_oxygen_label.JPG/330px-Diving_cylinder_oxygen_label.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Pin index medical oxygen cylinder valve P8160080.jpg",
+"autor": "Peter Southwood",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Pin_index_medical_oxygen_cylinder_valve_P8160080.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Pin_index_medical_oxygen_cylinder_valve_P8160080.jpg/330px-Pin_index_medical_oxygen_cylinder_valve_P8160080.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:RECALLED – Portable oxygen cylinder units (8294127015).jpg",
+"autor": "The U.S. Food and Drug Administration",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:RECALLED_%E2%80%93_Portable_oxygen_cylinder_units_(8294127015).jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/RECALLED_%E2%80%93_Portable_oxygen_cylinder_units_%288294127015%29.jpg/330px-RECALLED_%E2%80%93_Portable_oxygen_cylinder_units_%288294127015%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:ISS-49 Kate Rubins works with an oxygen tank in the Quest airlock.jpg",
+"autor": "NASA",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:ISS-49_Kate_Rubins_works_with_an_oxygen_tank_in_the_Quest_airlock.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/ISS-49_Kate_Rubins_works_with_an_oxygen_tank_in_the_Quest_airlock.jpg/330px-ISS-49_Kate_Rubins_works_with_an_oxygen_tank_in_the_Quest_airlock.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:10ltr oxygen cylinder.png",
+"autor": "Pawar0365",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:10ltr_oxygen_cylinder.png",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/10ltr_oxygen_cylinder.png/330px-10ltr_oxygen_cylinder.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
+]
 },
 "limpeza": {
 "busca": "cleaning products bottles",
@@ -2958,7 +3506,7 @@
 ]
 },
 "corda": {
-"busca": "rope coil",
+"busca": "rope",
 "opcoes": []
 },
 "extintor": {
@@ -3021,61 +3569,61 @@
 ]
 },
 "epi": {
-"busca": "personal protective equipment",
+"busca": "hard hat",
 "opcoes": [
 {
 "n": 0,
-"titulo": "File:High-Pressure-Cleaning-with-Personal-Protective-Equipment-01.jpg",
-"autor": "CEphoto, Uwe Aranas",
-"licenca": "CC BY-SA 3.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:High-Pressure-Cleaning-with-Personal-Protective-Equipment-01.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/High-Pressure-Cleaning-with-Personal-Protective-Equipment-01.jpg/330px-High-Pressure-Cleaning-with-Personal-Protective-Equipment-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:HardHat.jpg",
+"autor": "DaSovietPotato",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:HardHat.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/HardHat.jpg/330px-HardHat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 1,
-"titulo": "File:High-Pressure-Cleaning-with-Personal-Protective-Equipment-03.jpg",
-"autor": "CEphoto, Uwe Aranas",
-"licenca": "CC BY-SA 3.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:High-Pressure-Cleaning-with-Personal-Protective-Equipment-03.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/High-Pressure-Cleaning-with-Personal-Protective-Equipment-03.jpg/330px-High-Pressure-Cleaning-with-Personal-Protective-Equipment-03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Hard hats as flowerpots.jpg",
+"autor": "Andy Li",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Hard_hats_as_flowerpots.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Hard_hats_as_flowerpots.jpg/330px-Hard_hats_as_flowerpots.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 2,
-"titulo": "File:Help medical friends.jpg",
-"autor": "M Joko Apriyo Putro",
+"titulo": "File:White Hard hat and grey gloves.jpg",
+"autor": "Peachyeung316",
 "licenca": "CC BY-SA 4.0",
 "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Help_medical_friends.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Help_medical_friends.jpg/330px-Help_medical_friends.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"pagina": "https://commons.wikimedia.org/wiki/File:White_Hard_hat_and_grey_gloves.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/White_Hard_hat_and_grey_gloves.jpg/330px-White_Hard_hat_and_grey_gloves.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 3,
-"titulo": "File:High-Pressure-Cleaning-with-Personal-Protective-Equipment-04.jpg",
-"autor": "CEphoto, Uwe Aranas",
+"titulo": "File:Yellow hard hat.jpg",
+"autor": "רנדום",
 "licenca": "CC BY-SA 3.0",
 "licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:High-Pressure-Cleaning-with-Personal-Protective-Equipment-04.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/High-Pressure-Cleaning-with-Personal-Protective-Equipment-04.jpg/330px-High-Pressure-Cleaning-with-Personal-Protective-Equipment-04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"pagina": "https://commons.wikimedia.org/wiki/File:Yellow_hard_hat.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Yellow_hard_hat.jpg/330px-Yellow_hard_hat.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 4,
-"titulo": "File:High-Pressure-Cleaning-with-Personal-Protective-Equipment-02.jpg",
-"autor": "CEphoto, Uwe Aranas",
-"licenca": "CC BY-SA 3.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:High-Pressure-Cleaning-with-Personal-Protective-Equipment-02.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/High-Pressure-Cleaning-with-Personal-Protective-Equipment-02.jpg/330px-High-Pressure-Cleaning-with-Personal-Protective-Equipment-02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Hard hat (3034425121).jpg",
+"autor": "runran from An island in the stream",
+"licenca": "CC BY-SA 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Hard_hat_(3034425121).jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Hard_hat_%283034425121%29.jpg/330px-Hard_hat_%283034425121%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 5,
-"titulo": "File:Cologne Germany Industrial-work-with-Personal-Protective-Equipment-01.jpg",
-"autor": "CEphoto, Uwe Aranas",
-"licenca": "CC BY-SA 3.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Cologne_Germany_Industrial-work-with-Personal-Protective-Equipment-01.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Cologne_Germany_Industrial-work-with-Personal-Protective-Equipment-01.jpg/330px-Cologne_Germany_Industrial-work-with-Personal-Protective-Equipment-01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:CERN Hard Hat 9645.jpg",
+"autor": "Ashley Pomeroy",
+"licenca": "CC BY 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:CERN_Hard_Hat_9645.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/CERN_Hard_Hat_9645.jpg/330px-CERN_Hard_Hat_9645.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 ]
 },
@@ -3298,7 +3846,7 @@
 ]
 },
 "alimento": {
-"busca": "groceries vegetables fruits",
+"busca": "vegetables",
 "opcoes": []
 },
 "refeicao": {
@@ -3479,61 +4027,61 @@
 ]
 },
 "pneu-ferramenta-veiculo": {
-"busca": "car parts",
+"busca": "brake pads",
 "opcoes": [
 {
 "n": 0,
-"titulo": "File:Euro Car Parts - Laisterdyke - geograph.org.uk - 1708076.jpg",
-"autor": "Betty Longbottom",
-"licenca": "CC BY-SA 2.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Euro_Car_Parts_-_Laisterdyke_-_geograph.org.uk_-_1708076.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Euro_Car_Parts_-_Laisterdyke_-_geograph.org.uk_-_1708076.jpg/330px-Euro_Car_Parts_-_Laisterdyke_-_geograph.org.uk_-_1708076.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:L05A-RF Shimano Disc Brake Pads packaging.jpg",
+"autor": "Hugo LUC",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:L05A-RF_Shimano_Disc_Brake_Pads_packaging.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/L05A-RF_Shimano_Disc_Brake_Pads_packaging.jpg/330px-L05A-RF_Shimano_Disc_Brake_Pads_packaging.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 1,
-"titulo": "File:Miami Auto Parts Store Specializing in Russian and Eastern European Car Parts 01.jpg",
-"autor": "Phillip Pessar",
-"licenca": "CC BY 2.0",
-"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Miami_Auto_Parts_Store_Specializing_in_Russian_and_Eastern_European_Car_Parts_01.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/54/Miami_Auto_Parts_Store_Specializing_in_Russian_and_Eastern_European_Car_Parts_01.jpg/330px-Miami_Auto_Parts_Store_Specializing_in_Russian_and_Eastern_European_Car_Parts_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Yauza 209-1 (disassembly) - brake pads - supply spool 1.jpg",
+"autor": "Retired electrician",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Yauza_209-1_(disassembly)_-_brake_pads_-_supply_spool_1.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Yauza_209-1_%28disassembly%29_-_brake_pads_-_supply_spool_1.jpg/330px-Yauza_209-1_%28disassembly%29_-_brake_pads_-_supply_spool_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 2,
-"titulo": "File:Miami Auto Parts Store Specializing in Russian and Eastern European Car Parts 02.jpg",
-"autor": "Phillip Pessar",
-"licenca": "CC BY 2.0",
-"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Miami_Auto_Parts_Store_Specializing_in_Russian_and_Eastern_European_Car_Parts_02.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Miami_Auto_Parts_Store_Specializing_in_Russian_and_Eastern_European_Car_Parts_02.jpg/330px-Miami_Auto_Parts_Store_Specializing_in_Russian_and_Eastern_European_Car_Parts_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Yauza 209-1 (disassembly) - brake pads - takeup spool 1.jpg",
+"autor": "Retired electrician",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Yauza_209-1_(disassembly)_-_brake_pads_-_takeup_spool_1.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Yauza_209-1_%28disassembly%29_-_brake_pads_-_takeup_spool_1.jpg/330px-Yauza_209-1_%28disassembly%29_-_brake_pads_-_takeup_spool_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 3,
-"titulo": "File:An Advance Auto Parts store employee changes a car battery in a parking lot in front of the shop.jpg",
-"autor": "Harrison Keely",
-"licenca": "CC BY 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:An_Advance_Auto_Parts_store_employee_changes_a_car_battery_in_a_parking_lot_in_front_of_the_shop.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/An_Advance_Auto_Parts_store_employee_changes_a_car_battery_in_a_parking_lot_in_front_of_the_shop.jpg/330px-An_Advance_Auto_Parts_store_employee_changes_a_car_battery_in_a_parking_lot_in_front_of_the_shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Brake pad.jpg",
+"autor": "A7N8X",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Brake_pad.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Brake_pad.jpg/330px-Brake_pad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 4,
-"titulo": "File:YMF Car Parts Layerthorpe York Jun26.jpg",
-"autor": "Malcolmxl5",
-"licenca": "CC0",
-"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-"pagina": "https://commons.wikimedia.org/wiki/File:YMF_Car_Parts_Layerthorpe_York_Jun26.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/YMF_Car_Parts_Layerthorpe_York_Jun26.jpg/330px-YMF_Car_Parts_Layerthorpe_York_Jun26.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Consumed V-BRAKE pads front.JPG",
+"autor": "Nemo bis",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Consumed_V-BRAKE_pads_front.JPG",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Consumed_V-BRAKE_pads_front.JPG/330px-Consumed_V-BRAKE_pads_front.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 5,
-"titulo": "File:The interior of an Advance Auto Parts store in Murphy, North Carolina 05.jpg",
-"autor": "Harrison Keely",
-"licenca": "CC BY 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:The_interior_of_an_Advance_Auto_Parts_store_in_Murphy,_North_Carolina_05.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/The_interior_of_an_Advance_Auto_Parts_store_in_Murphy%2C_North_Carolina_05.jpg/330px-The_interior_of_an_Advance_Auto_Parts_store_in_Murphy%2C_North_Carolina_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Consumed V-BRAKE pads side.JPG",
+"autor": "Nemo bis",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Consumed_V-BRAKE_pads_side.JPG",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Consumed_V-BRAKE_pads_side.JPG/330px-Consumed_V-BRAKE_pads_side.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 ]
 },
@@ -3597,12 +4145,122 @@
 ]
 },
 "movel": {
-"busca": "office cabinet shelves",
-"opcoes": []
+"busca": "bookshelf",
+"opcoes": [
+{
+"n": 0,
+"titulo": "File:Part of a bookshelf containing books by Aristotle (1).jpg",
+"autor": "Roman Eisele",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Part_of_a_bookshelf_containing_books_by_Aristotle_(1).jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Part_of_a_bookshelf_containing_books_by_Aristotle_%281%29.jpg/330px-Part_of_a_bookshelf_containing_books_by_Aristotle_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Bookshelf Prunksaal OeNB Vienna AT matl00786ch.jpg",
+"autor": "Matl",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Bookshelf_Prunksaal_OeNB_Vienna_AT_matl00786ch.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Bookshelf_Prunksaal_OeNB_Vienna_AT_matl00786ch.jpg/330px-Bookshelf_Prunksaal_OeNB_Vienna_AT_matl00786ch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Part of a bookshelf containing books by ancient philosophers (1.1).jpg",
+"autor": "Roman Eisele",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Part_of_a_bookshelf_containing_books_by_ancient_philosophers_(1.1).jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Part_of_a_bookshelf_containing_books_by_ancient_philosophers_%281.1%29.jpg/330px-Part_of_a_bookshelf_containing_books_by_ancient_philosophers_%281.1%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:Bookcase in Olten.jpg",
+"autor": "geosketch",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Bookcase_in_Olten.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Bookcase_in_Olten.jpg/330px-Bookcase_in_Olten.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:Public bookcase Stadtgarten Ettlingen.jpg",
+"autor": "Landolso",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Public_bookcase_Stadtgarten_Ettlingen.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Public_bookcase_Stadtgarten_Ettlingen.jpg/330px-Public_bookcase_Stadtgarten_Ettlingen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:Bookshelf of Sanko Library 1.jpg",
+"autor": "Eugene Ormandy",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Bookshelf_of_Sanko_Library_1.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Bookshelf_of_Sanko_Library_1.jpg/330px-Bookshelf_of_Sanko_Library_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
+]
 },
 "metal": {
-"busca": "steel rebar bundle",
-"opcoes": []
+"busca": "rebar",
+"opcoes": [
+{
+"n": 0,
+"titulo": "File:A bunch of rebar up close.jpg",
+"autor": "W.carter",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:A_bunch_of_rebar_up_close.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/A_bunch_of_rebar_up_close.jpg/330px-A_bunch_of_rebar_up_close.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Rusty rebar nets.jpg",
+"autor": "W.carter",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Rusty_rebar_nets.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Rusty_rebar_nets.jpg/330px-Rusty_rebar_nets.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Rebar worker.jpg",
+"autor": "Tomas Castelazo",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Rebar_worker.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Rebar_worker.jpg/330px-Rebar_worker.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:Baustelle-Hölzla-Rebar-6228085.jpg",
+"autor": "Ermell",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Baustelle-H%C3%B6lzla-Rebar-6228085.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Baustelle-H%C3%B6lzla-Rebar-6228085.jpg/330px-Baustelle-H%C3%B6lzla-Rebar-6228085.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:Unteroberndorf ABS Nürnberg-Ebensfeld Betonarbeiter-20160622-RM-085134.jpg",
+"autor": "Ermell",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Unteroberndorf_ABS_N%C3%BCrnberg-Ebensfeld_Betonarbeiter-20160622-RM-085134.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Unteroberndorf_ABS_N%C3%BCrnberg-Ebensfeld_Betonarbeiter-20160622-RM-085134.jpg/330px-Unteroberndorf_ABS_N%C3%BCrnberg-Ebensfeld_Betonarbeiter-20160622-RM-085134.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:Rebar 01.JPG",
+"autor": "Vsolymossy",
+"licenca": "CC BY 3.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/3.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Rebar_01.JPG",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Rebar_01.JPG/330px-Rebar_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
+]
 },
 "som": {
 "busca": "loudspeaker",
@@ -3723,125 +4381,125 @@
 ]
 },
 "adubo": {
-"busca": "fertilizer bags",
+"busca": "fertilizer",
 "opcoes": [
 {
 "n": 0,
-"titulo": "File:Bags and bags of plant fertilizer - geograph.org.uk - 2222241.jpg",
-"autor": "Adrian S Pye",
-"licenca": "CC BY-SA 2.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Bags_and_bags_of_plant_fertilizer_-_geograph.org.uk_-_2222241.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Bags_and_bags_of_plant_fertilizer_-_geograph.org.uk_-_2222241.jpg/330px-Bags_and_bags_of_plant_fertilizer_-_geograph.org.uk_-_2222241.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:2023 Nawóz do kwiatów.jpg",
+"autor": "Jacek Halicki",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:2023_Naw%C3%B3z_do_kwiat%C3%B3w.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/2023_Naw%C3%B3z_do_kwiat%C3%B3w.jpg/330px-2023_Naw%C3%B3z_do_kwiat%C3%B3w.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 1,
-"titulo": "File:Bags of nitrogen fertilizer ready for spreading - geograph.org.uk - 4450611.jpg",
-"autor": "Adrian S Pye",
-"licenca": "CC BY-SA 2.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Bags_of_nitrogen_fertilizer_ready_for_spreading_-_geograph.org.uk_-_4450611.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Bags_of_nitrogen_fertilizer_ready_for_spreading_-_geograph.org.uk_-_4450611.jpg/330px-Bags_of_nitrogen_fertilizer_ready_for_spreading_-_geograph.org.uk_-_4450611.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Ammonium nitrate 33,5 EC-fertilizer by Borealis.jpg",
+"autor": "Cjp24",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Ammonium_nitrate_33,5_EC-fertilizer_by_Borealis.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Ammonium_nitrate_33%2C5_EC-fertilizer_by_Borealis.jpg/330px-Ammonium_nitrate_33%2C5_EC-fertilizer_by_Borealis.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 2,
-"titulo": "File:Empty fertilizer bags Huwei.jpg",
-"autor": "Dquai",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Empty_fertilizer_bags_Huwei.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Empty_fertilizer_bags_Huwei.jpg/330px-Empty_fertilizer_bags_Huwei.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Hestemøj.jpg",
+"autor": "Malene Thyssen",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"pagina": "https://commons.wikimedia.org/wiki/File:Hestem%C3%B8j.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Hestem%C3%B8j.jpg/330px-Hestem%C3%B8j.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 3,
-"titulo": "File:Blue bags,black bags - geograph.org.uk - 1187597.jpg",
-"autor": "Michael Trolove",
-"licenca": "CC BY-SA 2.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Blue_bags,black_bags_-_geograph.org.uk_-_1187597.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Blue_bags%2Cblack_bags_-_geograph.org.uk_-_1187597.jpg/330px-Blue_bags%2Cblack_bags_-_geograph.org.uk_-_1187597.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Liquid fertilizer Effect. Voskresensk museum.jpg",
+"autor": "Svetlov Artem",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Liquid_fertilizer_Effect._Voskresensk_museum.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Liquid_fertilizer_Effect._Voskresensk_museum.jpg/330px-Liquid_fertilizer_Effect._Voskresensk_museum.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 4,
-"titulo": "File:Empty bag of Taiwan Fertilizer in Huwei 20170205.jpg",
-"autor": "Dquai",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Empty_bag_of_Taiwan_Fertilizer_in_Huwei_20170205.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Empty_bag_of_Taiwan_Fertilizer_in_Huwei_20170205.jpg/330px-Empty_bag_of_Taiwan_Fertilizer_in_Huwei_20170205.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Inorganic fertilizer 2.jpg",
+"autor": "Yahuzaishat",
+"licenca": "CC0",
+"licencaUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Inorganic_fertilizer_2.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Inorganic_fertilizer_2.jpg/330px-Inorganic_fertilizer_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 5,
-"titulo": "File:Fertilizer bags at Agricultural Engineering Laboratory - DPLA - 7e9f9cd4d5d93000e5faccad7d9517c4.jpg",
-"autor": "",
-"licenca": "Public domain",
-"licencaUrl": "",
-"pagina": "https://commons.wikimedia.org/wiki/File:Fertilizer_bags_at_Agricultural_Engineering_Laboratory_-_DPLA_-_7e9f9cd4d5d93000e5faccad7d9517c4.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Fertilizer_bags_at_Agricultural_Engineering_Laboratory_-_DPLA_-_7e9f9cd4d5d93000e5faccad7d9517c4.jpg/330px-Fertilizer_bags_at_Agricultural_Engineering_Laboratory_-_DPLA_-_7e9f9cd4d5d93000e5faccad7d9517c4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:NPK 19-19-19 Fertilizer (2).jpg",
+"autor": "Suyash Dwivedi",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:NPK_19-19-19_Fertilizer_(2).jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/NPK_19-19-19_Fertilizer_%282%29.jpg/330px-NPK_19-19-19_Fertilizer_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 ]
 },
 "semente": {
-"busca": "grass seeds",
+"busca": "seeds",
+"opcoes": []
+},
+"brinquedo": {
+"busca": "toys",
 "opcoes": [
 {
 "n": 0,
-"titulo": "File:Dülmen, Kirchspiel, Börnste, Feld -- 2017 -- 3171.jpg",
-"autor": "Dietmar Rabich",
+"titulo": "File:Mexican guitars and toys.jpg",
+"autor": "Tomascastelazo",
 "licenca": "CC BY-SA 4.0",
 "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:D%C3%BClmen,_Kirchspiel,_B%C3%B6rnste,_Feld_--_2017_--_3171.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/D%C3%BClmen%2C_Kirchspiel%2C_B%C3%B6rnste%2C_Feld_--_2017_--_3171.jpg/330px-D%C3%BClmen%2C_Kirchspiel%2C_B%C3%B6rnste%2C_Feld_--_2017_--_3171.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"pagina": "https://commons.wikimedia.org/wiki/File:Mexican_guitars_and_toys.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Mexican_guitars_and_toys.jpg/330px-Mexican_guitars_and_toys.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 1,
-"titulo": "File:Vulpes vulpes Mallnitz 01.jpg",
-"autor": "Uoaei1",
-"licenca": "CC BY-SA 4.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Vulpes_vulpes_Mallnitz_01.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Vulpes_vulpes_Mallnitz_01.jpg/330px-Vulpes_vulpes_Mallnitz_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Distler-Lokomotive, um 1950 (Foto Sp).JPG",
+"autor": "Lothar Spurzem",
+"licenca": "CC BY-SA 2.0 de",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+"pagina": "https://commons.wikimedia.org/wiki/File:Distler-Lokomotive,_um_1950_(Foto_Sp).JPG",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Distler-Lokomotive%2C_um_1950_%28Foto_Sp%29.JPG/330px-Distler-Lokomotive%2C_um_1950_%28Foto_Sp%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 2,
-"titulo": "File:Red fox catches a vole - Tolyatti, Russia.jpg",
-"autor": "Andrey Gulivanov",
-"licenca": "CC BY 2.0",
-"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Red_fox_catches_a_vole_-_Tolyatti,_Russia.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Red_fox_catches_a_vole_-_Tolyatti%2C_Russia.jpg/330px-Red_fox_catches_a_vole_-_Tolyatti%2C_Russia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Girl twirling Hula Hoop, 1958.jpg",
+"autor": "GeorgeLouis",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Girl_twirling_Hula_Hoop,_1958.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Girl_twirling_Hula_Hoop%2C_1958.jpg/330px-Girl_twirling_Hula_Hoop%2C_1958.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 3,
-"titulo": "File:SBB RABDe 500 bei Twann.jpg",
-"autor": "Kabelleger / David Gubler (https://www.bahnbilder.ch)",
-"licenca": "CC BY-SA 3.0",
-"licencaUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:SBB_RABDe_500_bei_Twann.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/SBB_RABDe_500_bei_Twann.jpg/330px-SBB_RABDe_500_bei_Twann.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"titulo": "File:Child playing with a toy cart and horse. -front- (9726037522).jpg",
+"autor": "Boston Public Library",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:Child_playing_with_a_toy_cart_and_horse._-front-_(9726037522).jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Child_playing_with_a_toy_cart_and_horse._-front-_%289726037522%29.jpg/330px-Child_playing_with_a_toy_cart_and_horse._-front-_%289726037522%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 4,
-"titulo": "File:Schloss Philippsruhe (Westseite).jpg",
-"autor": "Jörg Braukmann",
+"titulo": "File:Childrens' Toys 2.jpg",
+"autor": "Sumasa",
 "licenca": "CC BY-SA 4.0",
 "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Schloss_Philippsruhe_(Westseite).jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Schloss_Philippsruhe_%28Westseite%29.jpg/330px-Schloss_Philippsruhe_%28Westseite%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"pagina": "https://commons.wikimedia.org/wiki/File:Childrens%27_Toys_2.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Childrens%27_Toys_2.jpg/330px-Childrens%27_Toys_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 },
 {
 "n": 5,
-"titulo": "File:Grass seed 1.jpg",
-"autor": "Killarnee",
+"titulo": "File:Childrens' Toys 1.jpg",
+"autor": "Sumasa",
 "licenca": "CC BY-SA 4.0",
 "licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-"pagina": "https://commons.wikimedia.org/wiki/File:Grass_seed_1.jpg",
-"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Grass_seed_1.jpg/330px-Grass_seed_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+"pagina": "https://commons.wikimedia.org/wiki/File:Childrens%27_Toys_1.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Childrens%27_Toys_1.jpg/330px-Childrens%27_Toys_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
 }
 ]
-},
-"brinquedo": {
-"busca": "educational toys",
-"opcoes": []
 }
 }
