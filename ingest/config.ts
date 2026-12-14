@@ -72,7 +72,7 @@ export const CACHE_DIR = env('INGEST_CACHE_DIR', 'ingest/.cache');
 // Regras de alerta — limiares em um lugar só.
 export const REGRAS = {
   comprasSeguidas: { janelaDias: 30, minCompras: 3 },
-  empresaRecente: { diasMax: 180 },
+  empresaRecente: { diasMax: 180, minValor: 10000 }, // abaixo disso é ruído (e costuma ser MEI de pessoa comum)
   aditivos: { limitePct: 25, limiteReformaPct: 50 },  // Lei 14.133, art. 125
   precoUnitario: { acimaPct: 20, minCompras: 3 },
   concentracao: { minPct: 60, minValor: 100000 },

@@ -7,7 +7,7 @@ import { semAcento } from './normalize';
 const POR_DESCRICAO: [Categoria, RegExp][] = [
   ['diarias', /\bdiarias?\b|\bdiaria de viagem/],
   ['folha', /folha de pagamento|\bencargos\b|obrigacoes patronais|13o\.? ?sal|decimo terceiro|vencimentos e vantagens|contribuicao previdenciaria patronal|\bferias\b|rescis/],
-  ['combustivel', /combustive|oleo diesel|\bdiesel\b|gasolina|etanol|\barla\b|lubrificante/],
+  ['combustivel', /^(?!.*(filtro|bomba|mangueira|bico|injet|tanque|\bpecas?\b|conserto|manutenc|mecanic|retifica|lubrificante|oleo (de|para) motor|2 tempos|motor diesel)).*(combustive|oleo diesel|diesel s-?10|gasolina|etanol|\barla\b)/],
   ['eventos', /\bshows?\b|\bfestas?\b|festival|\bevento|palco|sonorizacao|locacao de som|iluminacao (cenica|de palco)|\bbanda\b|apresentacao artistica|artistic|decoracao natalina|\bnatal\b|carnaval|rodeio|aniversario do municipio|\bflag\b/],
   ['obras', /paviment|calcament|asfalt|\bcbuq\b|pedra|brita|cascalho|construc|reforma|ampliac|\bponte\b|bueiro|hora[- ]?maquina|retroescavadeira|escavadeira|motoniveladora|patrola|drenagem|\bobras?\b|meio-fio|tubos de concreto/],
   ['saude', /medicament|\bsaude\b|\bubs\b|\besf\b|\bconsultas?\b|\bexames?\b|hospital|medic[oa]s?\b|odontolog|ambulancia|pacientes?|farmacia|vacina|oxigenio|plantao|plantoes|laborator/],

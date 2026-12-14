@@ -160,6 +160,7 @@ export function detectarAlertas(e: Entrada): Alerta[] {
       const d = dias(f.dataAbertura, primeira);
       if (d < 0 || d > REGRAS.empresaRecente.diasMax) continue;
       const total = lista.reduce((s, x) => s + x.valorEmpenhado, 0);
+      if (total < REGRAS.empresaRecente.minValor) continue;
       out.push({
         chave: `empresa_recente:${e.ano}:${doc}`,
         regra: 'empresa_recente',

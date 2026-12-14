@@ -189,7 +189,7 @@ export function TelaRadar() {
             ))}
           </div>
           <div className="mt-1 flex gap-1">{combustivel.porMes.map((m) => <span key={m.mes} className="flex-1 text-center text-[11px] text-suave">{MESES_CURTOS[m.mes - 1].slice(0, 1).toUpperCase()}</span>)}</div>
-          <h3 className="mt-4 text-[14px] font-semibold text-suave">Postos que venderam</h3>
+          <h3 className="mt-4 text-[14px] font-semibold text-suave">Quem vendeu combustível</h3>
           <ul className="mt-2 space-y-2.5">
             {combustivel.fornecedores.map((f) => (
               <li key={f.nome}>

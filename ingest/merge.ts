@@ -158,7 +158,7 @@ export function montarBundle(f: Fontes): Bundle {
     const modalidade = lic?.modalidade ?? t?.modalidade ?? null;
     const aplicaLicitacao = tipo === 'PJ' || tipo === 'PF';
     const descricaoPublica = ocultarPacientes(s.descricao);
-    const categoria = tipo === 'FOLHA' ? 'folha' : categorizar(`${descricaoPublica} ${lic?.objetivo ?? ''}`, t?.elemento, t?.secretaria);
+    const categoria = tipo === 'FOLHA' || docApi === '29979036000140' ? 'folha' : categorizar(`${descricaoPublica} ${lic?.objetivo ?? ''}`, t?.elemento, t?.secretaria);
     const dataEst = estimativa?.datas.get(s.numeroEmpenho) ?? null;
 
     empenhos.push({

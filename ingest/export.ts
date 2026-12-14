@@ -239,7 +239,7 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
   const concentracao: F.Radar['concentracao'] = [];
   for (const [cat] of cats) {
     if (cat === 'folha' || cat === 'diarias') continue;
-    const doCat = gastos.filter((g) => g.categoria === cat && g.fornecedorId);
+    const doCat = gastos.filter((g) => g.categoria === cat && g.fornecedorId && (g.tipoCredor === 'PJ' || g.tipoCredor === 'PF'));
     const tot = doCat.reduce((s, g) => s + g.reservado, 0);
     if (!tot) continue;
     const m = new Map<number, { nome: string; valor: number }>();
@@ -296,7 +296,9 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
         porMes: Array.from({ length: mesAtual }, (_, i) => ({ mes: i + 1, valor: r2(comb.filter((g) => mesDe(g.data) === i + 1).reduce((s, g) => s + g.reservado, 0)) })),
         fornecedores: [...combForn.entries()]
           .map(([nome, x]) => ({ fornecedorId: x.id, nome, valor: r2(x.valor), pct: r1((100 * x.valor) / combTotal) }))
-          .sort((a, c) => c.valor - a.valor),
+          .sort((a, c) => c.valor - a.valor)
+          .filter((f, i) => i < 3 || f.pct >= 0.5)
+          .slice(0, 8),
       },
       precos,
       aditivos,
