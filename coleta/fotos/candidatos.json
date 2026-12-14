@@ -1516,7 +1516,62 @@
 },
 "cabo-hdmi": {
 "busca": "HDMI cable",
-"opcoes": []
+"opcoes": [
+{
+"n": 0,
+"titulo": "File:Computer HDMI cable (2026).jpg",
+"autor": "Gpkp",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Computer_HDMI_cable_(2026).jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Computer_HDMI_cable_%282026%29.jpg/330px-Computer_HDMI_cable_%282026%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Cable TV Box Connectors - RCA USB HDMI Cable Input Plugs.jpg",
+"autor": "Tony Webster",
+"licenca": "CC BY-SA 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Cable_TV_Box_Connectors_-_RCA_USB_HDMI_Cable_Input_Plugs.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Cable_TV_Box_Connectors_-_RCA_USB_HDMI_Cable_Input_Plugs.jpg/330px-Cable_TV_Box_Connectors_-_RCA_USB_HDMI_Cable_Input_Plugs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:HDMI Cable 1.JPG",
+"autor": "Kannan shanmugam,shanmugam studio, Kollam",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:HDMI_Cable_1.JPG",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/HDMI_Cable_1.JPG/330px-HDMI_Cable_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:HDMI-Connector.jpg",
+"autor": "Evan-Amos",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:HDMI-Connector.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/HDMI-Connector.jpg/330px-HDMI-Connector.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:HDMI CableEnd.jpg",
+"autor": "Pradeep717",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:HDMI_CableEnd.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/HDMI_CableEnd.jpg/330px-HDMI_CableEnd.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:HDMI Cable.JPG",
+"autor": "Kannan shanmugam,shanmugam studio, Kollam",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:HDMI_Cable.JPG",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/HDMI_Cable.JPG/330px-HDMI_Cable.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
+]
 },
 "disjuntor": {
 "busca": "circuit breakers panel",
@@ -1638,11 +1693,121 @@
 },
 "bateria": {
 "busca": "car battery",
-"opcoes": []
+"opcoes": [
+{
+"n": 0,
+"titulo": "File:Remy charg-o-matic car battery.jpg",
+"autor": "The ed17",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Remy_charg-o-matic_car_battery.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Remy_charg-o-matic_car_battery.jpg/330px-Remy_charg-o-matic_car_battery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Car battery.jpg",
+"autor": "Azorbli",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Car_battery.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Car_battery.jpg/330px-Car_battery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Auxiliary Battery & CTEK charger.jpg",
+"autor": "Stephan Ridgway from Brisbane, Australia",
+"licenca": "CC BY 2.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/2.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Auxiliary_Battery_%26_CTEK_charger.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Auxiliary_Battery_%26_CTEK_charger.jpg/330px-Auxiliary_Battery_%26_CTEK_charger.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:Batterie TUNDRA EFB.jpg",
+"autor": "Rombat france",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Batterie_TUNDRA_EFB.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Batterie_TUNDRA_EFB.jpg/330px-Batterie_TUNDRA_EFB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:An Advance Auto Parts store employee changes a car battery in a parking lot in front of the shop.jpg",
+"autor": "Harrison Keely",
+"licenca": "CC BY 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:An_Advance_Auto_Parts_store_employee_changes_a_car_battery_in_a_parking_lot_in_front_of_the_shop.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/An_Advance_Auto_Parts_store_employee_changes_a_car_battery_in_a_parking_lot_in_front_of_the_shop.jpg/330px-An_Advance_Auto_Parts_store_employee_changes_a_car_battery_in_a_parking_lot_in_front_of_the_shop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:Super Start Platinum Car Battery.jpg",
+"autor": "TaurusEmerald",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Super_Start_Platinum_Car_Battery.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Super_Start_Platinum_Car_Battery.jpg/330px-Super_Start_Platinum_Car_Battery.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
+]
 },
 "filtro": {
 "busca": "oil filter",
-"opcoes": []
+"opcoes": [
+{
+"n": 0,
+"titulo": "File:Engine oil filter cutaway.JPG",
+"autor": "Harrikkamies",
+"licenca": "Public domain",
+"licencaUrl": "",
+"pagina": "https://commons.wikimedia.org/wiki/File:Engine_oil_filter_cutaway.JPG",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Engine_oil_filter_cutaway.JPG/330px-Engine_oil_filter_cutaway.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 1,
+"titulo": "File:Oil filter beneath engine.JPG",
+"autor": "User Ballista on en.wikipedia",
+"licenca": "CC BY-SA 3.0",
+"licencaUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+"pagina": "https://commons.wikimedia.org/wiki/File:Oil_filter_beneath_engine.JPG",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Oil_filter_beneath_engine.JPG/330px-Oil_filter_beneath_engine.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 2,
+"titulo": "File:Olejový filtr s těsněním.jpg",
+"autor": "Voton.cz autodíly",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Olejov%C3%BD_filtr_s_t%C4%9Bsn%C4%9Bn%C3%ADm.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Olejov%C3%BD_filtr_s_t%C4%9Bsn%C4%9Bn%C3%ADm.jpg/330px-Olejov%C3%BD_filtr_s_t%C4%9Bsn%C4%9Bn%C3%ADm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 3,
+"titulo": "File:Oil filter and Fuel filter of UD Trucks,.jpg",
+"autor": "Mj-bird",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:Oil_filter_and_Fuel_filter_of_UD_Trucks,.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Oil_filter_and_Fuel_filter_of_UD_Trucks%2C.jpg/330px-Oil_filter_and_Fuel_filter_of_UD_Trucks%2C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 4,
+"titulo": "File:TRANSFORMER OIL FILTER MACHINE.jpg",
+"autor": "Arghyakamal.ray",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:TRANSFORMER_OIL_FILTER_MACHINE.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/TRANSFORMER_OIL_FILTER_MACHINE.jpg/330px-TRANSFORMER_OIL_FILTER_MACHINE.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+},
+{
+"n": 5,
+"titulo": "File:BEST FIX, Oil Filter,.jpg",
+"autor": "Mj-bird",
+"licenca": "CC BY-SA 4.0",
+"licencaUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+"pagina": "https://commons.wikimedia.org/wiki/File:BEST_FIX,_Oil_Filter,.jpg",
+"thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/BEST_FIX%2C_Oil_Filter%2C.jpg/330px-BEST_FIX%2C_Oil_Filter%2C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+}
+]
 },
 "oleo": {
 "busca": "motor oil",
