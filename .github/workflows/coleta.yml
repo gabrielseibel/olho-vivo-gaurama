@@ -1,0 +1,26 @@
+name: Coletar dados brutos oficiais
+
+on:
+  push:
+    branches: [coleta]
+    paths: [scripts/coletar_brutos.py, .github/workflows/coleta.yml]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  coletar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: Coletar (API da prefeitura, portal e TCE-RS)
+        run: python3 scripts/coletar_brutos.py
+      - name: Salvar na branch coleta
+        run: |
+          git config user.name "olho-vivo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add coleta
+          git commit -m "coleta: $(TZ=America/Sao_Paulo date '+%F %H:%M')" || exit 0
+          git push origin HEAD:coleta
