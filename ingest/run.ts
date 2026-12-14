@@ -46,7 +46,11 @@ async function main() {
   console.log(`    ${tce.length} registros do ano${tce.length ? '' : ' (seguindo só com a API da prefeitura)'}`);
 
   console.log('4/6 CNPJs (BrasilAPI, com cache no repositório)…');
-  const cnpjs = await enriquecerCnpjs([...sysEmpenhos, ...sysEmpenhosAnterior].map((e) => onlyDigits(e.cpfCnpj)));
+  // maiores fornecedores do ano primeiro (se o tempo acabar, os nomes que mais importam já estão lá)
+  const porValor = new Map<string, number>();
+  for (const e of sysEmpenhos.filter((x) => SYS523.entidades.includes(x.entidade))) porValor.set(onlyDigits(e.cpfCnpj), (porValor.get(onlyDigits(e.cpfCnpj)) ?? 0) + e.valor);
+  const prioridade = [...porValor.entries()].sort((a, b) => b[1] - a[1]).map(([c]) => c);
+  const cnpjs = await enriquecerCnpjs([...prioridade, ...sysEmpenhosAnterior.map((e) => onlyDigits(e.cpfCnpj))]);
 
   const historicoAnterior = tceAnterior.length
     ? Array.from({ length: 12 }, (_, i) => ({
