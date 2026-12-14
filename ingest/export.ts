@@ -370,7 +370,7 @@ export function paraArquivos(ds: F.Dataset) {
   };
 }
 
-export function gravarArquivos(ds: F.Dataset, dir = 'public/dados') {
+export function gravarArquivos(ds: F.Dataset, dir = `public/dados/${ds.resumo.ano}`) {
   mkdirSync(dir, { recursive: true });
   const tamanhos: string[] = [];
   for (const [nome, conteudo] of Object.entries(paraArquivos(ds))) {

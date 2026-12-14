@@ -103,7 +103,7 @@ function ItensDoGasto({ g, base }: { g: Gasto; base: string }) {
       </div>
     );
   }
-  return c ? <ItensDaCompra c={c} valor={g.reservado} fotos={dados.fotos} base={base.replace(/dados\/$/, '')} /> : null;
+  return c ? <ItensDaCompra c={c} valor={g.reservado} fotos={dados.fotos} base={base.replace(/dados\/(\d{4}\/)?$/, '')} /> : null;
 }
 
 function textoWhatsApp(g: Gasto, link: string | null, municipio: string, aprox: boolean) {

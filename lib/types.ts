@@ -240,3 +240,13 @@ export interface Dataset {
   /** endereço base dos arquivos estáticos (preenchido ao carregar), terminando em / */
   base?: string;
 }
+
+// ---- anos disponíveis (public/dados/anos.json, gerado por ingest/anos.ts) ----
+export interface InfoAno {
+  ano: number;
+  atualizadoEm: string;       // AAAA-MM-DD (dia da última coleta)
+  geradoEm: string | null;    // ISO com hora, quando houver
+  ultimoGasto: string;        // data do gasto mais recente nos dados
+  completo: boolean;          // ano já encerrado
+}
+export interface Anos { padrao: number; anos: InfoAno[] }

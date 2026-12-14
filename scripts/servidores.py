@@ -206,10 +206,16 @@ def coletar_tabela(html):
     return total, pessoas, fora
 
 
-def coletar_orgao(nome, valor_orgao):
-    """Folha mais recente do órgão; se o mês padrão vier vazio (folha ainda não publicada), tenta os anteriores."""
-    html = pesquisar({'orgao': valor_orgao} if valor_orgao != '0' else {})
+def coletar_orgao(nome, valor_orgao, alvo=None):
+    """Folha mais recente do órgão (ou a de `alvo` = (ano, mês)); se o mês vier vazio
+    (folha ainda não publicada), tenta os anteriores."""
+    if alvo:
+        html = pesquisar({'orgao': valor_orgao, 'mes': alvo[1], 'ano': alvo[0]})
+    else:
+        html = pesquisar({'orgao': valor_orgao} if valor_orgao != '0' else {})
     ano, mes = referencia(html)
+    if alvo and (ano, mes) != alvo:
+        log(f'  aviso: o portal devolveu {mes}/{ano} em vez de {alvo[1]}/{alvo[0]}')
     for _ in range(4):
         if re.search(r'rowCount:[1-9]', html):
             break
@@ -230,16 +236,18 @@ def arg(nome, padrao=None):
 def main():
     saida = arg('--saida', SAIDA)
     somente = arg('--somente')  # prefeitura | camara (testes)
+    # --ano 2025 [--mes 12]: folha de um mês de ano anterior (para o seletor de ano do site)
+    alvo = (int(arg('--ano')), int(arg('--mes', '12'))) if arg('--ano') else None
     html = req()
-    ano, mes = referencia(html)
+    ano, mes = alvo or referencia(html)
     if not ano or not mes:
         raise RuntimeError('não achei o mês de referência na página')
     ref = f'{ano}-{mes:02d}'
-    log(f'Folha mais recente no portal: {MESES[mes-1]}/{ano}')
+    log(f'Folha {"pedida" if alvo else "mais recente no portal"}: {MESES[mes-1]}/{ano}')
     ant = json.load(open(saida, encoding='utf-8')) if os.path.exists(saida) else {}
     if ant and '--forcar' not in sys.argv and not somente:
         idade = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(ant.get('coletadoEm', '2000-01-01T00:00:00+00:00'))).days
-        if ant.get('referencia') == ref and ant.get('camara') and idade < MAX_DIAS:
+        if ant.get('referencia') == ref and ant.get('camara') and (alvo or idade < MAX_DIAS):
             log(f'Mesma folha já coletada há {idade} dia(s); nada a fazer.')
             return
     orgao = selects(html).get('orgao')
@@ -247,12 +255,12 @@ def main():
     valores = {('camara' if 'CAMARA' in o.get_text().upper() else 'prefeitura'): o.get('value') for o in (s.find_all('option') if s else [])}
     out = dict(ant) if somente else {}
     if somente != 'camara':
-        p = coletar_orgao('Prefeitura', valores.get('prefeitura', '0'))
+        p = coletar_orgao('Prefeitura', valores.get('prefeitura', '0'), alvo)
         out.update(p)
     if somente != 'prefeitura':
         if 'camara' in valores:
             try:
-                out['camara'] = coletar_orgao('Câmara de Vereadores', valores['camara'])
+                out['camara'] = coletar_orgao('Câmara de Vereadores', valores['camara'], alvo)
             except Exception as e:  # a Câmara não pode derrubar a folha da prefeitura
                 log('  Câmara: falhou ->', e)
                 if ant.get('camara'):

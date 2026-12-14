@@ -17,6 +17,7 @@ import { lerArquivoOpcional, lerContratosJson, lerDiariasCsv } from './sources/p
 import { montarBundle } from './merge';
 import { gravarArquivos, paraDataset } from './export';
 import { lerPessoal } from './pessoal';
+import { gravarAnos } from './anos';
 import { gravarBundle } from './load';
 import { onlyDigits } from './normalize';
 
@@ -25,12 +26,20 @@ const flag = (n: string) => args.includes(`--${n}`);
 const valor = (n: string) => args[args.indexOf(`--${n}`) + 1];
 const hoje = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
 const ano = Number(flag('ano') ? valor('ano') : hoje.slice(0, 4));
+// Cada ano tem sua pasta (public/dados/2026/…); a folha do ano corrente fica em servidores.json,
+// a dos anos anteriores em servidores-<ano>.json (dezembro daquele ano).
+const anoCorrente = ano === Number(hoje.slice(0, 4));
+const saida = flag('saida') ? valor('saida') : `public/dados/${ano}`;
+const arquivoFolha = anoCorrente ? 'ingest/cache/servidores.json' : `ingest/cache/servidores-${ano}.json`;
+// data e hora da coleta, no fuso de Brasília (aparece no site como "atualizado em")
+const agora = new Date();
+const geradoEm = `${agora.toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' })}T${agora.toLocaleTimeString('sv-SE', { timeZone: 'America/Sao_Paulo', hour12: false })}-03:00`;
 const usarCache = flag('usar-cache');
 const semBanco = flag('sem-banco') || !DB.url;
 
 async function main() {
   const t0 = Date.now();
-  console.log(`▶ Olho Vivo Gaurama — sincronização ${ano} (entidades ${SYS523.entidades.join(', ') || 'todas'})`);
+  console.log(`▶ Olho Vivo ${MUNICIPIO.nome} — sincronização ${ano} (entidades ${SYS523.entidades.join(', ') || 'todas'})`);
 
   console.log('1/6 Empenhos do ano e do anterior (API da prefeitura, 1 chamada por minuto)…');
   const sysEmpenhos = await consultarEmpenhos(ano, usarCache);
@@ -104,15 +113,18 @@ async function main() {
   }
 
   const ds = paraDataset(bundle, { origem: 'oficial', hoje, idsFornecedor });
-  ds.pessoal = lerPessoal();
+  ds.geradoEm = geradoEm;
+  ds.pessoal = lerPessoal(arquivoFolha);
   console.log(ds.pessoal ? `    servidores: ${ds.pessoal.servidores.length} pessoas (folha ${ds.pessoal.referencia})` : '    servidores: sem dados (rode scripts/servidores.py)');
   // Proteção: nunca troca um snapshot bom por um vazio ou quebrado — o site segue com a última versão válida.
   if (ds.gastos.length < 100) {
     console.error(`✖ Só ${ds.gastos.length} gastos com data. public/dados mantido como estava.`);
     process.exit(2);
   }
-  const tamanhos = gravarArquivos(ds);
-  console.log(`✔ public/dados (${tamanhos}): ${ds.gastos.length} gastos, ${ds.alertas.length} alertas, em ${((Date.now() - t0) / 1000).toFixed(0)} s`);
+  const tamanhos = gravarArquivos(ds, saida);
+  const anos = gravarAnos();
+  console.log(`✔ ${saida} (${tamanhos}); anos no site: ${anos.anos.map((a) => a.ano).join(', ')}`);
+  console.log(`✔ ${saida}: ${ds.gastos.length} gastos, ${ds.alertas.length} alertas, em ${((Date.now() - t0) / 1000).toFixed(0)} s`);
 }
 
 main().catch((e) => {

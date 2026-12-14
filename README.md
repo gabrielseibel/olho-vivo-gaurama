@@ -168,6 +168,21 @@ uma foto de licença livre do Wikimedia Commons escolhida à mão (`public/fotos
 `ingest/fotos-escolhidas.json`, gravados por `scripts/escolher_fotos.py`). O site avisa que a foto é do tipo de
 produto, não do item comprado, e mostra autor e licença. Serviços e itens sem tipo ficam sem foto.
 
+## Anos (seletor no cabeçalho)
+
+Cada ano tem sua pasta em `public/dados/<ano>/` (resumo, extrato, compras, folha) e suas páginas:
+o ano padrão fica na raiz (`/`, `/gastos/`…) e os outros em `/2025/`, `/2025/gastos/`…, com os dados
+daquele ano já dentro do HTML. `public/dados/anos.json` lista os anos (gerado por `ingest/anos.ts`);
+o padrão é o mais recente, ou o da variável `ANO_PADRAO`.
+
+- O ano corrente é coletado todo dia. Os anteriores (por padrão os dois últimos; mude na variável do
+  repositório `ANOS_ANTERIORES`, ex.: `2025 2024 2023`) só quando a pasta não existe ou tem mais de 30 dias,
+  ou ao rodar o workflow à mão com "anos_anteriores = sim".
+- Folha dos anos anteriores: novembro de cada ano (`scripts/servidores.py --ano 2025 --mes 11`), o mesmo mês
+  da comparação, sem a distorção do 13º de dezembro.
+- O cabeçalho mostra até quando vão os dados ("Dados até…", ou "Ano completo") e quando foi a última coleta
+  ("Atualizado em… às…").
+
 ## Câmara de Vereadores
 
 A mesma página do portal tem o campo "Entidade": o coletor (`scripts/servidores.py`) lê a folha da Prefeitura
