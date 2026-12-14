@@ -8,6 +8,7 @@ import { LINKS, MUNICIPIO, REGRAS, limitesDoAno } from './config';
 import { formatarDocumento, modalidadeCidada } from './normalize';
 import { mediana } from './rules';
 import { compactar } from '../lib/compacto';
+import { creditoDaFoto, fotoDoItem } from './fotos';
 
 const r2 = (n: number) => Math.round(n * 100) / 100;
 const r1 = (n: number) => Math.round(n * 10) / 10;
@@ -78,12 +79,17 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
 
   // ---- itens das compras ligadas (produto, quantidade, preço) ----
   const compras: Record<string, F.Compra> = {};
+  const fotos: Record<string, F.FotoCredito> = {};
   for (const g of gastos) {
     if (!g.compraId || compras[g.compraId]) continue;
     const l = licPorKey.get(g.compraId)!;
     compras[g.compraId] = {
       rotulo: rotulo(l),
-      itens: l.itens.slice(0, 60).map((i) => [i.descricao, i.quantidade, i.unidade, i.valorUnitario, i.valorTotal]),
+      itens: l.itens.slice(0, 60).map((i) => {
+        const foto = fotoDoItem(i.descricao);
+        if (foto) fotos[foto] = creditoDaFoto(foto);
+        return foto ? [i.descricao, i.quantidade, i.unidade, i.valorUnitario, i.valorTotal, foto] : [i.descricao, i.quantidade, i.unidade, i.valorUnitario, i.valorTotal];
+      }),
     };
   }
 
@@ -278,6 +284,7 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
     fornecedores,
     alertas,
     compras,
+    fotos,
     radar: {
       diarias: !diarias.length ? {
         total: r2(diariasDeEmpenhos.reduce((s, d) => s + d.valor, 0)),

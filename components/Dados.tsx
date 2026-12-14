@@ -16,6 +16,7 @@ function carregar(url: string) {
         return {
           ...ds,
           gastos: gastosC ? descompactar(gastosC) : ds.gastos,
+          base: url.replace(/dataset\.json(\?.*)?$/, ''),
           qualidade: ds.qualidade ?? { datas: 'exatas', erroMedianoDias: 0, pagamentos: true, secretarias: true, modalidades: 'completas', fontes: [] },
         } as Dataset;
       });

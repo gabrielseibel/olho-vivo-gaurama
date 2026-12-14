@@ -5,7 +5,7 @@
 import { createContext, useContext, type ReactNode } from 'react';
 import type { Categoria } from '@/lib/types';
 
-export type Aba = 'resumo' | 'gastos' | 'empresas' | 'radar';
+export type Aba = 'resumo' | 'gastos' | 'empresas' | 'salarios' | 'radar';
 export type Filtro = 'sem-licitacao' | 'acima-50mil' | '7-dias';
 
 export interface Params {
@@ -14,6 +14,7 @@ export interface Params {
   q?: string;
   gasto?: string;
   empresa?: number;
+  servidor?: number;
 }
 
 export interface LinkProps {
@@ -47,6 +48,7 @@ export function paramsParaQuery(p: Params = {}) {
   if (p.q) q.set('q', p.q);
   if (p.gasto) q.set('e', p.gasto);
   if (p.empresa) q.set('empresa', String(p.empresa));
+  if (p.servidor) q.set('s', String(p.servidor));
   const s = q.toString();
   return s ? `?${s}` : '';
 }
@@ -58,5 +60,6 @@ export function queryParaParams(q: URLSearchParams): Params {
     q: q.get('q') || undefined,
     gasto: q.get('e') || undefined,
     empresa: Number(q.get('empresa')) || undefined,
+    servidor: Number(q.get('s')) || undefined,
   };
 }

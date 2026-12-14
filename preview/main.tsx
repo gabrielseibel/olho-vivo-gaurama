@@ -7,7 +7,7 @@ import { App } from '../components/App';
 import { DadosProvider } from '../components/Dados';
 import { NavProvider, type Aba, type LinkProps, type Nav, type Params } from '../components/nav';
 
-const ABAS: Aba[] = ['resumo', 'gastos', 'empresas', 'radar'];
+const ABAS: Aba[] = ['resumo', 'gastos', 'empresas', 'salarios', 'radar'];
 const abaDoHash = (): Aba => {
   const h = window.location.hash.slice(1) as Aba;
   return ABAS.includes(h) ? h : 'resumo';

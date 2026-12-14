@@ -6,6 +6,7 @@ import { TelaEmpresas } from './screens/Empresas';
 import { TelaGastos } from './screens/Gastos';
 import { TelaRadar } from './screens/Radar';
 import { TelaResumo } from './screens/Resumo';
+import { TelaSalarios } from './screens/Salarios';
 
 export function App({ aba, params }: { aba: Aba; params: Params }) {
   const ds = useDados();
@@ -14,6 +15,7 @@ export function App({ aba, params }: { aba: Aba; params: Params }) {
       {aba === 'resumo' && <TelaResumo />}
       {aba === 'gastos' && <TelaGastos params={params} />}
       {aba === 'empresas' && <TelaEmpresas params={params} />}
+      {aba === 'salarios' && <TelaSalarios params={params} />}
       {aba === 'radar' && <TelaRadar />}
     </Shell>
   );

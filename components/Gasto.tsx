@@ -1,6 +1,6 @@
 'use client';
 import { Check, ExternalLink, FileJson, Share2, Store } from 'lucide-react';
-import type { Alerta, Compra, Dataset, Gasto, ItemCompra } from '@/lib/types';
+import type { Alerta, Compra, Dataset, FotoCredito, Gasto, ItemCompra } from '@/lib/types';
 import { useState } from 'react';
 import { brl, dataCurta, dataLonga, mesAno, mesCurto } from './format';
 import { useDados } from './Dados';
@@ -60,22 +60,28 @@ function conciliar(c: Compra, valor: number): { itens: ItemCompra[]; modo: 'conf
   if (Math.abs(soma - valor) < 0.05) return { itens: c.itens, modo: 'confere' };
   const [i] = c.itens;
   if (c.itens.length === 1 && i[1] && i[3] != null && Math.abs(i[3] - valor) < 0.05) {
-    return { itens: [[i[0], i[1], i[2], valor / i[1], valor]], modo: 'calculado' };
+    return { itens: [[i[0], i[1], i[2], valor / i[1], valor, i[5]]], modo: 'calculado' };
   }
   return { itens: c.itens, modo: 'parte' };
 }
 
-export function ItensDaCompra({ c, valor }: { c: Compra; valor: number }) {
+export function ItensDaCompra({ c, valor, fotos, base = '' }: { c: Compra; valor: number; fotos?: Record<string, FotoCredito>; base?: string }) {
   const [todos, setTodos] = useState(false);
   const { itens, modo } = conciliar(c, valor);
   const visiveis = todos ? itens : itens.slice(0, 6);
+  const creditos = [...new Set(visiveis.map((i) => i[5]).filter((f): f is string => !!f && !!fotos?.[f]))].map((f) => fotos![f]);
   return (
     <section className="mt-5" aria-labelledby="itens">
       <h3 id="itens" className="text-[13px] font-semibold text-suave">Itens comprados</h3>
       <ul className="mt-2 divide-y divide-linha rounded-2xl border border-linha">
-        {visiveis.map(([d, q, u, vu, vt], k) => (
-          <li key={k} className="flex items-start justify-between gap-3 px-4 py-3">
-            <span className="min-w-0">
+        {visiveis.map(([d, q, u, vu, vt, foto], k) => (
+          <li key={k} className="flex items-start gap-3 px-4 py-3">
+            {foto && fotos?.[foto] && (
+              // eslint-disable-next-line @next/next/no-img-element
+              <img src={`${base}fotos/${foto}.jpg`} alt={`Imagem ilustrativa: ${fotos[foto].nome}`} loading="lazy" decoding="async" width={56} height={56}
+                className="h-14 w-14 shrink-0 rounded-xl bg-slate-100 object-cover" />
+            )}
+            <span className="min-w-0 flex-1">
               <span className="block text-[15px] font-semibold leading-snug">{d}</span>
               <span className="num mt-0.5 block text-[13.5px] text-suave">
                 {quantidade(q, u)}{vu != null && vu > 0 ? ` × ${brl(vu)}` : ''}
@@ -95,6 +101,17 @@ export function ItensDaCompra({ c, valor }: { c: Compra; valor: number }) {
         {modo === 'calculado' && `Itens da ${c.rotulo}. O sistema da prefeitura registrou o valor total no campo do preço unitário; o preço por unidade foi calculado dividindo o total pela quantidade.`}
         {modo === 'parte' && `Itens e preços de referência da ${c.rotulo}. Este gasto pode ser só uma parte dessa compra.`}
       </p>
+      {creditos.length > 0 && (
+        <p className="mt-1.5 text-[12px] leading-relaxed text-suave">
+          Fotos ilustrativas do tipo de produto, não do item comprado. Créditos (Wikimedia Commons; fotos recortadas e reduzidas):{' '}
+          {creditos.map((f, i) => (
+            <span key={f.pagina}>
+              {i > 0 && '; '}
+              <a href={f.pagina} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">{f.nome}</a>, {f.autor || 'autor no link'}, {f.licenca}
+            </span>
+          ))}.
+        </p>
+      )}
     </section>
   );
 }
@@ -111,7 +128,7 @@ function textoWhatsApp(g: Gasto, link: string | null, municipio: string) {
   return linhas.filter(Boolean).join('\n');
 }
 
-export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alertas: Alerta[]; ds: Pick<Dataset, 'links' | 'municipio' | 'origem' | 'qualidade' | 'compras'>; aoVerEmpresa?: (id: number) => void }) {
+export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alertas: Alerta[]; ds: Pick<Dataset, 'links' | 'municipio' | 'origem' | 'qualidade' | 'compras' | 'fotos' | 'base'>; aoVerEmpresa?: (id: number) => void }) {
   const cat = CATEGORIAS[g.categoria];
   const q = ds.qualidade;
   const meus = alertas.filter((a) => g.alertas.includes(a.id));
@@ -147,7 +164,7 @@ export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alert
 
       <h3 className="mt-5 text-[13px] font-semibold text-suave">O que foi comprado</h3>
       <p className="mt-1 text-[16px] leading-relaxed">{g.descricao}</p>
-      {g.compraId && ds.compras?.[g.compraId] && <ItensDaCompra c={ds.compras[g.compraId]} valor={g.reservado} />}
+      {g.compraId && ds.compras?.[g.compraId] && <ItensDaCompra c={ds.compras[g.compraId]} valor={g.reservado} fotos={ds.fotos} base={ds.base} />}
 
       {meus.map((a) => (
         <div key={a.id} className={cx('mt-4 rounded-2xl p-4', a.severidade === 'atencao' ? 'bg-alerta-fundo/60' : 'bg-atencao-fundo/60')}>

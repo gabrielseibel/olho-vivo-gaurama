@@ -1,5 +1,5 @@
 'use client';
-import { ChevronRight, TrendingDown, TrendingUp } from 'lucide-react';
+import { ChevronRight, IdCard, TrendingDown, TrendingUp } from 'lucide-react';
 import { useDados } from '../Dados';
 import { Detalhes, usePilha } from '../Detalhes';
 import { LinhaGasto } from '../Gasto';
@@ -172,6 +172,19 @@ export function TelaResumo() {
           </ol>
         </Cartao>
       </section>
+
+      {ds.pessoal && ds.pessoal.servidores.length > 0 && (
+        <Link aba="salarios" className="flex items-center gap-4 rounded-2xl border border-linha bg-white p-4 active:bg-slate-50">
+          <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-marca-claro text-marca"><IdCard size={24} aria-hidden /></span>
+          <span className="min-w-0 flex-1">
+            <span className="block text-[16px] font-bold">Salários dos servidores</span>
+            <span className="block text-[14px] leading-snug text-suave">
+              Folha de {nomeMes(Number(ds.pessoal.referencia.slice(5, 7)))}: {porExtenso(ds.pessoal.servidores.reduce((t, x) => t + x.total, 0))} para {int(ds.pessoal.servidores.length)} pessoas. Veja quem recebe quanto.
+            </span>
+          </span>
+          <ChevronRight size={20} className="shrink-0 text-suave" aria-hidden />
+        </Link>
+      )}
 
       <Link aba="radar" className="flex items-center gap-4 rounded-2xl border border-linha bg-white p-4 active:bg-slate-50">
         <span className="num inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-alerta-fundo text-[20px] font-extrabold text-alerta">{ds.alertas.length}</span>

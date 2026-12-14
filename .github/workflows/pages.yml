@@ -30,6 +30,16 @@ jobs:
 
       # Busca os dados oficiais todo dia, ao rodar manualmente, ou num push com "[sincronizar]" na mensagem.
       # Para desligar: variável do repositório SINCRONIZAR = false. Se falhar, o site sai com o último snapshot bom.
+      # Folha de pagamento (Relação de Servidores/Remunerações do portal). Só recoleta quando sai folha nova
+      # ou a última coleta tem mais de 6 dias. Se falhar, fica a coleta anterior.
+      - name: Buscar servidores e salários
+        if: vars.SINCRONIZAR != 'false' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[sincronizar]'))
+        continue-on-error: true
+        timeout-minutes: 15
+        run: |
+          pip install -q beautifulsoup4
+          python3 -u scripts/servidores.py
+
       - name: Buscar dados oficiais
         id: sync
         if: vars.SINCRONIZAR != 'false' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[sincronizar]'))

@@ -151,3 +151,19 @@ superfaturamento.
 2. Confirmar o layout do CSV do TCE-RS e ajustar `ALIASES`.
 3. Exportar diárias e contratos/aditivos (portal ou LicitaCon) e apontar `DIARIAS_CSV` e `CONTRATOS_JSON`.
 4. Publicar o site e definir `NEXT_PUBLIC_SITE_URL` para o link de compartilhamento no WhatsApp.
+
+## Salários dos servidores
+
+A guia **Salários** vem da página "Relação de Servidores/Remunerações" do Portal da Transparência
+(`scripts/servidores.py`, rodado pelo GitHub Actions antes do `ingest`). Mostra o salário **bruto** do mês mais
+recente, a função, o setor, o vínculo (concursado, contrato temporário, cargo em comissão, agente político) e
+as funções gratificadas (FG). Por privacidade, a coleta não lê descontos, junta em "outros" parcelas que revelam
+vida pessoal (salário-maternidade, abono de aniversário) e não lista por nome aposentados, pensionistas,
+estagiários e menores aprendizes (só os totais).
+
+## Fotos ilustrativas dos itens
+
+Cada item comprado cai num tipo de produto (`ingest/fotos-categorias.json`, regras sobre a descrição). Cada tipo tem
+uma foto de licença livre do Wikimedia Commons escolhida à mão (`public/fotos/`, créditos em
+`ingest/fotos-escolhidas.json`, gravados por `scripts/escolher_fotos.py`). O site avisa que a foto é do tipo de
+produto, não do item comprado, e mostra autor e licença. Serviços e itens sem tipo ficam sem foto.

@@ -1,6 +1,6 @@
 'use client';
 import { useState, type ReactNode } from 'react';
-import { BookOpen, Building2, Radar, ReceiptText, WalletCards } from 'lucide-react';
+import { BookOpen, Building2, IdCard, Radar, ReceiptText, WalletCards } from 'lucide-react';
 import type { Dataset } from '@/lib/types';
 import { dataLonga } from './format';
 import { GLOSSARIO } from './labels';
@@ -12,6 +12,7 @@ const ABAS: { aba: Aba; nome: string; Icone: typeof Radar }[] = [
   { aba: 'resumo', nome: 'Resumo', Icone: WalletCards },
   { aba: 'gastos', nome: 'Gastos', Icone: ReceiptText },
   { aba: 'empresas', nome: 'Empresas', Icone: Building2 },
+  { aba: 'salarios', nome: 'Salários', Icone: IdCard },
   { aba: 'radar', nome: 'Radar', Icone: Radar },
 ];
 
@@ -53,14 +54,14 @@ export function Shell({ aba, ds, children }: { aba: Aba; ds: Pick<Dataset, 'orig
       <main className="pb-nav">{children}</main>
 
       <nav aria-label="Seções" className="fixed inset-x-0 bottom-0 z-40 mx-auto max-w-[520px] border-t border-linha bg-white/95 backdrop-blur" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
-        <ul className="grid grid-cols-4">
+        <ul className="grid grid-cols-5">
           {ABAS.map(({ aba: a, nome, Icone }) => {
             const ativo = a === aba;
             return (
               <li key={a}>
                 <Link aba={a} aria-current={ativo ? 'page' : undefined}
-                  className={cx('flex h-[64px] flex-col items-center justify-center gap-1 text-[12px] font-semibold', ativo ? 'text-marca' : 'text-suave')}>
-                  <span className={cx('inline-flex h-8 w-14 items-center justify-center rounded-full transition-colors', ativo && 'bg-marca-claro')}>
+                  className={cx('flex h-[64px] flex-col items-center justify-center gap-1 text-[11.5px] font-semibold', ativo ? 'text-marca' : 'text-suave')}>
+                  <span className={cx('inline-flex h-8 w-12 items-center justify-center rounded-full transition-colors', ativo && 'bg-marca-claro')}>
                     <Icone size={21} strokeWidth={ativo ? 2.4 : 2} aria-hidden />
                   </span>
                   {nome}

@@ -45,6 +45,7 @@ export const LINKS = {
   licitacoes: `${SYS523.base}/publico/licitacoes.xhtml`,
   dadosAbertos: `${SYS523.base}/publico/dadosPublicos.xhtml`,
   apiEmpenho: `${SYS523.base}/webresources/api/consultar-empenhos`,
+  servidores: `${SYS523.base}/publico/remuneracao.xhtml`,
 };
 
 export const TCE = {

@@ -16,6 +16,7 @@ import { enriquecerCnpjs } from './sources/cnpj';
 import { lerArquivoOpcional, lerContratosJson, lerDiariasCsv } from './sources/portal';
 import { montarBundle } from './merge';
 import { paraArquivo, paraDataset } from './export';
+import { lerPessoal } from './pessoal';
 import { gravarBundle } from './load';
 import { onlyDigits } from './normalize';
 
@@ -103,6 +104,8 @@ async function main() {
   }
 
   const ds = paraDataset(bundle, { origem: 'oficial', hoje, idsFornecedor });
+  ds.pessoal = lerPessoal();
+  console.log(ds.pessoal ? `    servidores: ${ds.pessoal.servidores.length} pessoas (folha ${ds.pessoal.referencia})` : '    servidores: sem dados (rode scripts/servidores.py)');
   // Proteção: nunca troca um snapshot bom por um vazio ou quebrado — o site segue com a última versão válida.
   if (ds.gastos.length < 100) {
     console.error(`✖ Só ${ds.gastos.length} gastos com data. public/dataset.json mantido como estava.`);

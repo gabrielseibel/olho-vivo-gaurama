@@ -37,8 +37,11 @@ export interface Gasto {
   compraId?: string | null;   // licitação/dispensa ligada (itens em Dataset.compras)
 }
 
-/** [descrição, quantidade, unidade, valor unitário, valor total] — como vêm da API de licitações. */
-export type ItemCompra = [string, number | null, string | null, number | null, number | null];
+/** [descrição, quantidade, unidade, valor unitário, valor total, foto ilustrativa?] — como vêm da API de licitações. */
+export type ItemCompra = [string, number | null, string | null, number | null, number | null, (string | null)?];
+
+/** Crédito de uma foto ilustrativa (Wikimedia Commons). */
+export interface FotoCredito { nome: string; titulo: string; autor: string; licenca: string; licencaUrl: string; pagina: string }
 
 export interface Compra {
   rotulo: string;             // "Dispensa por pequeno valor nº 1312/2026"
@@ -161,17 +164,55 @@ export interface Qualidade {
   fontes: string[];
 }
 
+// ---- servidores e salários (Portal da Transparência: Relação de Servidores/Remunerações) ----
+export type Vinculo = 'concursado' | 'contratado' | 'cc' | 'politico' | 'outro';
+export type ParteSalario = 'salario' | 'adicionais' | 'extras' | 'gratificacoes' | 'outros';
+
+export interface VinculoServidor {
+  funcao: string;
+  setor: string;              // "Educação, Cultura e Turismo"
+  lotacao: string | null;     // complemento técnico da lotação no sistema
+  vinculo: Vinculo;
+  regime: string;             // como o portal escreve ("Efetivo", "Contrato Temporário"…)
+  cc: string | null;          // "CC4"
+  admissao: string | null;    // ISO
+  rescisao: string | null;    // ISO
+  bruto: number;
+  partes: Partial<Record<ParteSalario, number>>;
+  fg: string[];               // nomes das funções gratificadas/gratificações recebidas
+}
+
+export interface Servidor {
+  id: number;
+  posicao: number;
+  nome: string;
+  total: number;              // soma dos vínculos no mês
+  vinculos: VinculoServidor[];
+}
+
+export interface Pessoal {
+  referencia: string;         // "2026-11"
+  coletadoEm: string;
+  fonte: string;
+  servidores: Servidor[];
+  fora: { aposentadosPensionistas: { n: number; total: number }; estagiariosAprendizes: { n: number; total: number } };
+}
+
 export interface Dataset {
   geradoEm: string;
   origem: 'exemplo' | 'oficial';
   qualidade: Qualidade;
   municipio: { nome: string; uf: string; ibge: string; populacao: number; fontePopulacao: string };
   limitesDispensa: { ano: number; obras: number; compras: number; fonte: string };
-  links: { portal: string; despesas: string; licitacoes: string; dadosAbertos: string; apiEmpenho: string };
+  links: { portal: string; despesas: string; licitacoes: string; dadosAbertos: string; apiEmpenho: string; servidores?: string };
   resumo: Resumo;
   gastos: Gasto[];
   fornecedores: Fornecedor[];
   alertas: Alerta[];
   radar: Radar;
   compras?: Record<string, Compra>;
+  pessoal?: Pessoal | null;
+  fotos?: Record<string, FotoCredito>;
+  /** endereço base dos arquivos estáticos (preenchido ao carregar) */
+  base?: string;
 }

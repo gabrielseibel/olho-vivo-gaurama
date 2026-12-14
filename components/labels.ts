@@ -2,7 +2,7 @@ import {
   Fuel, GraduationCap, HardHat, HeartPulse, Music4, Package, Route, Users,
   type LucideIcon,
 } from 'lucide-react';
-import type { Categoria, StatusGasto, Regra } from '@/lib/types';
+import type { Categoria, ParteSalario, StatusGasto, Regra, Vinculo } from '@/lib/types';
 
 export const CATEGORIAS: Record<Categoria, { nome: string; curto: string; Icone: LucideIcon; cor: string; fundo: string }> = {
   obras: { nome: 'Obras e estradas', curto: 'Obras', Icone: HardHat, cor: '#7C5A2E', fundo: '#F3EBDD' },
@@ -30,7 +30,26 @@ export const GLOSSARIO: { termo: string; tecnico: string; explicacao: string }[]
   { termo: 'Quem recebeu', tecnico: 'Credor ou favorecido', explicacao: 'A empresa, entidade ou pessoa que recebe o pagamento.' },
   { termo: 'Aditivo', tecnico: 'Termo aditivo', explicacao: 'Mudança num contrato já assinado: mais valor, mais prazo ou ambos. A lei limita os acréscimos de valor a 25% (50% em reformas).' },
   { termo: 'Diária', tecnico: 'Diária de viagem', explicacao: 'Valor pago ao servidor para cobrir alimentação e hospedagem quando ele viaja a trabalho.' },
+  { termo: 'Salário bruto', tecnico: 'Total de proventos', explicacao: 'Tudo o que a pessoa recebeu no mês antes dos descontos (INSS, imposto de renda e outros).' },
+  { termo: 'CC', tecnico: 'Cargo em comissão', explicacao: 'Cargo de confiança, de livre nomeação e exoneração pelo prefeito. Não exige concurso. O número (CC2, CC4…) é o nível do cargo.' },
+  { termo: 'FG', tecnico: 'Função gratificada', explicacao: 'Valor a mais pago a um servidor que assume uma função de chefia, direção ou coordenação, além do próprio cargo.' },
 ];
+
+export const VINCULOS: Record<Vinculo, { nome: string; curto: string; explicacao: string }> = {
+  concursado: { nome: 'Concursados', curto: 'Concursado', explicacao: 'Servidor efetivo: entrou por concurso público.' },
+  contratado: { nome: 'Contratos temporários', curto: 'Contratado', explicacao: 'Contratado por tempo determinado, sem ser servidor efetivo.' },
+  cc: { nome: 'Cargos em comissão (CC)', curto: 'CC', explicacao: 'Cargo de confiança, de livre nomeação e exoneração pelo prefeito. Não exige concurso.' },
+  politico: { nome: 'Prefeito, vice e secretários', curto: 'Agente político', explicacao: 'Prefeito, vice-prefeito e secretários municipais. Recebem subsídio fixado em lei.' },
+  outro: { nome: 'Outros vínculos', curto: 'Outro vínculo', explicacao: 'Conselheiros tutelares e outros vínculos que o portal registra como "sem enquadramento" ou CLT.' },
+};
+
+export const PARTES: Record<ParteSalario, string> = {
+  salario: 'Salário ou subsídio',
+  adicionais: 'Adicionais (tempo de serviço, insalubridade…)',
+  extras: 'Horas extras e convocações',
+  gratificacoes: 'Função gratificada e gratificações',
+  outros: 'Outros valores do mês',
+};
 
 export const NOME_REGRA: Record<Regra, string> = {
   compras_seguidas: 'Várias compras seguidas',
