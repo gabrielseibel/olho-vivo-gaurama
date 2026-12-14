@@ -72,8 +72,20 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
       status,
       fonteRecurso: e.fonteRecurso ?? '',
       alertas: alertasPorGasto.get(e.key) ?? [],
+      compraId: l && l.itens.length ? l.key : null,
     };
   });
+
+  // ---- itens das compras ligadas (produto, quantidade, preço) ----
+  const compras: Record<string, F.Compra> = {};
+  for (const g of gastos) {
+    if (!g.compraId || compras[g.compraId]) continue;
+    const l = licPorKey.get(g.compraId)!;
+    compras[g.compraId] = {
+      rotulo: rotulo(l),
+      itens: l.itens.slice(0, 60).map((i) => [i.descricao, i.quantidade, i.unidade, i.valorUnitario, i.valorTotal]),
+    };
+  }
 
   // ---- fornecedores (ranking) ----
   const porForn = new Map<string, F.Gasto[]>();
@@ -265,6 +277,7 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
     gastos,
     fornecedores,
     alertas,
+    compras,
     radar: {
       diarias: !diarias.length ? {
         total: r2(diariasDeEmpenhos.reduce((s, d) => s + d.valor, 0)),

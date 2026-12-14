@@ -34,6 +34,15 @@ export interface Gasto {
   status: StatusGasto;
   fonteRecurso: string;
   alertas: number[];
+  compraId?: string | null;   // licitação/dispensa ligada (itens em Dataset.compras)
+}
+
+/** [descrição, quantidade, unidade, valor unitário, valor total] — como vêm da API de licitações. */
+export type ItemCompra = [string, number | null, string | null, number | null, number | null];
+
+export interface Compra {
+  rotulo: string;             // "Dispensa por pequeno valor nº 1312/2026"
+  itens: ItemCompra[];
 }
 
 export interface Fornecedor {
@@ -164,4 +173,5 @@ export interface Dataset {
   fornecedores: Fornecedor[];
   alertas: Alerta[];
   radar: Radar;
+  compras?: Record<string, Compra>;
 }

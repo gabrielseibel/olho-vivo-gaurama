@@ -4,9 +4,9 @@
 import type { Gasto } from './types';
 
 const CHAVES = ['numero', 'data', 'quemRecebeu', 'documento', 'fornecedorId', 'tipoCredor', 'descricao', 'secretaria', 'categoria',
-  'modalidade', 'semLicitacao', 'licitacao', 'reservado', 'entregue', 'transferido', 'status', 'fonteRecurso', 'alertas'] as const;
+  'modalidade', 'semLicitacao', 'licitacao', 'reservado', 'entregue', 'transferido', 'status', 'fonteRecurso', 'alertas', 'compraId'] as const;
 const DICIONARIO = new Set<string>(['data', 'quemRecebeu', 'documento', 'tipoCredor', 'secretaria', 'categoria', 'modalidade',
-  'licitacao', 'status', 'fonteRecurso']);
+  'licitacao', 'status', 'fonteRecurso', 'compraId']);
 
 export interface GastosCompactos { ano: number; chaves: string[]; dic: Record<string, unknown[]>; linhas: unknown[][] }
 
