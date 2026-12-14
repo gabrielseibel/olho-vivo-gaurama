@@ -1,0 +1,5471 @@
+{
+ "DadosAbertos.aspx": {
+  "campos": [
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATE",
+    "valor": "/wEPDwUJNDY3NTMxOTA5D2QWAmYPZBYCAgMPZBYMAgEPZBYCZg9kFgJmD2QW",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATEGENERATOR",
+    "valor": "6B71BC1F",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__EVENTVALIDATION",
+    "valor": "/wEdACsXq8papB6E+XWpnvfQ1knER9gu/UbNWL2ybzWE7qQV0z7y8HeJ/LIA",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton3",
+    "valor": "Site Prefeitura",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton6",
+    "valor": "Site Câmara",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button4",
+    "valor": "A",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button1",
+    "valor": "A+",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button2",
+    "valor": "A-",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button3",
+    "valor": "Alto Contraste",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton5",
+    "valor": "Redes Sociais",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$ASPxFormLayout1$ASPxTextBox1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$ASPxFormLayout1$ImageButton1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_mes",
+    "valor": "",
+    "texto": "Informe o Mes JANEIRO FEVEREIRO MARÇO ABRIL MAIO JUNHO JULHO",
+    "href": "",
+    "opcoes": [
+     [
+      "0",
+      "Informe o Mes"
+     ],
+     [
+      "1",
+      "JANEIRO"
+     ],
+     [
+      "2",
+      "FEVEREIRO"
+     ],
+     [
+      "3",
+      "MARÇO"
+     ],
+     [
+      "4",
+      "ABRIL"
+     ],
+     [
+      "5",
+      "MAIO"
+     ],
+     [
+      "6",
+      "JUNHO"
+     ],
+     [
+      "7",
+      "JULHO"
+     ],
+     [
+      "8",
+      "AGOSTO"
+     ],
+     [
+      "9",
+      "SETEMBRO"
+     ],
+     [
+      "10",
+      "OUTUBRO"
+     ],
+     [
+      "11",
+      "NOVEMBRO"
+     ],
+     [
+      "12",
+      "DEZEMBRO"
+     ]
+    ]
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_Ano",
+    "valor": "",
+    "texto": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 ",
+    "href": "",
+    "opcoes": [
+     [
+      "2026",
+      "2026"
+     ],
+     [
+      "2025",
+      "2025"
+     ],
+     [
+      "2024",
+      "2024"
+     ],
+     [
+      "2023",
+      "2023"
+     ],
+     [
+      "2022",
+      "2022"
+     ],
+     [
+      "2021",
+      "2021"
+     ],
+     [
+      "2020",
+      "2020"
+     ],
+     [
+      "2019",
+      "2019"
+     ],
+     [
+      "2018",
+      "2018"
+     ],
+     [
+      "2017",
+      "2017"
+     ],
+     [
+      "2016",
+      "2016"
+     ],
+     [
+      "2015",
+      "2015"
+     ],
+     [
+      "2014",
+      "2014"
+     ],
+     [
+      "2013",
+      "2013"
+     ],
+     [
+      "2012",
+      "2012"
+     ],
+     [
+      "2011",
+      "2011"
+     ],
+     [
+      "2010",
+      "2010"
+     ],
+     [
+      "2009",
+      "2009"
+     ],
+     [
+      "2008",
+      "2008"
+     ],
+     [
+      "2007",
+      "2007"
+     ],
+     [
+      "2006",
+      "2006"
+     ],
+     [
+      "2005",
+      "2005"
+     ]
+    ]
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxSpinEdit1",
+    "valor": "2026",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxButton7",
+    "valor": "DADOS ABERTOS POR API",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxButton1",
+    "valor": "CONSULTA PÚBLICA BOLSA FAMÍLIA",
+    "texto": "",
+    "href": ""
+   }
+  ],
+  "tabelas": [],
+  "textoInicio": " OBRAS PUBLICAÇÕES RESUMIDAS RREO e RGF AVALIAÇÃO METAS FISCAIS - Art. 9º LC 101 PUBLICAÇÃO CONTAS PÚBLICAS PRESTAÇÃO DE CONTAS P P A - L D O - L O A DEMONSTRAÇÕES CONTÁBEIS (NBCT 16.6 (R1) Item 11) Lei 13019 - Transferências OSC INFORMAÇÕES DOS SERVIDORES INFORMAÇÕES DOS ESTAGIÁRIOS INFORMAÇÕES DOS TERCEIRIZADOS OBRAS PLANO DE AÇÃO PARA ATENDIMENTO AO SIAFIC DIVIDA ATIVA MUNICIPAL CONVÊNIOS , ACORDOS E TRANSFERÊNCIAS EDUCAÇÃO SAÚDE PROJETOS CULTURAIS RENÚNCIAS DE RECEITAS EMENDAS PARLAMENTARES RADAR DA TRANSPARÊNCIA LEGISLAÇÃO DOCUMENTOS EM GRAU DE SIGILO EMPRESAS SANCIONADAS TRANSPARÊNCIA TCE CONCURSOS E EDITAIS CONTRATAÇÕES ANUAIS ORDEM CRONOLÓGICA DE PAGAMENTOS LEI DE PROTEÇÃO DE DADOS RELATÓRIO DE GESTÃO OU ATIVIDADES ATAS DE ADESÃO BENEFICIÁRIOS DAS DESONERAÇÕES TRIBUTÁRIAS DECISÃO DE APRECIAÇÃO OU JULGAMENTOS DAS CONTAS PELO TRIBUNAL DE CONTAS DESONERAÇÕES TRIBUTÁRIAS CONCEDIDAS E FUNDAMENTAÇÃO LEGAL INDIVIDUALIZADA LEI GOVERNO DIGITAL PERGUNTAS E RESPOSTAS MAIS FREQUENTES RELACIONADAS AS ATIVIDADES ENVOLVIDAS PESQUISA DE SATISFAÇÃO PLANO DE CONTRATAÇÕES ANUAL RESULTADO DO JULGAMENTO DAS CONTAS DO CHEFE DO PODER EXECUTIVO PELO PODER LEGISLATIVO PLANO ESTRATÉGICO INSTITUCIONAL CADPREV - Consultar Informações ASSISTÊNCIA SOCIAL DADOS ABERTOS POR API COVID T A B E L A DE V A L O R E S R E L A Ç Ã O D E D I Á R I A S Serviços : Certidões Online Nota Fiscal de Serviços Eletronica (NFSe) Emissão de Carnes do IPTU Exercício DADOS ABERTOS POR API CONSULTA PÚBLICA BOLSA FAMÍLIA"
+ },
+ "Despesas.aspx": {
+  "campos": [
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATE",
+    "valor": "/wEPDwUKLTMxMzc1NjUxMw9kFgJmD2QWAgIDD2QWDAIBD2QWAmYPZBYCZg9k",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATEGENERATOR",
+    "valor": "03FDEB1B",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__EVENTVALIDATION",
+    "valor": "/wEdACspXGHZJ/LrXAqPIzrQALQvR9gu/UbNWL2ybzWE7qQV0z7y8HeJ/LIA",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton3",
+    "valor": "Site Prefeitura",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton6",
+    "valor": "Site Câmara",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button4",
+    "valor": "A",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button1",
+    "valor": "A+",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button2",
+    "valor": "A-",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button3",
+    "valor": "Alto Contraste",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton5",
+    "valor": "Redes Sociais",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$ASPxFormLayout1$ASPxTextBox1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$ASPxFormLayout1$ImageButton1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_mes",
+    "valor": "",
+    "texto": "Informe o Mes JANEIRO FEVEREIRO MARÇO ABRIL MAIO JUNHO JULHO",
+    "href": "",
+    "opcoes": [
+     [
+      "0",
+      "Informe o Mes"
+     ],
+     [
+      "1",
+      "JANEIRO"
+     ],
+     [
+      "2",
+      "FEVEREIRO"
+     ],
+     [
+      "3",
+      "MARÇO"
+     ],
+     [
+      "4",
+      "ABRIL"
+     ],
+     [
+      "5",
+      "MAIO"
+     ],
+     [
+      "6",
+      "JUNHO"
+     ],
+     [
+      "7",
+      "JULHO"
+     ],
+     [
+      "8",
+      "AGOSTO"
+     ],
+     [
+      "9",
+      "SETEMBRO"
+     ],
+     [
+      "10",
+      "OUTUBRO"
+     ],
+     [
+      "11",
+      "NOVEMBRO"
+     ],
+     [
+      "12",
+      "DEZEMBRO"
+     ]
+    ]
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_Ano",
+    "valor": "",
+    "texto": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 ",
+    "href": "",
+    "opcoes": [
+     [
+      "2026",
+      "2026"
+     ],
+     [
+      "2025",
+      "2025"
+     ],
+     [
+      "2024",
+      "2024"
+     ],
+     [
+      "2023",
+      "2023"
+     ],
+     [
+      "2022",
+      "2022"
+     ],
+     [
+      "2021",
+      "2021"
+     ],
+     [
+      "2020",
+      "2020"
+     ],
+     [
+      "2019",
+      "2019"
+     ],
+     [
+      "2018",
+      "2018"
+     ],
+     [
+      "2017",
+      "2017"
+     ],
+     [
+      "2016",
+      "2016"
+     ],
+     [
+      "2015",
+      "2015"
+     ],
+     [
+      "2014",
+      "2014"
+     ],
+     [
+      "2013",
+      "2013"
+     ],
+     [
+      "2012",
+      "2012"
+     ],
+     [
+      "2011",
+      "2011"
+     ],
+     [
+      "2010",
+      "2010"
+     ],
+     [
+      "2009",
+      "2009"
+     ],
+     [
+      "2008",
+      "2008"
+     ],
+     [
+      "2007",
+      "2007"
+     ],
+     [
+      "2006",
+      "2006"
+     ],
+     [
+      "2005",
+      "2005"
+     ]
+    ]
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxButton1",
+    "valor": "CONSULTA PÚBLICA BOLSA FAMÍLIA",
+    "texto": "",
+    "href": ""
+   }
+  ],
+  "tabelas": [],
+  "textoInicio": "ORMAÇÕES DOS TERCEIRIZADOS OBRAS PLANO DE AÇÃO PARA ATENDIMENTO AO SIAFIC DIVIDA ATIVA MUNICIPAL CONVÊNIOS , ACORDOS E TRANSFERÊNCIAS EDUCAÇÃO SAÚDE PROJETOS CULTURAIS RENÚNCIAS DE RECEITAS EMENDAS PARLAMENTARES RADAR DA TRANSPARÊNCIA LEGISLAÇÃO DOCUMENTOS EM GRAU DE SIGILO EMPRESAS SANCIONADAS TRANSPARÊNCIA TCE CONCURSOS E EDITAIS CONTRATAÇÕES ANUAIS ORDEM CRONOLÓGICA DE PAGAMENTOS LEI DE PROTEÇÃO DE DADOS RELATÓRIO DE GESTÃO OU ATIVIDADES ATAS DE ADESÃO BENEFICIÁRIOS DAS DESONERAÇÕES TRIBUTÁRIAS DECISÃO DE APRECIAÇÃO OU JULGAMENTOS DAS CONTAS PELO TRIBUNAL DE CONTAS DESONERAÇÕES TRIBUTÁRIAS CONCEDIDAS E FUNDAMENTAÇÃO LEGAL INDIVIDUALIZADA LEI GOVERNO DIGITAL PERGUNTAS E RESPOSTAS MAIS FREQUENTES RELACIONADAS AS ATIVIDADES ENVOLVIDAS PESQUISA DE SATISFAÇÃO PLANO DE CONTRATAÇÕES ANUAL RESULTADO DO JULGAMENTO DAS CONTAS DO CHEFE DO PODER EXECUTIVO PELO PODER LEGISLATIVO PLANO ESTRATÉGICO INSTITUCIONAL CADPREV - Consultar Informações ASSISTÊNCIA SOCIAL DADOS ABERTOS POR API COVID T A B E L A DE V A L O R E S R E L A Ç Ã O D E D I Á R I A S Serviços : Certidões Online Nota Fiscal de Serviços Eletronica (NFSe) Emissão de Carnes do IPTU Aguarde...... DESPESAS A despesa pública consiste na aplicação dos recursos disponíveis à Administração para custear os serviços públicos ou para investir no próprio desenvolvimento econômico do Município. Despesas Por Função Despesa Por Orgão Despesas por Favorecido Por Departamento Por Departamento / Subdepartamento CONSULTA PÚBLICA BOLSA FAMÍLIA"
+ },
+ "Licitacoes.aspx": {
+  "campos": [
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATE",
+    "valor": "/wEPDwULLTExNTA2NTcxMDUPZBYCZg9kFgICAw9kFgwCAQ9kFgJmD2QWAmYP",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATEGENERATOR",
+    "valor": "D5CB9D53",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__EVENTVALIDATION",
+    "valor": "/wEdAGxDtMT/acfrFA8yLdBMpFORR9gu/UbNWL2ybzWE7qQV0z7y8HeJ/LIA",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton3",
+    "valor": "Site Prefeitura",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton6",
+    "valor": "Site Câmara",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button4",
+    "valor": "A",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button1",
+    "valor": "A+",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button2",
+    "valor": "A-",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button3",
+    "valor": "Alto Contraste",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton5",
+    "valor": "Redes Sociais",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$ASPxFormLayout1$ASPxTextBox1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$ASPxFormLayout1$ImageButton1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_mes",
+    "valor": "",
+    "texto": "Informe o Mes JANEIRO FEVEREIRO MARÇO ABRIL MAIO JUNHO JULHO",
+    "href": "",
+    "opcoes": [
+     [
+      "0",
+      "Informe o Mes"
+     ],
+     [
+      "1",
+      "JANEIRO"
+     ],
+     [
+      "2",
+      "FEVEREIRO"
+     ],
+     [
+      "3",
+      "MARÇO"
+     ],
+     [
+      "4",
+      "ABRIL"
+     ],
+     [
+      "5",
+      "MAIO"
+     ],
+     [
+      "6",
+      "JUNHO"
+     ],
+     [
+      "7",
+      "JULHO"
+     ],
+     [
+      "8",
+      "AGOSTO"
+     ],
+     [
+      "9",
+      "SETEMBRO"
+     ],
+     [
+      "10",
+      "OUTUBRO"
+     ],
+     [
+      "11",
+      "NOVEMBRO"
+     ],
+     [
+      "12",
+      "DEZEMBRO"
+     ]
+    ]
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_Ano",
+    "valor": "",
+    "texto": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 ",
+    "href": "",
+    "opcoes": [
+     [
+      "2026",
+      "2026"
+     ],
+     [
+      "2025",
+      "2025"
+     ],
+     [
+      "2024",
+      "2024"
+     ],
+     [
+      "2023",
+      "2023"
+     ],
+     [
+      "2022",
+      "2022"
+     ],
+     [
+      "2021",
+      "2021"
+     ],
+     [
+      "2020",
+      "2020"
+     ],
+     [
+      "2019",
+      "2019"
+     ],
+     [
+      "2018",
+      "2018"
+     ],
+     [
+      "2017",
+      "2017"
+     ],
+     [
+      "2016",
+      "2016"
+     ],
+     [
+      "2015",
+      "2015"
+     ],
+     [
+      "2014",
+      "2014"
+     ],
+     [
+      "2013",
+      "2013"
+     ],
+     [
+      "2012",
+      "2012"
+     ],
+     [
+      "2011",
+      "2011"
+     ],
+     [
+      "2010",
+      "2010"
+     ],
+     [
+      "2009",
+      "2009"
+     ],
+     [
+      "2008",
+      "2008"
+     ],
+     [
+      "2007",
+      "2007"
+     ],
+     [
+      "2006",
+      "2006"
+     ],
+     [
+      "2005",
+      "2005"
+     ]
+    ]
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ImageButton42",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton13",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton15",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton14",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton16",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell0_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell1_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell2_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell3_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell3_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell3_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell3_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell3_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell3_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell3_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell4_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell4_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell4_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell4_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell4_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell4_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell4_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell5_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell5_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell5_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell5_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell5_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell5_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell5_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell6_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell6_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell6_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell6_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell6_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell6_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell6_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell7_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell7_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell7_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell7_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell7_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell7_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell7_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell8_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell8_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell8_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell8_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell8_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell8_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell8_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell9_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell9_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell9_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell9_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell9_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell9_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell9_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell10_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell10_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell10_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell10_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell10_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell10_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell10_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell11_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell11_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell11_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell11_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell11_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell11_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell11_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell12_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell12_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell12_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell12_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell12_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell12_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell12_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell13_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell13_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell13_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell13_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell13_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell13_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell13_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell14_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell14_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell14_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell14_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell14_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell14_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell14_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell15_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell15_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell15_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell15_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell15_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell15_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell15_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell16_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell16_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell16_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell16_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell16_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell16_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell16_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell17_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell17_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell17_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell17_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell17_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell17_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell17_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell18_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell18_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell18_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell18_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell18_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell18_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell18_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell19_8$TC$btnLicita",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell19_9$TC$ASPxButton13",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell19_9$TC$ASPxButton16",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell19_9$TC$ASPxButton14",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell19_9$TC$ASPxButton15",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell19_11$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView1$cell19_10$TC$ASPxButton17",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton22",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton23",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton24",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton25",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton26",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxButton12",
+    "valor": "Apresentar Itens Homologados",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton11",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton7",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton8",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton9",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton10",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$MainContent$ASPxPageControl1$ddlSituacao",
+    "valor": "",
+    "texto": "Aberto Cancelado Revogado Homologado Deserto",
+    "href": "",
+    "opcoes": [
+     [
+      "1",
+      "Aberto"
+     ],
+     [
+      "2",
+      "Cancelado"
+     ],
+     [
+      "3",
+      "Revogado"
+     ],
+     [
+      "3",
+      "Homologado"
+     ],
+     [
+      "4",
+      "Deserto"
+     ]
+    ]
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxButton11",
+    "valor": "Confirmar",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$btnCancelar",
+    "valor": "Cancelar",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxPageControl1$btnSair",
+    "valor": "Sair",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton17",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton18",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton19",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton20",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton21",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxPageControl2$ImageButton31",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxPageControl2$ImageButton32",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxPageControl2$ImageButton33",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxPageControl2$ImageButton34",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxPageControl2$ImageButton35",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxPageControl2$ImageButton36",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxPageControl2$ReportToolbar2$Menu$ITCNT5$TC$PageNumb",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxPageControl2$ReportToolbar2$Menu$ITCNT6$TC$PageCoun",
+    "valor": "1",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxPageControl2$ReportToolbar2$Menu$ITCNT11$TC$SaveFor",
+    "valor": "Pdf",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton37",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton38",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton39",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton40",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton41",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView3$DXFREditorcol6",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView3$DXFREditorcol0",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView3$DXFREditorcol7",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView3$DXFREditorcol8",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView3$DXFREditorcol9",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView3$DXFREditorcol1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView3$DXFREditorcol2",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView3$DXFREditorcol3",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView3$DXFREditorcol4",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView3$DXFREditorcol5",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ASPxGridView3$DXFREditorcol10",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxButton1",
+    "valor": "CONSULTA PÚBLICA BOLSA FAMÍLIA",
+    "texto": "",
+    "href": ""
+   }
+  ],
+  "tabelas": [
+   {
+    "id": "MainContent_ASPxPageControl1_ASPxGridView3_DXFREditorcol7_DDD_C_mt",
+    "linhas": 7,
+    "amostra": [
+     [
+      "",
+      "dom",
+      "seg",
+      "ter",
+      "qua",
+      "qui",
+      "sex",
+      "sáb"
+     ],
+     [
+      "49",
+      "29",
+      "30",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     [
+      "50",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     [
+      "51",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+     ]
+    ]
+   },
+   {
+    "id": "MainContent_ASPxPageControl1_ASPxGridView3_DXFREditorcol7_DDD_C_FNP_m",
+    "linhas": 3,
+    "amostra": [
+     [
+      "Jan",
+      "Fev",
+      "Mar",
+      "Abr"
+     ],
+     [
+      "Mai",
+      "Jun",
+      "Jul",
+      "Ago"
+     ],
+     [
+      "Set",
+      "Out",
+      "Nov",
+      "Dez"
+     ]
+    ]
+   },
+   {
+    "id": "MainContent_ASPxPageControl1_ASPxGridView3_DXFREditorcol8_DDD_C_mt",
+    "linhas": 7,
+    "amostra": [
+     [
+      "",
+      "dom",
+      "seg",
+      "ter",
+      "qua",
+      "qui",
+      "sex",
+      "sáb"
+     ],
+     [
+      "49",
+      "29",
+      "30",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     [
+      "50",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     [
+      "51",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+     ]
+    ]
+   },
+   {
+    "id": "MainContent_ASPxPageControl1_ASPxGridView3_DXFREditorcol8_DDD_C_FNP_m",
+    "linhas": 3,
+    "amostra": [
+     [
+      "Jan",
+      "Fev",
+      "Mar",
+      "Abr"
+     ],
+     [
+      "Mai",
+      "Jun",
+      "Jul",
+      "Ago"
+     ],
+     [
+      "Set",
+      "Out",
+      "Nov",
+      "Dez"
+     ]
+    ]
+   },
+   {
+    "id": "MainContent_ASPxPageControl1_ASPxGridView3_DXFREditorcol9_DDD_C_mt",
+    "linhas": 7,
+    "amostra": [
+     [
+      "",
+      "dom",
+      "seg",
+      "ter",
+      "qua",
+      "qui",
+      "sex",
+      "sáb"
+     ],
+     [
+      "49",
+      "29",
+      "30",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     [
+      "50",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     [
+      "51",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+     ]
+    ]
+   },
+   {
+    "id": "MainContent_ASPxPageControl1_ASPxGridView3_DXFREditorcol9_DDD_C_FNP_m",
+    "linhas": 3,
+    "amostra": [
+     [
+      "Jan",
+      "Fev",
+      "Mar",
+      "Abr"
+     ],
+     [
+      "Mai",
+      "Jun",
+      "Jul",
+      "Ago"
+     ],
+     [
+      "Set",
+      "Out",
+      "Nov",
+      "Dez"
+     ]
+    ]
+   }
+  ],
+  "textoInicio": "VALOR No data to display Loading… Status MODALIDADE Label Numero Label / Label DATA ABERTURA Label SITUAÇÃ0 Aberto Cancelado Revogado Homologado Deserto Label Label Confirmar Cancelar Sair LICITACAO: DATA_HOMOLOGACAO VENCEDOR CPF_CNPJ VALOR No data to display Loading… FICHA DE DESPESA FICHA DE DESPESA EMPENHO EMPENHO Relação de Empenhos de determinada Licitação ORGÃO RUBRICA DESCRICAO P.ATIV DESCRICAO FORNECEDOR EMPENHO VINCULO C.PECULIAR DATA EMPENHADO No data to display Loading… Loading… Page 1 of Pdf Xls Xlsx Rtf Mht Html Text Csv Image Loading… Loading… Relação de Contratos de determinada Licitação TERMO Nº ASSINATURA Inicio Final MODALIDADE OBJETO DESCRICAO CNPJ CPF VALOR Contrato dezembro de 2026 dom seg ter qua qui sex sáb 49 29 30 1 2 3 4 5 50 6 7 8 9 10 11 12 51 13 14 15 16 17 18 19 52 20 21 22 23 24 25 26 53 27 28 29 30 31 1 2 01 3 4 5 6 7 8 9 Today Clear Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez OK Cancel dezembro de 2026 dom seg ter qua qui sex sáb 49 29 30 1 2 3 4 5 50 6 7 8 9 10 11 12 51 13 14 15 16 17 18 19 52 20 21 22 23 24 25 26 53 27 28 29 30 31 1 2 01 3 4 5 6 7 8 9 Today Clear Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez OK Cancel dezembro de 2026 dom seg ter qua qui sex sáb 49 29 30 1 2 3 4 5 50 6 7 8 9 10 11 12 51 13 14 15 16 17 18 19 52 20 21 22 23 24 25 26 53 27 28 29 30 31 1 2 01 3 4 5 6 7 8 9 Today Clear Jan Fev Mar Abr Mai Jun Jul Ago Set Out Nov Dez OK Cancel Sem Informações Para Este Período Loading… Loading… CONSULTA PÚBLICA BOLSA FAMÍLIA"
+ },
+ "WebPessoal.aspx": {
+  "campos": [
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATE",
+    "valor": "/wEPDwUKMTg4NzQ5ODcxMg9kFgJmD2QWAgIDD2QWDAIBD2QWAmYPZBYCZg9k",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATEGENERATOR",
+    "valor": "3230D975",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__EVENTVALIDATION",
+    "valor": "/wEdAFB9kl4OUOeozedg882xje7PR9gu/UbNWL2ybzWE7qQV0z7y8HeJ/LIA",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton3",
+    "valor": "Site Prefeitura",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton6",
+    "valor": "Site Câmara",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button4",
+    "valor": "A",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button1",
+    "valor": "A+",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button2",
+    "valor": "A-",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button3",
+    "valor": "Alto Contraste",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton5",
+    "valor": "Redes Sociais",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$ASPxFormLayout1$ASPxTextBox1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$ASPxFormLayout1$ImageButton1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_mes",
+    "valor": "",
+    "texto": "Informe o Mes JANEIRO FEVEREIRO MARÇO ABRIL MAIO JUNHO JULHO",
+    "href": "",
+    "opcoes": [
+     [
+      "0",
+      "Informe o Mes"
+     ],
+     [
+      "1",
+      "JANEIRO"
+     ],
+     [
+      "2",
+      "FEVEREIRO"
+     ],
+     [
+      "3",
+      "MARÇO"
+     ],
+     [
+      "4",
+      "ABRIL"
+     ],
+     [
+      "5",
+      "MAIO"
+     ],
+     [
+      "6",
+      "JUNHO"
+     ],
+     [
+      "7",
+      "JULHO"
+     ],
+     [
+      "8",
+      "AGOSTO"
+     ],
+     [
+      "9",
+      "SETEMBRO"
+     ],
+     [
+      "10",
+      "OUTUBRO"
+     ],
+     [
+      "11",
+      "NOVEMBRO"
+     ],
+     [
+      "12",
+      "DEZEMBRO"
+     ]
+    ]
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_Ano",
+    "valor": "",
+    "texto": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 ",
+    "href": "",
+    "opcoes": [
+     [
+      "2026",
+      "2026"
+     ],
+     [
+      "2025",
+      "2025"
+     ],
+     [
+      "2024",
+      "2024"
+     ],
+     [
+      "2023",
+      "2023"
+     ],
+     [
+      "2022",
+      "2022"
+     ],
+     [
+      "2021",
+      "2021"
+     ],
+     [
+      "2020",
+      "2020"
+     ],
+     [
+      "2019",
+      "2019"
+     ],
+     [
+      "2018",
+      "2018"
+     ],
+     [
+      "2017",
+      "2017"
+     ],
+     [
+      "2016",
+      "2016"
+     ],
+     [
+      "2015",
+      "2015"
+     ],
+     [
+      "2014",
+      "2014"
+     ],
+     [
+      "2013",
+      "2013"
+     ],
+     [
+      "2012",
+      "2012"
+     ],
+     [
+      "2011",
+      "2011"
+     ],
+     [
+      "2010",
+      "2010"
+     ],
+     [
+      "2009",
+      "2009"
+     ],
+     [
+      "2008",
+      "2008"
+     ],
+     [
+      "2007",
+      "2007"
+     ],
+     [
+      "2006",
+      "2006"
+     ],
+     [
+      "2005",
+      "2005"
+     ]
+    ]
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$MainContent$Dp_mes",
+    "valor": "",
+    "texto": "Informe o Mes JANEIRO FEVEREIRO MARCO ABRIL MAIO JUNHO JULHO",
+    "href": "",
+    "opcoes": [
+     [
+      "0",
+      "Informe o Mes"
+     ],
+     [
+      "1",
+      "JANEIRO"
+     ],
+     [
+      "2",
+      "FEVEREIRO"
+     ],
+     [
+      "3",
+      "MARCO"
+     ],
+     [
+      "4",
+      "ABRIL"
+     ],
+     [
+      "5",
+      "MAIO"
+     ],
+     [
+      "6",
+      "JUNHO"
+     ],
+     [
+      "7",
+      "JULHO"
+     ],
+     [
+      "8",
+      "AGOSTO"
+     ],
+     [
+      "9",
+      "SETEMBRO"
+     ],
+     [
+      "10",
+      "OUTUBRO"
+     ],
+     [
+      "11",
+      "NOVEMBRO"
+     ],
+     [
+      "12",
+      "DEZEMBRO"
+     ]
+    ]
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$MainContent$Dp_Ano",
+    "valor": "",
+    "texto": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 ",
+    "href": "",
+    "opcoes": [
+     [
+      "2026",
+      "2026"
+     ],
+     [
+      "2025",
+      "2025"
+     ],
+     [
+      "2024",
+      "2024"
+     ],
+     [
+      "2023",
+      "2023"
+     ],
+     [
+      "2022",
+      "2022"
+     ],
+     [
+      "2021",
+      "2021"
+     ],
+     [
+      "2020",
+      "2020"
+     ],
+     [
+      "2019",
+      "2019"
+     ],
+     [
+      "2018",
+      "2018"
+     ],
+     [
+      "2017",
+      "2017"
+     ],
+     [
+      "2016",
+      "2016"
+     ],
+     [
+      "2015",
+      "2015"
+     ],
+     [
+      "2014",
+      "2014"
+     ],
+     [
+      "2013",
+      "2013"
+     ],
+     [
+      "2012",
+      "2012"
+     ],
+     [
+      "2011",
+      "2011"
+     ],
+     [
+      "2010",
+      "2010"
+     ],
+     [
+      "2009",
+      "2009"
+     ],
+     [
+      "2008",
+      "2008"
+     ],
+     [
+      "2007",
+      "2007"
+     ],
+     [
+      "2006",
+      "2006"
+     ],
+     [
+      "2005",
+      "2005"
+     ]
+    ]
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$Confirma",
+    "valor": "Confirma",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxButton1",
+    "valor": "CONSULTA PÚBLICA BOLSA FAMÍLIA",
+    "texto": "",
+    "href": ""
+   }
+  ],
+  "tabelas": [],
+  "textoInicio": "STAGIÁRIOS INFORMAÇÕES DOS TERCEIRIZADOS OBRAS PLANO DE AÇÃO PARA ATENDIMENTO AO SIAFIC DIVIDA ATIVA MUNICIPAL CONVÊNIOS , ACORDOS E TRANSFERÊNCIAS EDUCAÇÃO SAÚDE PROJETOS CULTURAIS RENÚNCIAS DE RECEITAS EMENDAS PARLAMENTARES RADAR DA TRANSPARÊNCIA LEGISLAÇÃO DOCUMENTOS EM GRAU DE SIGILO EMPRESAS SANCIONADAS TRANSPARÊNCIA TCE CONCURSOS E EDITAIS CONTRATAÇÕES ANUAIS ORDEM CRONOLÓGICA DE PAGAMENTOS LEI DE PROTEÇÃO DE DADOS RELATÓRIO DE GESTÃO OU ATIVIDADES ATAS DE ADESÃO BENEFICIÁRIOS DAS DESONERAÇÕES TRIBUTÁRIAS DECISÃO DE APRECIAÇÃO OU JULGAMENTOS DAS CONTAS PELO TRIBUNAL DE CONTAS DESONERAÇÕES TRIBUTÁRIAS CONCEDIDAS E FUNDAMENTAÇÃO LEGAL INDIVIDUALIZADA LEI GOVERNO DIGITAL PERGUNTAS E RESPOSTAS MAIS FREQUENTES RELACIONADAS AS ATIVIDADES ENVOLVIDAS PESQUISA DE SATISFAÇÃO PLANO DE CONTRATAÇÕES ANUAL RESULTADO DO JULGAMENTO DAS CONTAS DO CHEFE DO PODER EXECUTIVO PELO PODER LEGISLATIVO PLANO ESTRATÉGICO INSTITUCIONAL CADPREV - Consultar Informações ASSISTÊNCIA SOCIAL DADOS ABERTOS POR API COVID T A B E L A DE V A L O R E S R E L A Ç Ã O D E D I Á R I A S Serviços : Certidões Online Nota Fiscal de Serviços Eletronica (NFSe) Emissão de Carnes do IPTU Informe o Mes JANEIRO FEVEREIRO MARCO ABRIL MAIO JUNHO JULHO AGOSTO SETEMBRO OUTUBRO NOVEMBRO DEZEMBRO 2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 2014 2013 2012 2011 2010 2009 2008 2007 2006 2005 Nome Tamanho Modificado Tipo Vazio, Voce Selecionou o Período e Clicou em Confirma? Loading… CONSULTA PÚBLICA BOLSA FAMÍLIA"
+ },
+ "Diarias.aspx": {
+  "campos": [
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATE",
+    "valor": "/wEPDwUKMTY2Nzk0NTMyMA9kFgJmD2QWAgIDD2QWDAIBD2QWAmYPZBYCZg9k",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATEGENERATOR",
+    "valor": "841CCD2B",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__EVENTVALIDATION",
+    "valor": "/wEdADCMNLpLbmDPCTk2mWLwmyZRR9gu/UbNWL2ybzWE7qQV0z7y8HeJ/LIA",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton3",
+    "valor": "Site Prefeitura",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton6",
+    "valor": "Site Câmara",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button4",
+    "valor": "A",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button1",
+    "valor": "A+",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button2",
+    "valor": "A-",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button3",
+    "valor": "Alto Contraste",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton5",
+    "valor": "Redes Sociais",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$ASPxFormLayout1$ASPxTextBox1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$ASPxFormLayout1$ImageButton1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_mes",
+    "valor": "",
+    "texto": "Informe o Mes JANEIRO FEVEREIRO MARÇO ABRIL MAIO JUNHO JULHO",
+    "href": "",
+    "opcoes": [
+     [
+      "0",
+      "Informe o Mes"
+     ],
+     [
+      "1",
+      "JANEIRO"
+     ],
+     [
+      "2",
+      "FEVEREIRO"
+     ],
+     [
+      "3",
+      "MARÇO"
+     ],
+     [
+      "4",
+      "ABRIL"
+     ],
+     [
+      "5",
+      "MAIO"
+     ],
+     [
+      "6",
+      "JUNHO"
+     ],
+     [
+      "7",
+      "JULHO"
+     ],
+     [
+      "8",
+      "AGOSTO"
+     ],
+     [
+      "9",
+      "SETEMBRO"
+     ],
+     [
+      "10",
+      "OUTUBRO"
+     ],
+     [
+      "11",
+      "NOVEMBRO"
+     ],
+     [
+      "12",
+      "DEZEMBRO"
+     ]
+    ]
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_Ano",
+    "valor": "",
+    "texto": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 ",
+    "href": "",
+    "opcoes": [
+     [
+      "2026",
+      "2026"
+     ],
+     [
+      "2025",
+      "2025"
+     ],
+     [
+      "2024",
+      "2024"
+     ],
+     [
+      "2023",
+      "2023"
+     ],
+     [
+      "2022",
+      "2022"
+     ],
+     [
+      "2021",
+      "2021"
+     ],
+     [
+      "2020",
+      "2020"
+     ],
+     [
+      "2019",
+      "2019"
+     ],
+     [
+      "2018",
+      "2018"
+     ],
+     [
+      "2017",
+      "2017"
+     ],
+     [
+      "2016",
+      "2016"
+     ],
+     [
+      "2015",
+      "2015"
+     ],
+     [
+      "2014",
+      "2014"
+     ],
+     [
+      "2013",
+      "2013"
+     ],
+     [
+      "2012",
+      "2012"
+     ],
+     [
+      "2011",
+      "2011"
+     ],
+     [
+      "2010",
+      "2010"
+     ],
+     [
+      "2009",
+      "2009"
+     ],
+     [
+      "2008",
+      "2008"
+     ],
+     [
+      "2007",
+      "2007"
+     ],
+     [
+      "2006",
+      "2006"
+     ],
+     [
+      "2005",
+      "2005"
+     ]
+    ]
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ImageButton13",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ImageButton15",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ImageButton14",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ImageButton16",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol4",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol2",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol3",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol5",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol6",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol7",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol9",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxButton1",
+    "valor": "CONSULTA PÚBLICA BOLSA FAMÍLIA",
+    "texto": "",
+    "href": ""
+   }
+  ],
+  "tabelas": [
+   {
+    "id": "MainContent_ASPxGridView1_DXFREditorcol2_DDD_C_mt",
+    "linhas": 7,
+    "amostra": [
+     [
+      "",
+      "dom",
+      "seg",
+      "ter",
+      "qua",
+      "qui",
+      "sex",
+      "sáb"
+     ],
+     [
+      "49",
+      "29",
+      "30",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     [
+      "50",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     [
+      "51",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+     ]
+    ]
+   },
+   {
+    "id": "MainContent_ASPxGridView1_DXFREditorcol2_DDD_C_FNP_m",
+    "linhas": 3,
+    "amostra": [
+     [
+      "Jan",
+      "Fev",
+      "Mar",
+      "Abr"
+     ],
+     [
+      "Mai",
+      "Jun",
+      "Jul",
+      "Ago"
+     ],
+     [
+      "Set",
+      "Out",
+      "Nov",
+      "Dez"
+     ]
+    ]
+   },
+   {
+    "id": "MainContent_ASPxGridView1_DXFREditorcol3_DDD_C_mt",
+    "linhas": 7,
+    "amostra": [
+     [
+      "",
+      "dom",
+      "seg",
+      "ter",
+      "qua",
+      "qui",
+      "sex",
+      "sáb"
+     ],
+     [
+      "49",
+      "29",
+      "30",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     [
+      "50",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     [
+      "51",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+     ]
+    ]
+   },
+   {
+    "id": "MainContent_ASPxGridView1_DXFREditorcol3_DDD_C_FNP_m",
+    "linhas": 3,
+    "amostra": [
+     [
+      "Jan",
+      "Fev",
+      "Mar",
+      "Abr"
+     ],
+     [
+      "Mai",
+      "Jun",
+      "Jul",
+      "Ago"
+     ],
+     [
+      "Set",
+      "Out",
+      "Nov",
+      "Dez"
+     ]
+    ]
+   }
+  ],
+  "textoInicio": "ÇO DA SEC. DE SAUDE. 1,50 PORTO ALEGRE-RS 450,63 GUSTAVO SCHERER MOTORISTA 12/01/2026 13/01/2026 REFERENTE 01 DIARIA E MEIA A SANTA MARIA-RS, NOS DIAS 12/01/2026 E 13/01/2026, LEVAR PACIENTE ANGELA STIEVENS DE ARRUDA PARA CONSULTAS/EXAMES /TRATAMENTOS MEDICOS PELO SUS, A SERVIÇO DA SEC. DE SAUDE. 1,50 SANTA MARIA-RS 409,66 VALDECIR SENE MOTORISTA 13/01/2026 14/01/2026 REFERENTE 01 DIARIA E MEIA A PORTO ALEGRE-RS, NOS DIAS 13/01/2026 E 14/01/2026, LEVAR PACIENTES GELSSI FOGAÇA,VANDERLEIA ROSSETTO DE QUADROS E ANTONIO DE QUADROS PARA CONSULTAS/EXAMES /TRATAMENTOS MEDICOS PELO SUS, A SERVIÇO DA SEC. DE SAUDE. 1,50 PORTO ALEGRE-RS 450,63 MAURI ARAUJO MOTORISTA 17/01/2026 18/01/2026 REFERENTE 01 DIARIA E MEIA A PORTO ALEGRE-RS, NOS DIAS 17/01/2026 E 18/01/2026, A SERVIÇO DA SEC. DE ASSISTENCIA SOCIAL. 1,50 PORTO ALEGRE-RS 450,63 EVANDRO CARLOS BERLET RIBAS MOTORISTA 15/01/2026 16/01/2026 REFERENTE 01 DIARIA E MEIA A PORTO ALEGRE-RS, NOS DIAS 15/01/2026 E 16/01/2026, LEVAR PACIENTES ORILDE DE FATIMA DE WITT,IVONE APARECIDA DIAS,WILSON EBASTIANI, ANTONELAC.VIEIRA PARA CONSULTAS/EXAMES /TRATAMENTOS MEDICOS PELO SUS, A SERVIÇO DA SEC. 1,50 PORTO ALEGRE-RS 450,63 OTACIR LAZZARIN MOTORISTA 14/01/2026 16/01/2026 REFERENTE 01 DIARIA E MEIA A SANTA MARIA-RS, NOS DIAS 14/01/2026 E 15/01/2026,BUSCAR OS PACIENTES ANTONIO STIEVENS E ANGELA STIEVENS, A SERVIÇO DA SEC. DE SAUDE. 1,50 SANTA MARIA-RS 409,66 Page 1 of 31 (305 items) [1] 2 3 4 5 6 7 … 29 30 31 Loading… CONSULTA PÚBLICA BOLSA FAMÍLIA"
+ },
+ "Contratos_Aditivos.aspx": {
+  "campos": [
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATE",
+    "valor": "/wEPDwUKMTg5NDYzOTg4Mw9kFgJmD2QWAgIDD2QWDAIBD2QWAmYPZBYCZg9k",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATEGENERATOR",
+    "valor": "38768A83",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__EVENTVALIDATION",
+    "valor": "/wEdADE/B07YgDfULfMGfLaCQ5ywR9gu/UbNWL2ybzWE7qQV0z7y8HeJ/LIA",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton3",
+    "valor": "Site Prefeitura",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton6",
+    "valor": "Site Câmara",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button4",
+    "valor": "A",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button1",
+    "valor": "A+",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button2",
+    "valor": "A-",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button3",
+    "valor": "Alto Contraste",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton5",
+    "valor": "Redes Sociais",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$ASPxFormLayout1$ASPxTextBox1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$ASPxFormLayout1$ImageButton1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_mes",
+    "valor": "",
+    "texto": "Informe o Mes JANEIRO FEVEREIRO MARÇO ABRIL MAIO JUNHO JULHO",
+    "href": "",
+    "opcoes": [
+     [
+      "0",
+      "Informe o Mes"
+     ],
+     [
+      "1",
+      "JANEIRO"
+     ],
+     [
+      "2",
+      "FEVEREIRO"
+     ],
+     [
+      "3",
+      "MARÇO"
+     ],
+     [
+      "4",
+      "ABRIL"
+     ],
+     [
+      "5",
+      "MAIO"
+     ],
+     [
+      "6",
+      "JUNHO"
+     ],
+     [
+      "7",
+      "JULHO"
+     ],
+     [
+      "8",
+      "AGOSTO"
+     ],
+     [
+      "9",
+      "SETEMBRO"
+     ],
+     [
+      "10",
+      "OUTUBRO"
+     ],
+     [
+      "11",
+      "NOVEMBRO"
+     ],
+     [
+      "12",
+      "DEZEMBRO"
+     ]
+    ]
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_Ano",
+    "valor": "",
+    "texto": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 ",
+    "href": "",
+    "opcoes": [
+     [
+      "2026",
+      "2026"
+     ],
+     [
+      "2025",
+      "2025"
+     ],
+     [
+      "2024",
+      "2024"
+     ],
+     [
+      "2023",
+      "2023"
+     ],
+     [
+      "2022",
+      "2022"
+     ],
+     [
+      "2021",
+      "2021"
+     ],
+     [
+      "2020",
+      "2020"
+     ],
+     [
+      "2019",
+      "2019"
+     ],
+     [
+      "2018",
+      "2018"
+     ],
+     [
+      "2017",
+      "2017"
+     ],
+     [
+      "2016",
+      "2016"
+     ],
+     [
+      "2015",
+      "2015"
+     ],
+     [
+      "2014",
+      "2014"
+     ],
+     [
+      "2013",
+      "2013"
+     ],
+     [
+      "2012",
+      "2012"
+     ],
+     [
+      "2011",
+      "2011"
+     ],
+     [
+      "2010",
+      "2010"
+     ],
+     [
+      "2009",
+      "2009"
+     ],
+     [
+      "2008",
+      "2008"
+     ],
+     [
+      "2007",
+      "2007"
+     ],
+     [
+      "2006",
+      "2006"
+     ],
+     [
+      "2005",
+      "2005"
+     ]
+    ]
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ImageButton13",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ImageButton15",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ImageButton14",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ImageButton16",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ImageButton17",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol6",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol0",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol7",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol8",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol9",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol13",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol2",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol3",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol4",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol5",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol10",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol11",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol14",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxGridView1$DXFREditorcol15",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxGridView1$cell0_12$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxGridView1$cell1_12$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxGridView1$cell2_12$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxGridView1$cell3_12$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxGridView1$cell4_12$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxGridView1$cell5_12$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxGridView1$cell6_12$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxGridView1$cell7_12$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxGridView1$cell8_12$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxGridView1$cell9_12$TC$ASPxButtonContrato",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxButton1",
+    "valor": "CONSULTA PÚBLICA BOLSA FAMÍLIA",
+    "texto": "",
+    "href": ""
+   }
+  ],
+  "tabelas": [
+   {
+    "id": "MainContent_ASPxGridView1_DXFREditorcol7_DDD_C_mt",
+    "linhas": 7,
+    "amostra": [
+     [
+      "",
+      "dom",
+      "seg",
+      "ter",
+      "qua",
+      "qui",
+      "sex",
+      "sáb"
+     ],
+     [
+      "49",
+      "29",
+      "30",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     [
+      "50",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     [
+      "51",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+     ]
+    ]
+   },
+   {
+    "id": "MainContent_ASPxGridView1_DXFREditorcol7_DDD_C_FNP_m",
+    "linhas": 3,
+    "amostra": [
+     [
+      "Jan",
+      "Fev",
+      "Mar",
+      "Abr"
+     ],
+     [
+      "Mai",
+      "Jun",
+      "Jul",
+      "Ago"
+     ],
+     [
+      "Set",
+      "Out",
+      "Nov",
+      "Dez"
+     ]
+    ]
+   },
+   {
+    "id": "MainContent_ASPxGridView1_DXFREditorcol8_DDD_C_mt",
+    "linhas": 7,
+    "amostra": [
+     [
+      "",
+      "dom",
+      "seg",
+      "ter",
+      "qua",
+      "qui",
+      "sex",
+      "sáb"
+     ],
+     [
+      "49",
+      "29",
+      "30",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     [
+      "50",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     [
+      "51",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+     ]
+    ]
+   },
+   {
+    "id": "MainContent_ASPxGridView1_DXFREditorcol8_DDD_C_FNP_m",
+    "linhas": 3,
+    "amostra": [
+     [
+      "Jan",
+      "Fev",
+      "Mar",
+      "Abr"
+     ],
+     [
+      "Mai",
+      "Jun",
+      "Jul",
+      "Ago"
+     ],
+     [
+      "Set",
+      "Out",
+      "Nov",
+      "Dez"
+     ]
+    ]
+   },
+   {
+    "id": "MainContent_ASPxGridView1_DXFREditorcol9_DDD_C_mt",
+    "linhas": 7,
+    "amostra": [
+     [
+      "",
+      "dom",
+      "seg",
+      "ter",
+      "qua",
+      "qui",
+      "sex",
+      "sáb"
+     ],
+     [
+      "49",
+      "29",
+      "30",
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+     ],
+     [
+      "50",
+      "6",
+      "7",
+      "8",
+      "9",
+      "10",
+      "11",
+      "12"
+     ],
+     [
+      "51",
+      "13",
+      "14",
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+     ]
+    ]
+   },
+   {
+    "id": "MainContent_ASPxGridView1_DXFREditorcol9_DDD_C_FNP_m",
+    "linhas": 3,
+    "amostra": [
+     [
+      "Jan",
+      "Fev",
+      "Mar",
+      "Abr"
+     ],
+     [
+      "Mai",
+      "Jun",
+      "Jul",
+      "Ago"
+     ],
+     [
+      "Set",
+      "Out",
+      "Nov",
+      "Dez"
+     ]
+    ]
+   }
+  ],
+  "textoInicio": "EAMENTOS LTDA, SITUADA NA RUA PINHEIRO MACHADO, N.º 352, CENTRO, NONOAI/RS, CEP 99600-000, COMO FINALIDADE EXCLUSIVA O FUNCIONAMENTO DA INSPETORIA VETERINÁRIA NO MUNICÍPIO. IRMAOS BERTUOL LOTEAMENTOS LTDA-EPP 16864819000137 26400,00 927 2 JILDO NEI DE BORBA ADITIVO DE VALOR 085/2025 30/10/2026 31/10/2026 31/10/2027 Inexigibilidade 0017/25 LOCAÇÃO DA SALA COMERCIAL N.º 02 DE MATRÍCULA N.º 13.906, DE 110,83 (CENTO E DEZ VÍRGULA OITENTA E TRÊS) METROS QUADRADOS, DE PROPRIEDADE DE BERTUOL HOTEL LTDA, COMODATÁRIO, IRMÃOS BERTUOL LOTEAMENTOS LTDA, SITUADA NA RUA PINHEIRO MACHADO, N.º 352, CENTRO, NONOAI/RS, CEP 99600-000, COMO FINALIDADE EXCLUSIVA O FUNCIONAMENTO DA INSPETORIA VETERINÁRIA NO MUNICÍPIO. IRMAOS BERTUOL LOTEAMENTOS LTDA-EPP 16864819000137 27612,00 927 3 JILDO NEI DE BORBA ADITIVO DE VALOR 049/2023 30/10/2026 30/10/2026 28/07/2027 Pregão Eletrônico 0005/23 CONTRATAÇÃO DE SEGURO VEICULAR PARA A FROTA DE VEÍCULOS DO MUNICÍPIO DE NONOAI/RS. GENTE SEGURADORA SA 90180605000102 67551,40 724 12 ADITIVO 01 - VALOR 038/2026 30/10/2026 30/10/2026 15/06/2027 Pregão Eletrônico 0003/26 PRESTAÇÃO DE SERVIÇOS CONTÍNUOS DE VIGIA DESARMADO, CONTROLE DE ACESSO E PORTARIA, COM DEDICAÇÃO EXCLUSIVA DE MÃO DE OBRA, VISANDO A SEGURANÇA DOS ALUNOS, SERVIDORES E DO PATRIMÔNIO PÚBLICO NAS ESCOLAS MUNICIPAIS DE NONOAI/RS. EPAVI SERV AUXILIARES DE SEGURANCA LTDA 11370685000184 266250,00 985 2 IVAN BARBIERO Page 1 of 45 (441 items) [1] 2 3 4 5 6 7 … 43 44 45 Loading… CONSULTA PÚBLICA BOLSA FAMÍLIA"
+ },
+ "pgto_ordem.aspx": {
+  "campos": [
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATE",
+    "valor": "/wEPDwUJNDY3NTMxOTA5D2QWAmYPZBYCAgMPZBYMAgEPZBYCZg9kFgJmD2QW",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATEGENERATOR",
+    "valor": "EF29C24F",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__EVENTVALIDATION",
+    "valor": "/wEdACsWk6vvwU4g6f/IXrcLMN77R9gu/UbNWL2ybzWE7qQV0z7y8HeJ/LIA",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton3",
+    "valor": "Site Prefeitura",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton6",
+    "valor": "Site Câmara",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button4",
+    "valor": "A",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button1",
+    "valor": "A+",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button2",
+    "valor": "A-",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button3",
+    "valor": "Alto Contraste",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton5",
+    "valor": "Redes Sociais",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$ASPxFormLayout1$ASPxTextBox1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$ASPxFormLayout1$ImageButton1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_mes",
+    "valor": "",
+    "texto": "Informe o Mes JANEIRO FEVEREIRO MARÇO ABRIL MAIO JUNHO JULHO",
+    "href": "",
+    "opcoes": [
+     [
+      "0",
+      "Informe o Mes"
+     ],
+     [
+      "1",
+      "JANEIRO"
+     ],
+     [
+      "2",
+      "FEVEREIRO"
+     ],
+     [
+      "3",
+      "MARÇO"
+     ],
+     [
+      "4",
+      "ABRIL"
+     ],
+     [
+      "5",
+      "MAIO"
+     ],
+     [
+      "6",
+      "JUNHO"
+     ],
+     [
+      "7",
+      "JULHO"
+     ],
+     [
+      "8",
+      "AGOSTO"
+     ],
+     [
+      "9",
+      "SETEMBRO"
+     ],
+     [
+      "10",
+      "OUTUBRO"
+     ],
+     [
+      "11",
+      "NOVEMBRO"
+     ],
+     [
+      "12",
+      "DEZEMBRO"
+     ]
+    ]
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_Ano",
+    "valor": "",
+    "texto": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 ",
+    "href": "",
+    "opcoes": [
+     [
+      "2026",
+      "2026"
+     ],
+     [
+      "2025",
+      "2025"
+     ],
+     [
+      "2024",
+      "2024"
+     ],
+     [
+      "2023",
+      "2023"
+     ],
+     [
+      "2022",
+      "2022"
+     ],
+     [
+      "2021",
+      "2021"
+     ],
+     [
+      "2020",
+      "2020"
+     ],
+     [
+      "2019",
+      "2019"
+     ],
+     [
+      "2018",
+      "2018"
+     ],
+     [
+      "2017",
+      "2017"
+     ],
+     [
+      "2016",
+      "2016"
+     ],
+     [
+      "2015",
+      "2015"
+     ],
+     [
+      "2014",
+      "2014"
+     ],
+     [
+      "2013",
+      "2013"
+     ],
+     [
+      "2012",
+      "2012"
+     ],
+     [
+      "2011",
+      "2011"
+     ],
+     [
+      "2010",
+      "2010"
+     ],
+     [
+      "2009",
+      "2009"
+     ],
+     [
+      "2008",
+      "2008"
+     ],
+     [
+      "2007",
+      "2007"
+     ],
+     [
+      "2006",
+      "2006"
+     ],
+     [
+      "2005",
+      "2005"
+     ]
+    ]
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxSpinEdit1",
+    "valor": "2026",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxButton7",
+    "valor": "Ordem Cronologica de Pagamentos",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxButton1",
+    "valor": "CONSULTA PÚBLICA BOLSA FAMÍLIA",
+    "texto": "",
+    "href": ""
+   }
+  ],
+  "tabelas": [],
+  "textoInicio": "LICAÇÕES RESUMIDAS RREO e RGF AVALIAÇÃO METAS FISCAIS - Art. 9º LC 101 PUBLICAÇÃO CONTAS PÚBLICAS PRESTAÇÃO DE CONTAS P P A - L D O - L O A DEMONSTRAÇÕES CONTÁBEIS (NBCT 16.6 (R1) Item 11) Lei 13019 - Transferências OSC INFORMAÇÕES DOS SERVIDORES INFORMAÇÕES DOS ESTAGIÁRIOS INFORMAÇÕES DOS TERCEIRIZADOS OBRAS PLANO DE AÇÃO PARA ATENDIMENTO AO SIAFIC DIVIDA ATIVA MUNICIPAL CONVÊNIOS , ACORDOS E TRANSFERÊNCIAS EDUCAÇÃO SAÚDE PROJETOS CULTURAIS RENÚNCIAS DE RECEITAS EMENDAS PARLAMENTARES RADAR DA TRANSPARÊNCIA LEGISLAÇÃO DOCUMENTOS EM GRAU DE SIGILO EMPRESAS SANCIONADAS TRANSPARÊNCIA TCE CONCURSOS E EDITAIS CONTRATAÇÕES ANUAIS ORDEM CRONOLÓGICA DE PAGAMENTOS LEI DE PROTEÇÃO DE DADOS RELATÓRIO DE GESTÃO OU ATIVIDADES ATAS DE ADESÃO BENEFICIÁRIOS DAS DESONERAÇÕES TRIBUTÁRIAS DECISÃO DE APRECIAÇÃO OU JULGAMENTOS DAS CONTAS PELO TRIBUNAL DE CONTAS DESONERAÇÕES TRIBUTÁRIAS CONCEDIDAS E FUNDAMENTAÇÃO LEGAL INDIVIDUALIZADA LEI GOVERNO DIGITAL PERGUNTAS E RESPOSTAS MAIS FREQUENTES RELACIONADAS AS ATIVIDADES ENVOLVIDAS PESQUISA DE SATISFAÇÃO PLANO DE CONTRATAÇÕES ANUAL RESULTADO DO JULGAMENTO DAS CONTAS DO CHEFE DO PODER EXECUTIVO PELO PODER LEGISLATIVO PLANO ESTRATÉGICO INSTITUCIONAL CADPREV - Consultar Informações ASSISTÊNCIA SOCIAL DADOS ABERTOS POR API COVID T A B E L A DE V A L O R E S R E L A Ç Ã O D E D I Á R I A S Serviços : Certidões Online Nota Fiscal de Serviços Eletronica (NFSe) Emissão de Carnes do IPTU Exercício Ordem Cronologica de Pagamentos CONSULTA PÚBLICA BOLSA FAMÍLIA"
+ },
+ "WebEstagiario.aspx": {
+  "campos": [
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATE",
+    "valor": "/wEPDwUKLTI1ODA0ODIxOA9kFgJmD2QWAgIDD2QWDAIBD2QWAmYPZBYCZg9k",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATEGENERATOR",
+    "valor": "8A4B8720",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__EVENTVALIDATION",
+    "valor": "/wEdADLXBBEjm1pP44igEOhQTTGkR9gu/UbNWL2ybzWE7qQV0z7y8HeJ/LIA",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton3",
+    "valor": "Site Prefeitura",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton6",
+    "valor": "Site Câmara",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button4",
+    "valor": "A",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button1",
+    "valor": "A+",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button2",
+    "valor": "A-",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button3",
+    "valor": "Alto Contraste",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton5",
+    "valor": "Redes Sociais",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$ASPxFormLayout1$ASPxTextBox1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$ASPxFormLayout1$ImageButton1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_mes",
+    "valor": "",
+    "texto": "Informe o Mes JANEIRO FEVEREIRO MARÇO ABRIL MAIO JUNHO JULHO",
+    "href": "",
+    "opcoes": [
+     [
+      "0",
+      "Informe o Mes"
+     ],
+     [
+      "1",
+      "JANEIRO"
+     ],
+     [
+      "2",
+      "FEVEREIRO"
+     ],
+     [
+      "3",
+      "MARÇO"
+     ],
+     [
+      "4",
+      "ABRIL"
+     ],
+     [
+      "5",
+      "MAIO"
+     ],
+     [
+      "6",
+      "JUNHO"
+     ],
+     [
+      "7",
+      "JULHO"
+     ],
+     [
+      "8",
+      "AGOSTO"
+     ],
+     [
+      "9",
+      "SETEMBRO"
+     ],
+     [
+      "10",
+      "OUTUBRO"
+     ],
+     [
+      "11",
+      "NOVEMBRO"
+     ],
+     [
+      "12",
+      "DEZEMBRO"
+     ]
+    ]
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_Ano",
+    "valor": "",
+    "texto": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 ",
+    "href": "",
+    "opcoes": [
+     [
+      "2026",
+      "2026"
+     ],
+     [
+      "2025",
+      "2025"
+     ],
+     [
+      "2024",
+      "2024"
+     ],
+     [
+      "2023",
+      "2023"
+     ],
+     [
+      "2022",
+      "2022"
+     ],
+     [
+      "2021",
+      "2021"
+     ],
+     [
+      "2020",
+      "2020"
+     ],
+     [
+      "2019",
+      "2019"
+     ],
+     [
+      "2018",
+      "2018"
+     ],
+     [
+      "2017",
+      "2017"
+     ],
+     [
+      "2016",
+      "2016"
+     ],
+     [
+      "2015",
+      "2015"
+     ],
+     [
+      "2014",
+      "2014"
+     ],
+     [
+      "2013",
+      "2013"
+     ],
+     [
+      "2012",
+      "2012"
+     ],
+     [
+      "2011",
+      "2011"
+     ],
+     [
+      "2010",
+      "2010"
+     ],
+     [
+      "2009",
+      "2009"
+     ],
+     [
+      "2008",
+      "2008"
+     ],
+     [
+      "2007",
+      "2007"
+     ],
+     [
+      "2006",
+      "2006"
+     ],
+     [
+      "2005",
+      "2005"
+     ]
+    ]
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxComboBox1",
+    "valor": "11/2026",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxComboBox2",
+    "valor": "FOLHA MENSAL",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$TextBox1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxButton2",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxButton1",
+    "valor": "submit",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton3",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton4",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton5",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$MainContent$ASPxPageControl1$ImageButton6",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxButton1",
+    "valor": "CONSULTA PÚBLICA BOLSA FAMÍLIA",
+    "texto": "",
+    "href": ""
+   }
+  ],
+  "tabelas": [],
+  "textoInicio": "ERGUNTAS E RESPOSTAS MAIS FREQUENTES RELACIONADAS AS ATIVIDADES ENVOLVIDAS PESQUISA DE SATISFAÇÃO PLANO DE CONTRATAÇÕES ANUAL RESULTADO DO JULGAMENTO DAS CONTAS DO CHEFE DO PODER EXECUTIVO PELO PODER LEGISLATIVO PLANO ESTRATÉGICO INSTITUCIONAL CADPREV - Consultar Informações ASSISTÊNCIA SOCIAL DADOS ABERTOS POR API COVID T A B E L A DE V A L O R E S R E L A Ç Ã O D E D I Á R I A S Serviços : Certidões Online Nota Fiscal de Serviços Eletronica (NFSe) Emissão de Carnes do IPTU 11/2026 11/2026 10/2026 09/2026 08/2026 07/2026 06/2026 05/2026 04/2026 03/2026 02/2026 01/2026 12/2025 12/2025 11/2025 11/2025 10/2025 09/2025 08/2025 07/2025 06/2025 05/2025 04/2025 03/2025 02/2025 01/2025 12/2024 12/2024 11/2024 10/2024 09/2024 08/2024 07/2024 06/2024 05/2024 04/2024 03/2024 02/2024 01/2024 12/2023 12/2023 11/2023 10/2023 09/2023 08/2023 07/2023 06/2023 05/2023 04/2023 03/2023 02/2023 01/2023 12/2022 12/2022 11/2022 11/2022 10/2022 09/2022 08/2022 07/2022 06/2022 05/2022 04/2022 03/2022 02/2022 01/2022 12/2021 12/2021 11/2021 10/2021 09/2021 08/2021 07/2021 06/2021 05/2021 04/2021 03/2021 02/2021 01/2021 12/2020 12/2020 11/2020 10/2020 09/2020 08/2020 07/2020 06/2020 05/2020 04/2020 03/2020 02/2020 01/2020 12/2019 12/2019 11/2019 10/2019 09/2019 08/2019 07/2019 06/2019 01/2019 FOLHA MENSAL DECIMO TERCEIRO Quadro de Estagiários Quadro de Estagiários MATRICULA NOME ADMISSAO Previsão do Término VALOR Nenhum Estagiãrio no Período Selecionado Loading… Loading… CONSULTA PÚBLICA BOLSA FAMÍLIA"
+ },
+ "Identificacao.aspx": {
+  "campos": [
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATE",
+    "valor": "/wEPDwUKMTQ4OTA2MjkxMg9kFgJmD2QWAgIDD2QWCgIBD2QWAmYPZBYCZg9k",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATEGENERATOR",
+    "valor": "9B872E7D",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__EVENTVALIDATION",
+    "valor": "/wEdAC2YXyCwce+OtZvibzLXvMW2R9gu/UbNWL2ybzWE7qQV0z7y8HeJ/LIA",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton3",
+    "valor": "Site Prefeitura",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton6",
+    "valor": "Site Câmara",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button4",
+    "valor": "A",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button1",
+    "valor": "A+",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button2",
+    "valor": "A-",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button3",
+    "valor": "Alto Contraste",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton5",
+    "valor": "Redes Sociais",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$ASPxFormLayout1$ASPxTextBox1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$ASPxFormLayout1$ImageButton1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_mes",
+    "valor": "",
+    "texto": "Informe o Mes JANEIRO FEVEREIRO MARÇO ABRIL MAIO JUNHO JULHO",
+    "href": "",
+    "opcoes": [
+     [
+      "0",
+      "Informe o Mes"
+     ],
+     [
+      "1",
+      "JANEIRO"
+     ],
+     [
+      "2",
+      "FEVEREIRO"
+     ],
+     [
+      "3",
+      "MARÇO"
+     ],
+     [
+      "4",
+      "ABRIL"
+     ],
+     [
+      "5",
+      "MAIO"
+     ],
+     [
+      "6",
+      "JUNHO"
+     ],
+     [
+      "7",
+      "JULHO"
+     ],
+     [
+      "8",
+      "AGOSTO"
+     ],
+     [
+      "9",
+      "SETEMBRO"
+     ],
+     [
+      "10",
+      "OUTUBRO"
+     ],
+     [
+      "11",
+      "NOVEMBRO"
+     ],
+     [
+      "12",
+      "DEZEMBRO"
+     ]
+    ]
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_Ano",
+    "valor": "",
+    "texto": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 ",
+    "href": "",
+    "opcoes": [
+     [
+      "2026",
+      "2026"
+     ],
+     [
+      "2025",
+      "2025"
+     ],
+     [
+      "2024",
+      "2024"
+     ],
+     [
+      "2023",
+      "2023"
+     ],
+     [
+      "2022",
+      "2022"
+     ],
+     [
+      "2021",
+      "2021"
+     ],
+     [
+      "2020",
+      "2020"
+     ],
+     [
+      "2019",
+      "2019"
+     ],
+     [
+      "2018",
+      "2018"
+     ],
+     [
+      "2017",
+      "2017"
+     ],
+     [
+      "2016",
+      "2016"
+     ],
+     [
+      "2015",
+      "2015"
+     ],
+     [
+      "2014",
+      "2014"
+     ],
+     [
+      "2013",
+      "2013"
+     ],
+     [
+      "2012",
+      "2012"
+     ],
+     [
+      "2011",
+      "2011"
+     ],
+     [
+      "2010",
+      "2010"
+     ],
+     [
+      "2009",
+      "2009"
+     ],
+     [
+      "2008",
+      "2008"
+     ],
+     [
+      "2007",
+      "2007"
+     ],
+     [
+      "2006",
+      "2006"
+     ],
+     [
+      "2005",
+      "2005"
+     ]
+    ]
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$TextBox1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "password",
+    "nome": "ctl00$MainContent$TextBox2",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$btnConfirmar",
+    "valor": "CONFIRMAR",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$btnCancelar",
+    "valor": "CANCELAR",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxButton3",
+    "valor": "Voltar",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxButton1",
+    "valor": "CONSULTA PÚBLICA BOLSA FAMÍLIA",
+    "texto": "",
+    "href": ""
+   }
+  ],
+  "tabelas": [],
+  "textoInicio": "UBLICAÇÕES RESUMIDAS RREO e RGF AVALIAÇÃO METAS FISCAIS - Art. 9º LC 101 PUBLICAÇÃO CONTAS PÚBLICAS PRESTAÇÃO DE CONTAS P P A - L D O - L O A DEMONSTRAÇÕES CONTÁBEIS (NBCT 16.6 (R1) Item 11) Lei 13019 - Transferências OSC INFORMAÇÕES DOS SERVIDORES INFORMAÇÕES DOS ESTAGIÁRIOS INFORMAÇÕES DOS TERCEIRIZADOS OBRAS PLANO DE AÇÃO PARA ATENDIMENTO AO SIAFIC DIVIDA ATIVA MUNICIPAL CONVÊNIOS , ACORDOS E TRANSFERÊNCIAS EDUCAÇÃO SAÚDE PROJETOS CULTURAIS RENÚNCIAS DE RECEITAS EMENDAS PARLAMENTARES RADAR DA TRANSPARÊNCIA LEGISLAÇÃO DOCUMENTOS EM GRAU DE SIGILO EMPRESAS SANCIONADAS TRANSPARÊNCIA TCE CONCURSOS E EDITAIS CONTRATAÇÕES ANUAIS ORDEM CRONOLÓGICA DE PAGAMENTOS LEI DE PROTEÇÃO DE DADOS RELATÓRIO DE GESTÃO OU ATIVIDADES ATAS DE ADESÃO BENEFICIÁRIOS DAS DESONERAÇÕES TRIBUTÁRIAS DECISÃO DE APRECIAÇÃO OU JULGAMENTOS DAS CONTAS PELO TRIBUNAL DE CONTAS DESONERAÇÕES TRIBUTÁRIAS CONCEDIDAS E FUNDAMENTAÇÃO LEGAL INDIVIDUALIZADA LEI GOVERNO DIGITAL PERGUNTAS E RESPOSTAS MAIS FREQUENTES RELACIONADAS AS ATIVIDADES ENVOLVIDAS PESQUISA DE SATISFAÇÃO PLANO DE CONTRATAÇÕES ANUAL RESULTADO DO JULGAMENTO DAS CONTAS DO CHEFE DO PODER EXECUTIVO PELO PODER LEGISLATIVO PLANO ESTRATÉGICO INSTITUCIONAL CADPREV - Consultar Informações ASSISTÊNCIA SOCIAL DADOS ABERTOS POR API COVID T A B E L A DE V A L O R E S R E L A Ç Ã O D E D I Á R I A S Serviços : Certidões Online Nota Fiscal de Serviços Eletronica (NFSe) Emissão de Carnes do IPTU USUARIO SENHA CONFIRMAR CANCELAR Voltar CONSULTA PÚBLICA BOLSA FAMÍLIA"
+ },
+ "DadosAbertos_post0": {
+  "campos": [
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATE",
+    "valor": "/wEPDwUJNDY3NTMxOTA5D2QWAmYPZBYCAgMPZBYMAgEPZBYCZg9kFgJmD2QW",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__VIEWSTATEGENERATOR",
+    "valor": "6B71BC1F",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "hidden",
+    "nome": "__EVENTVALIDATION",
+    "valor": "/wEdACveQEJeH1hK3OAeEu3uWm1yR9gu/UbNWL2ybzWE7qQV0z7y8HeJ/LIA",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton3",
+    "valor": "Site Prefeitura",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton6",
+    "valor": "Site Câmara",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button4",
+    "valor": "A",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button1",
+    "valor": "A+",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button2",
+    "valor": "A-",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$Button3",
+    "valor": "Alto Contraste",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxFormLayout1$ASPxButton5",
+    "valor": "Redes Sociais",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$ASPxFormLayout1$ASPxTextBox1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "image",
+    "nome": "ctl00$ASPxFormLayout1$ImageButton1",
+    "valor": "",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_mes",
+    "valor": "",
+    "texto": "Informe o Mes JANEIRO FEVEREIRO MARÇO ABRIL MAIO JUNHO JULHO",
+    "href": "",
+    "opcoes": [
+     [
+      "0",
+      "Informe o Mes"
+     ],
+     [
+      "1",
+      "JANEIRO"
+     ],
+     [
+      "2",
+      "FEVEREIRO"
+     ],
+     [
+      "3",
+      "MARÇO"
+     ],
+     [
+      "4",
+      "ABRIL"
+     ],
+     [
+      "5",
+      "MAIO"
+     ],
+     [
+      "6",
+      "JUNHO"
+     ],
+     [
+      "7",
+      "JULHO"
+     ],
+     [
+      "8",
+      "AGOSTO"
+     ],
+     [
+      "9",
+      "SETEMBRO"
+     ],
+     [
+      "10",
+      "OUTUBRO"
+     ],
+     [
+      "11",
+      "NOVEMBRO"
+     ],
+     [
+      "12",
+      "DEZEMBRO"
+     ]
+    ]
+   },
+   {
+    "tag": "select",
+    "tipo": null,
+    "nome": "ctl00$ASPxFormLayout1$WebUserMesAno2$Dp_Ano",
+    "valor": "",
+    "texto": "2026 2025 2024 2023 2022 2021 2020 2019 2018 2017 2016 2015 ",
+    "href": "",
+    "opcoes": [
+     [
+      "2026",
+      "2026"
+     ],
+     [
+      "2025",
+      "2025"
+     ],
+     [
+      "2024",
+      "2024"
+     ],
+     [
+      "2023",
+      "2023"
+     ],
+     [
+      "2022",
+      "2022"
+     ],
+     [
+      "2021",
+      "2021"
+     ],
+     [
+      "2020",
+      "2020"
+     ],
+     [
+      "2019",
+      "2019"
+     ],
+     [
+      "2018",
+      "2018"
+     ],
+     [
+      "2017",
+      "2017"
+     ],
+     [
+      "2016",
+      "2016"
+     ],
+     [
+      "2015",
+      "2015"
+     ],
+     [
+      "2014",
+      "2014"
+     ],
+     [
+      "2013",
+      "2013"
+     ],
+     [
+      "2012",
+      "2012"
+     ],
+     [
+      "2011",
+      "2011"
+     ],
+     [
+      "2010",
+      "2010"
+     ],
+     [
+      "2009",
+      "2009"
+     ],
+     [
+      "2008",
+      "2008"
+     ],
+     [
+      "2007",
+      "2007"
+     ],
+     [
+      "2006",
+      "2006"
+     ],
+     [
+      "2005",
+      "2005"
+     ]
+    ]
+   },
+   {
+    "tag": "input",
+    "tipo": "text",
+    "nome": "ctl00$MainContent$ASPxSpinEdit1",
+    "valor": "2026",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$MainContent$ASPxButton7",
+    "valor": "DADOS ABERTOS POR API",
+    "texto": "",
+    "href": ""
+   },
+   {
+    "tag": "input",
+    "tipo": "submit",
+    "nome": "ctl00$ASPxButton1",
+    "valor": "CONSULTA PÚBLICA BOLSA FAMÍLIA",
+    "texto": "",
+    "href": ""
+   }
+  ],
+  "tabelas": [],
+  "textoInicio": " OBRAS PUBLICAÇÕES RESUMIDAS RREO e RGF AVALIAÇÃO METAS FISCAIS - Art. 9º LC 101 PUBLICAÇÃO CONTAS PÚBLICAS PRESTAÇÃO DE CONTAS P P A - L D O - L O A DEMONSTRAÇÕES CONTÁBEIS (NBCT 16.6 (R1) Item 11) Lei 13019 - Transferências OSC INFORMAÇÕES DOS SERVIDORES INFORMAÇÕES DOS ESTAGIÁRIOS INFORMAÇÕES DOS TERCEIRIZADOS OBRAS PLANO DE AÇÃO PARA ATENDIMENTO AO SIAFIC DIVIDA ATIVA MUNICIPAL CONVÊNIOS , ACORDOS E TRANSFERÊNCIAS EDUCAÇÃO SAÚDE PROJETOS CULTURAIS RENÚNCIAS DE RECEITAS EMENDAS PARLAMENTARES RADAR DA TRANSPARÊNCIA LEGISLAÇÃO DOCUMENTOS EM GRAU DE SIGILO EMPRESAS SANCIONADAS TRANSPARÊNCIA TCE CONCURSOS E EDITAIS CONTRATAÇÕES ANUAIS ORDEM CRONOLÓGICA DE PAGAMENTOS LEI DE PROTEÇÃO DE DADOS RELATÓRIO DE GESTÃO OU ATIVIDADES ATAS DE ADESÃO BENEFICIÁRIOS DAS DESONERAÇÕES TRIBUTÁRIAS DECISÃO DE APRECIAÇÃO OU JULGAMENTOS DAS CONTAS PELO TRIBUNAL DE CONTAS DESONERAÇÕES TRIBUTÁRIAS CONCEDIDAS E FUNDAMENTAÇÃO LEGAL INDIVIDUALIZADA LEI GOVERNO DIGITAL PERGUNTAS E RESPOSTAS MAIS FREQUENTES RELACIONADAS AS ATIVIDADES ENVOLVIDAS PESQUISA DE SATISFAÇÃO PLANO DE CONTRATAÇÕES ANUAL RESULTADO DO JULGAMENTO DAS CONTAS DO CHEFE DO PODER EXECUTIVO PELO PODER LEGISLATIVO PLANO ESTRATÉGICO INSTITUCIONAL CADPREV - Consultar Informações ASSISTÊNCIA SOCIAL DADOS ABERTOS POR API COVID T A B E L A DE V A L O R E S R E L A Ç Ã O D E D I Á R I A S Serviços : Certidões Online Nota Fiscal de Serviços Eletronica (NFSe) Emissão de Carnes do IPTU Exercício DADOS ABERTOS POR API CONSULTA PÚBLICA BOLSA FAMÍLIA"
+ }
+}

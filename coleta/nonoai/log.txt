@@ -1,0 +1,25 @@
+  200     69765b 1.5s text/html; charset=utf-8  GET Inicio.aspx
+== DadosAbertos.aspx
+  200     62118b 1.2s text/html; charset=utf-8  GET DadosAbertos.aspx
+== Despesas.aspx
+  200     68110b 1.3s text/html; charset=utf-8  GET Despesas.aspx
+== Licitacoes.aspx
+  200    517118b 2.7s text/html; charset=utf-8  GET Licitacoes.aspx
+== WebPessoal.aspx
+  200     70219b 1.2s text/html; charset=utf-8  GET WebPessoal.aspx
+== Diarias.aspx
+  200    128768b 1.5s text/html; charset=utf-8  GET Diarias.aspx
+== Contratos_Aditivos.aspx
+  200    178871b 2.4s text/html; charset=utf-8  GET Contratos_Aditivos.aspx
+== pgto_ordem.aspx
+  200     62131b 1.2s text/html; charset=utf-8  GET pgto_ordem.aspx
+== WebEstagiario.aspx
+  200    101219b 1.5s text/html; charset=utf-8  GET WebEstagiario.aspx
+== Identificacao.aspx
+  200     62739b 1.2s text/html; charset=utf-8  GET Identificacao.aspx
+== Dados abertos: botão
+  200     62118b 1.3s text/html; charset=utf-8  GET DadosAbertos.aspx
+  botões: [('input', 'ctl00$MainContent$ASPxButton7', None, '')]
+  200     62170b 1.3s text/html; charset=utf-8  POST DadosAbertos.aspx
+  links na resposta: ['http://sistema.sinsoft.com.br/web.nonoai-rs/Iptu_Guias.aspx', 'http://sistema.sinsoft.com.br/web.nonoai-rs/NFE/NotaEletronica.aspx', 'http://sistema.sinsoft.com.br/web.nonoai-rs/servicos.aspx', 'https://solucoes.sinsoft.com.br/dados-abertos-por-api/NONOAI']
+== fim
