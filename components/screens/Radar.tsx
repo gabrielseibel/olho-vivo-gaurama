@@ -94,9 +94,9 @@ export function TelaRadar() {
   const { diarias, combustivel, aditivos, concentracao } = ds.radar;
   const maxSec = diarias.porSecretaria[0]?.valor ?? 1;
   const maxComb = Math.max(1, ...combustivel.porMes.map((m) => m.valor));
-  const frota = useMemo(() => ds.gastos.filter((g) =>
-    /pecas|pneus|manutencao (corretiva )?d[aeo]s? (frota|ambulancia|motoniveladora|retroescavadeira|veiculos)|manutencao da frota/.test(normalizar(g.descricao))), [ds.gastos]);
-  const frotaTotal = frota.reduce((s, g) => s + g.reservado, 0);
+  const frotaTotal = useMemo(() => ds.radar.frotaTotal ?? ds.gastos.filter((g) =>
+    /pecas|pneus|manutencao (corretiva )?d[aeo]s? (frota|ambulancia|motoniveladora|retroescavadeira|veiculos)|manutencao da frota/.test(normalizar(g.descricao)))
+    .reduce((s, g) => s + g.reservado, 0), [ds.radar.frotaTotal, ds.gastos]);
 
   return (
     <div className="space-y-7 px-4 pt-5">

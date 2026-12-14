@@ -1,5 +1,5 @@
 'use client';
-import { useDados } from './Dados';
+import { useDados, useExtrato } from './Dados';
 import type { Aba, Params } from './nav';
 import { Shell } from './Shell';
 import { TelaEmpresas } from './screens/Empresas';
@@ -10,6 +10,8 @@ import { TelaSalarios } from './screens/Salarios';
 
 export function App({ aba, params }: { aba: Aba; params: Params }) {
   const ds = useDados();
+  // o extrato completo só baixa quando a aba precisa; no Resumo, depois que a tela aparece; em Salários, não
+  useExtrato(aba === 'resumo' || aba === 'radar' ? 'ocioso' : aba === 'salarios' ? 'nunca' : 'ja');
   return (
     <Shell aba={aba} ds={ds}>
       {aba === 'resumo' && <TelaResumo />}

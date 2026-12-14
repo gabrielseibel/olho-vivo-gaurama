@@ -11,7 +11,7 @@ e avisos automáticos com números oficiais para conferir.
 
 ```bash
 npm install
-npm run mock        # fixtures → pipeline completo → public/dataset.json
+npm run mock        # fixtures → pipeline completo → public/dados/
 npm run dev         # http://localhost:3000
 npm run build       # site estático em out/ (GitHub Pages, Vercel ou Netlify)
 npm run test:sql    # aplica o schema num Postgres embutido e testa carga, busca e permissões
@@ -56,7 +56,7 @@ olho-vivo-gaurama/
 │   ├── rules.ts            Regras de alerta (linguagem neutra)
 │   ├── merge.ts            Junta as fontes
 │   ├── load.ts             Upsert idempotente no Supabase
-│   ├── export.ts           Gera public/dataset.json
+│   ├── export.ts           Gera public/dados/
 │   ├── run.ts              Sincronização real
 │   ├── build-mock.ts       Mesmo pipeline sobre os fixtures
 │   └── fixtures/           Gerador e dados de exemplo no formato das fontes
@@ -71,7 +71,7 @@ olho-vivo-gaurama/
  API sys523 (1 chamada/min) ─┐
  TCE-RS (CSV diário)        ─┼─► ingest/run.ts ─► Supabase (histórico, busca, API)
  BrasilAPI (CNPJ, cache)    ─┤        │
- Diárias/contratos (export) ─┘        └─► public/dataset.json ─► site estático no celular
+ Diárias/contratos (export) ─┘        └─► public/dados/ ─► site estático no celular
 ```
 
 O site lê um **snapshot diário** (`dataset.json`, ~60 KB compactado) em vez de consultar o banco a cada visita.
@@ -107,7 +107,7 @@ A sincronização já vem ligada: roda todo dia às 6h17, no disparo manual e em
 Opcional, em **Settings → Secrets and variables → Actions**: `TCE_EMPENHOS_CSV_URL` (variável) para datas exatas e pagamentos,
 `DATABASE_URL` (secret) para gravar no Supabase e `SINCRONIZAR = false` para desligar. Se ela falhar (servidor da prefeitura fora do ar,
 TCE sem arquivo do dia), o site é publicado com o último snapshot bom: ele nunca fica vazio.
-O snapshot novo é salvo de volta em `public/dataset.json`, então o histórico fica no próprio repositório.
+O snapshot novo é salvo de volta em `public/dados/`, então o histórico fica no próprio repositório.
 
 Domínio próprio: configure em Settings → Pages → Custom domain; o workflow ajusta o endereço sozinho.
 
@@ -122,7 +122,7 @@ npm run build
 A sincronização leva uns 3 minutos por causa do limite de 1 chamada por minuto da API.
 No GitHub Pages isso já está automatizado (seção acima). Se o servidor da prefeitura recusar conexões vindas
 dos servidores do GitHub, rode o mesmo comando numa máquina ou VPS no Brasil (ou num fluxo do n8n) e faça push
-do `public/dataset.json`: o push republica o site.
+do `public/dados/`: o push republica o site.
 
 ## Avisos automáticos (Radar)
 
@@ -167,3 +167,31 @@ Cada item comprado cai num tipo de produto (`ingest/fotos-categorias.json`, regr
 uma foto de licença livre do Wikimedia Commons escolhida à mão (`public/fotos/`, créditos em
 `ingest/fotos-escolhidas.json`, gravados por `scripts/escolher_fotos.py`). O site avisa que a foto é do tipo de
 produto, não do item comprado, e mostra autor e licença. Serviços e itens sem tipo ficam sem foto.
+
+## Câmara de Vereadores
+
+A mesma página do portal tem o campo "Entidade": o coletor (`scripts/servidores.py`) lê a folha da Prefeitura
+e a da Câmara Municipal de Vereadores. Na guia Salários, um seletor alterna entre as duas.
+
+## Aviso de site em teste
+
+Todas as telas e gavetas mostram no rodapé a faixa "Em teste: em desenvolvimento, com dados públicos.
+Não é site oficial." (`components/MarcaDagua.tsx`). O texto compartilhado no WhatsApp leva o mesmo aviso.
+
+## Desempenho no celular
+
+- Cada página já sai da compilação desenhada, com a fatia de dados que ela mostra embutida no HTML
+  (`app/dados-iniciais.ts`): a primeira tela aparece antes do JavaScript.
+- Os dados ficam em `public/dados/`: `resumo.json` (pequeno), `extrato.json` (todos os gastos e empresas,
+  baixado só quando alguma tela precisa), `compras.json` (itens, ao abrir um gasto) e `pessoal.json` (salários).
+- Listas longas mostram 40 a 50 linhas por vez ("Mostrar mais") e o navegador só desenha o que está na tela.
+- Fonte própria só com o alfabeto latino, CSS dentro do HTML, botão Voltar do celular fecha as gavetas
+  e o site pode ser instalado na tela inicial (manifest e ícones).
+
+## Testes
+
+```bash
+npm test                 # testes de unidade (rodam também no GitHub Actions antes de publicar)
+npm run test:sql         # banco de dados (PGlite)
+NEXT_PUBLIC_BASE_PATH=/olho-vivo-gaurama npm run build && npm run test:e2e   # celular, ponta a ponta (Playwright)
+```

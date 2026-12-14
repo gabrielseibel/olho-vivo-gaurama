@@ -1,9 +1,10 @@
 'use client';
 import { Check, ExternalLink, FileJson, Share2, Store } from 'lucide-react';
-import type { Alerta, Compra, Dataset, FotoCredito, Gasto, ItemCompra } from '@/lib/types';
+import type { Alerta, Compra, DadosCompras, Dataset, FotoCredito, Gasto, ItemCompra } from '@/lib/types';
 import { useState } from 'react';
+import { conciliar, quantidade } from '@/lib/itens';
 import { brl, dataCurta, dataLonga, mesAno, mesCurto } from './format';
-import { useDados } from './Dados';
+import { useArquivo, useDados } from './Dados';
 import { CATEGORIAS, STATUS } from './labels';
 import { useNav } from './nav';
 import { cx, IconeCategoria, Selo, SeloSeveridade } from './ui';
@@ -13,7 +14,7 @@ export function LinhaGasto({ g, aoAbrir, mostrarData = false }: { g: Gasto; aoAb
   const { qualidade } = useDados();
   const aprox = qualidade.datas === 'aproximadas';
   return (
-    <li>
+    <li className="linha-lista">
       <button type="button" onClick={() => aoAbrir(g)} className="flex w-full items-start gap-3 px-4 py-3.5 text-left active:bg-slate-50">
         <IconeCategoria categoria={g.categoria} />
         <span className="min-w-0 flex-1">
@@ -38,33 +39,6 @@ export function LinhaGasto({ g, aoAbrir, mostrarData = false }: { g: Gasto; aoAb
   );
 }
 
-// Unidades como aparecem no sistema → como se lê.
-const UNIDADES: Record<string, [string, string]> = {
-  UN: ['unidade', 'unidades'], UND: ['unidade', 'unidades'], PC: ['peça', 'peças'], 'PÇ': ['peça', 'peças'], MT: ['metro', 'metros'],
-  M: ['metro', 'metros'], LT: ['litro', 'litros'], L: ['litro', 'litros'], CJ: ['conjunto', 'conjuntos'], GL: ['galão', 'galões'],
-  KG: ['kg', 'kg'], BD: ['balde', 'baldes'], M2: ['m²', 'm²'], M3: ['m³', 'm³'], KM: ['km', 'km'], CX: ['caixa', 'caixas'],
-  SC: ['saco', 'sacos'], RL: ['rolo', 'rolos'], FL: ['folha', 'folhas'], JG: ['jogo', 'jogos'], KT: ['kit', 'kits'], PA: ['par', 'pares'],
-  BR: ['barra', 'barras'], TN: ['tonelada', 'toneladas'], ML: ['ml', 'ml'], SV: ['serviço', 'serviços'], HR: ['hora', 'horas'],
-  H: ['hora', 'horas'], PCT: ['pacote', 'pacotes'], FD: ['fardo', 'fardos'], DZ: ['dúzia', 'dúzias'], RS: ['resma', 'resmas'],
-};
-function quantidade(q: number | null, u: string | null) {
-  if (q == null) return u ?? '';
-  const n = q.toLocaleString('pt-BR', { maximumFractionDigits: 3 });
-  const par = UNIDADES[(u ?? '').toUpperCase().trim()];
-  return par ? `${n} ${q === 1 ? par[0] : par[1]}` : `${n} ${u ?? ''}`.trim();
-}
-
-/** Confere os itens com o valor do gasto e corrige o caso em que o sistema gravou o total no campo "unitário". */
-function conciliar(c: Compra, valor: number): { itens: ItemCompra[]; modo: 'confere' | 'calculado' | 'parte' } {
-  const soma = c.itens.reduce((s, i) => s + (i[4] ?? 0), 0);
-  if (Math.abs(soma - valor) < 0.05) return { itens: c.itens, modo: 'confere' };
-  const [i] = c.itens;
-  if (c.itens.length === 1 && i[1] && i[3] != null && Math.abs(i[3] - valor) < 0.05) {
-    return { itens: [[i[0], i[1], i[2], valor / i[1], valor, i[5]]], modo: 'calculado' };
-  }
-  return { itens: c.itens, modo: 'parte' };
-}
-
 export function ItensDaCompra({ c, valor, fotos, base = '' }: { c: Compra; valor: number; fotos?: Record<string, FotoCredito>; base?: string }) {
   const [todos, setTodos] = useState(false);
   const { itens, modo } = conciliar(c, valor);
@@ -82,12 +56,12 @@ export function ItensDaCompra({ c, valor, fotos, base = '' }: { c: Compra; valor
                 className="h-14 w-14 shrink-0 rounded-xl bg-slate-100 object-cover" />
             )}
             <span className="min-w-0 flex-1">
-              <span className="block text-[15px] font-semibold leading-snug">{d}</span>
-              <span className="num mt-0.5 block text-[13.5px] text-suave">
-                {quantidade(q, u)}{vu != null && vu > 0 ? ` × ${brl(vu)}` : ''}
+              <span className="block break-words text-[15px] font-semibold leading-snug">{d}</span>
+              <span className="mt-0.5 flex flex-wrap items-baseline justify-between gap-x-3">
+                <span className="num text-[13.5px] text-suave">{quantidade(q, u)}{vu != null && vu > 0 ? ` × ${brl(vu)}` : ''}</span>
+                {vt != null && vt > 0 && modo !== 'parte' && <span className="num ml-auto text-[15px] font-bold">{brl(vt)}</span>}
               </span>
             </span>
-            {vt != null && vt > 0 && modo !== 'parte' && <span className="num shrink-0 text-[15px] font-bold">{brl(vt)}</span>}
           </li>
         ))}
       </ul>
@@ -116,19 +90,36 @@ export function ItensDaCompra({ c, valor, fotos, base = '' }: { c: Compra; valor
   );
 }
 
-function textoWhatsApp(g: Gasto, link: string | null, municipio: string) {
+/** Itens da compra ligada ao gasto: o arquivo compras.json só é baixado aqui, na primeira vez. */
+function ItensDoGasto({ g, base }: { g: Gasto; base: string }) {
+  const { dados, erro } = useArquivo<DadosCompras>('compras');
+  const c = dados?.compras[g.compraId!];
+  if (erro) return null;
+  if (!dados) {
+    return (
+      <div className="mt-5 animate-pulse" aria-busy="true" aria-label="Carregando os itens comprados">
+        <div className="h-4 w-32 rounded bg-slate-200" />
+        <div className="mt-2 h-20 rounded-2xl bg-slate-100" />
+      </div>
+    );
+  }
+  return c ? <ItensDaCompra c={c} valor={g.reservado} fotos={dados.fotos} base={base.replace(/dados\/$/, '')} /> : null;
+}
+
+function textoWhatsApp(g: Gasto, link: string | null, municipio: string, aprox: boolean) {
   const linhas = [
     `Gasto da Prefeitura de ${municipio}`,
     `${brl(g.reservado)} para ${g.quemRecebeu}`,
     g.descricao,
     g.semLicitacao ? `Compra sem licitação${g.licitacao ? ` (${g.licitacao})` : ''}` : g.licitacao ? `Comprado por ${g.licitacao}` : '',
-    `Empenho nº ${g.numero}/${g.ano}, de ${dataCurta(g.data)}`,
+    `Empenho nº ${g.numero}/${g.ano}, ${aprox ? `de por volta de ${mesAno(g.data)}` : `de ${dataCurta(g.data)}`}`,
     link ? `Veja: ${link}` : '',
+    `Fonte: dados públicos da prefeitura. Olho Vivo ${municipio} é um site em teste, não oficial.`,
   ];
   return linhas.filter(Boolean).join('\n');
 }
 
-export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alertas: Alerta[]; ds: Pick<Dataset, 'links' | 'municipio' | 'origem' | 'qualidade' | 'compras' | 'fotos' | 'base'>; aoVerEmpresa?: (id: number) => void }) {
+export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alertas: Alerta[]; ds: Pick<Dataset, 'links' | 'municipio' | 'origem' | 'qualidade' | 'base'>; aoVerEmpresa?: (id: number) => void }) {
   const cat = CATEGORIAS[g.categoria];
   const q = ds.qualidade;
   const meus = alertas.filter((a) => g.alertas.includes(a.id));
@@ -164,7 +155,7 @@ export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alert
 
       <h3 className="mt-5 text-[13px] font-semibold text-suave">O que foi comprado</h3>
       <p className="mt-1 text-[16px] leading-relaxed">{g.descricao}</p>
-      {g.compraId && ds.compras?.[g.compraId] && <ItensDaCompra c={ds.compras[g.compraId]} valor={g.reservado} fotos={ds.fotos} base={ds.base} />}
+      {g.compraId && <ItensDoGasto g={g} base={ds.base ?? ''} />}
 
       {meus.map((a) => (
         <div key={a.id} className={cx('mt-4 rounded-2xl p-4', a.severidade === 'atencao' ? 'bg-alerta-fundo/60' : 'bg-atencao-fundo/60')}>
@@ -228,9 +219,9 @@ export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alert
   );
 }
 
-export function AcoesGasto({ g, ds }: { g: Gasto; ds: Pick<Dataset, 'links' | 'municipio'> }) {
+export function AcoesGasto({ g, ds }: { g: Gasto; ds: Pick<Dataset, 'links' | 'municipio' | 'qualidade'> }) {
   const { linkDoGasto } = useNav();
-  const texto = textoWhatsApp(g, linkDoGasto(g.id), ds.municipio.nome);
+  const texto = textoWhatsApp(g, linkDoGasto(g.id), ds.municipio.nome, ds.qualidade?.datas === 'aproximadas');
   return (
     <div className="space-y-2">
       <div className="grid grid-cols-2 gap-2">

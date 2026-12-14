@@ -42,7 +42,7 @@ function Previa() {
 
   return (
     <NavProvider value={nav}>
-      <DadosProvider url="./dataset.json">
+      <DadosProvider base="./dados/">
         <App key={estado.n} aba={estado.aba} params={estado.params} />
       </DadosProvider>
     </NavProvider>

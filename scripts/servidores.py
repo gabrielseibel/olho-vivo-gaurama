@@ -11,7 +11,9 @@ Privacidade, decidida aqui na coleta (nada além disto é gravado):
 - aposentados, pensionistas, estagiários e menores aprendizes não são listados por nome, só em totais;
 - CPF nunca é gravado.
 
+Coleta a Prefeitura e a Câmara de Vereadores (mesma página, campo "Entidade").
 Saída: ingest/cache/servidores.json. Se a coleta falhar ou vier incompleta, mantém o arquivo anterior.
+Testes: --somente camara --saida arquivo.json --forcar
 """
 import datetime as dt, http.cookiejar, json, os, re, ssl, sys, time, urllib.parse, urllib.request
 from bs4 import BeautifulSoup
@@ -132,20 +134,37 @@ def rotulo_do_cabecalho(cab, chave):
     return m.group(1).strip()[:80] if m else ''
 
 
-def main():
+def selects(html):
+    """Nomes dos campos de órgão, mês e ano no formulário (os ids do JSF mudam; procura pelo conteúdo)."""
+    s = BeautifulSoup(html, 'html.parser')
+    out = {}
+    for sel in s.find_all('select'):
+        ops = [o.get_text(strip=True) for o in sel.find_all('option')]
+        if any('CAMARA' in o.upper() for o in ops):
+            out['orgao'] = sel.get('name')
+        elif 'Janeiro' in ops and 'Dezembro' in ops:
+            out['mes'] = sel.get('name')
+        elif ops and all(re.fullmatch(r'20\d\d', o) for o in ops):
+            out['ano'] = sel.get('name')
+    return out
+
+
+def pesquisar(filtros):
+    """Abre a página de novo (visão nova no servidor) e pesquisa com os filtros dados."""
     html = req()
-    ano, mes = referencia(html)
-    if not ano or not mes:
-        raise RuntimeError('não achei o mês de referência na página')
-    ref = f'{ano}-{mes:02d}'
-    log(f'Folha mais recente no portal: {MESES[mes-1]}/{ano}')
-    if os.path.exists(SAIDA) and '--forcar' not in sys.argv:
-        ant = json.load(open(SAIDA, encoding='utf-8'))
-        idade = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(ant.get('coletadoEm', '2000-01-01T00:00:00+00:00'))).days
-        if ant.get('referencia') == ref and idade < MAX_DIAS:
-            log(f'Mesma folha já coletada há {idade} dia(s); nada a fazer.')
-            return
-    total = int(re.search(r'rowCount:(\d+)', html).group(1))
+    if not filtros:
+        return html
+    nomes = selects(html)
+    d = campos(html)
+    for k, v in filtros.items():
+        d[nomes[k]] = str(v)
+    d['form1:btnPesquisar:btnPesquisar'] = 'form1:btnPesquisar:btnPesquisar'
+    return req(d)
+
+
+def coletar_tabela(html):
+    m = re.search(r'rowCount:(\d+)', html)
+    total = int(m.group(1)) if m else 0
     base = campos(html)
     pessoas, fora = [], {'aposentadosPensionistas': {'n': 0, 'total': 0.0}, 'estagiariosAprendizes': {'n': 0, 'total': 0.0}}
     vistos = set()
@@ -158,7 +177,7 @@ def main():
                 continue
             vistos.add(ri)
             nome, funcao, lotacao, regime, admissao, rescisao, bruto = c[1], c[2], c[3], c[4], c[5], c[6], valor(c[7]) or 0.0
-            eventos, cab = detalhe(ajax(base, 'rowToggle', {'form1:tbl_rowExpansion': 'true', 'form1:tbl_expandedRowIndex': str(ri)}))
+            eventos, _ = detalhe(ajax(base, 'rowToggle', {'form1:tbl_rowExpansion': 'true', 'form1:tbl_expandedRowIndex': str(ri)}))
             time.sleep(0.15)
             nomes_ev = ' '.join(e for e, _ in eventos)
             if FORA_APOSENTADOS.search(regime) or FORA_APOSENTADOS.search(lotacao) or re.search(r'sal[aá]rio de inativo|^pens[aã]o', nomes_ev, re.I):
@@ -176,21 +195,74 @@ def main():
                 partes[parte] += v
                 if parte == 'gratificacoes':
                     fg.append(ev)
-            pessoas.append({
-                'nome': nome, 'funcao': funcao, 'lotacao': lotacao, 'regime': regime, 'admissao': admissao, 'rescisao': rescisao,
-                'bruto': round(bruto, 2), 'partes': {k: round(v, 2) for k, v in partes.items() if v},
-                'fg': fg, 'cargoDetalhe': rotulo_do_cabecalho(cab, 'Cargo'), 'funcaoDetalhe': rotulo_do_cabecalho(cab, r'Fun[cç][aã]o'),
-            })
+            pessoas.append({'nome': nome, 'funcao': funcao, 'lotacao': lotacao, 'regime': regime, 'admissao': admissao, 'rescisao': rescisao,
+                            'bruto': round(bruto, 2), 'partes': {k: round(v, 2) for k, v in partes.items() if v}, 'fg': fg})
         if first % 50 == 0:
             log(f'  {len(vistos)}/{total}')
     if len(vistos) < total * 0.9:
         raise RuntimeError(f'coleta incompleta: {len(vistos)} de {total}')
     for g in fora.values():
         g['total'] = round(g['total'], 2)
-    os.makedirs(os.path.dirname(SAIDA), exist_ok=True)
-    json.dump({'referencia': ref, 'coletadoEm': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'), 'fonte': URL,
-               'total': total, 'pessoas': pessoas, 'fora': fora}, open(SAIDA, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
-    log(f'✔ {SAIDA}: {len(pessoas)} pessoas listadas; fora da lista: {fora}')
+    return total, pessoas, fora
+
+
+def coletar_orgao(nome, valor_orgao):
+    """Folha mais recente do órgão; se o mês padrão vier vazio (folha ainda não publicada), tenta os anteriores."""
+    html = pesquisar({'orgao': valor_orgao} if valor_orgao != '0' else {})
+    ano, mes = referencia(html)
+    for _ in range(4):
+        if re.search(r'rowCount:[1-9]', html):
+            break
+        mes, ano = (mes - 1, ano) if mes > 1 else (12, ano - 1)
+        log(f'  {nome}: sem folha no mês seguinte; tentando {MESES[mes-1]}/{ano}')
+        html = pesquisar({'orgao': valor_orgao, 'mes': mes, 'ano': ano})
+    ano, mes = referencia(html)
+    log(f'{nome}: folha de {MESES[mes-1]}/{ano}')
+    total, pessoas, fora = coletar_tabela(html)
+    log(f'  {len(pessoas)} pessoas listadas; fora da lista: {fora}')
+    return {'referencia': f'{ano}-{mes:02d}', 'total': total, 'pessoas': pessoas, 'fora': fora}
+
+
+def arg(nome, padrao=None):
+    return sys.argv[sys.argv.index(nome) + 1] if nome in sys.argv else padrao
+
+
+def main():
+    saida = arg('--saida', SAIDA)
+    somente = arg('--somente')  # prefeitura | camara (testes)
+    html = req()
+    ano, mes = referencia(html)
+    if not ano or not mes:
+        raise RuntimeError('não achei o mês de referência na página')
+    ref = f'{ano}-{mes:02d}'
+    log(f'Folha mais recente no portal: {MESES[mes-1]}/{ano}')
+    ant = json.load(open(saida, encoding='utf-8')) if os.path.exists(saida) else {}
+    if ant and '--forcar' not in sys.argv and not somente:
+        idade = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(ant.get('coletadoEm', '2000-01-01T00:00:00+00:00'))).days
+        if ant.get('referencia') == ref and ant.get('camara') and idade < MAX_DIAS:
+            log(f'Mesma folha já coletada há {idade} dia(s); nada a fazer.')
+            return
+    orgao = selects(html).get('orgao')
+    s = BeautifulSoup(html, 'html.parser').find('select', attrs={'name': orgao}) if orgao else None
+    valores = {('camara' if 'CAMARA' in o.get_text().upper() else 'prefeitura'): o.get('value') for o in (s.find_all('option') if s else [])}
+    out = dict(ant) if somente else {}
+    if somente != 'camara':
+        p = coletar_orgao('Prefeitura', valores.get('prefeitura', '0'))
+        out.update(p)
+    if somente != 'prefeitura':
+        if 'camara' in valores:
+            try:
+                out['camara'] = coletar_orgao('Câmara de Vereadores', valores['camara'])
+            except Exception as e:  # a Câmara não pode derrubar a folha da prefeitura
+                log('  Câmara: falhou ->', e)
+                if ant.get('camara'):
+                    out['camara'] = ant['camara']
+        else:
+            log('  Câmara: opção não encontrada no portal')
+    out.update({'coletadoEm': dt.datetime.now(dt.timezone.utc).isoformat(timespec='seconds'), 'fonte': URL})
+    os.makedirs(os.path.dirname(saida) or '.', exist_ok=True)
+    json.dump(out, open(saida, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    log(f'✔ {saida}')
 
 
 if __name__ == '__main__':

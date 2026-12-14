@@ -4,7 +4,7 @@ export default {
   content: ['./app/**/*.{ts,tsx}', './components/**/*.{ts,tsx}', './preview/**/*.{ts,tsx}'],
   theme: {
     extend: {
-      fontFamily: { sans: ['"Plus Jakarta Sans Variable"', '"Plus Jakarta Sans"', 'system-ui', 'sans-serif'] },
+      fontFamily: { sans: ['var(--fonte)', '"Plus Jakarta Sans Variable"', '"Plus Jakarta Sans"', 'system-ui', 'sans-serif'] },
       colors: {
         fundo: '#F8FAFC',
         linha: '#E2E8F0',

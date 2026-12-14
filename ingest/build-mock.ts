@@ -7,7 +7,7 @@ import { join } from 'node:path';
 import { lerCsvTce } from './sources/tce-rs';
 import { lerDiariasCsv } from './sources/portal';
 import { montarBundle } from './merge';
-import { paraArquivo, paraDataset } from './export';
+import { gravarArquivos, paraDataset } from './export';
 import type { CnpjInfo } from './types';
 
 const DIR = join(process.cwd(), 'ingest/fixtures/data');
@@ -34,11 +34,9 @@ export function bundleDeExemplo() {
 if (process.argv[1]?.endsWith('build-mock.ts')) {
   const bundle = bundleDeExemplo();
   const ds = paraDataset(bundle, { origem: 'exemplo', hoje: '2026-12-13' });
-  mkdirSync('public', { recursive: true });
-  writeFileSync('public/dataset.json', JSON.stringify(paraArquivo(ds)));
+  const tamanhos = gravarArquivos(ds);
   mkdirSync('ingest/.cache', { recursive: true });
   writeFileSync('ingest/.cache/bundle-exemplo.json', JSON.stringify(bundle));
-  const kb = (JSON.stringify(ds).length / 1024).toFixed(0);
-  console.log(`public/dataset.json (${kb} KB): ${ds.gastos.length} gastos, ${ds.fornecedores.length} fornecedores, ${ds.alertas.length} alertas`);
+  console.log(`public/dados (${tamanhos}): ${ds.gastos.length} gastos, ${ds.fornecedores.length} fornecedores, ${ds.alertas.length} alertas`);
   for (const a of ds.alertas) console.log(`  [${a.severidade}] ${a.titulo}: ${a.resumo}`);
 }

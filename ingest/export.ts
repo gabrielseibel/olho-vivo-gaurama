@@ -7,10 +7,13 @@ import { ITENS_COMPARAVEIS } from './categorize';
 import { LINKS, MUNICIPIO, REGRAS, limitesDoAno } from './config';
 import { formatarDocumento, modalidadeCidada } from './normalize';
 import { mediana } from './rules';
+import { mkdirSync, writeFileSync } from 'node:fs';
 import { compactar } from '../lib/compacto';
 import { creditoDaFoto, fotoDoItem } from './fotos';
 
 const r2 = (n: number) => Math.round(n * 100) / 100;
+// mesma regra da aba Radar: peças e manutenção da frota
+const FROTA = /pecas|pneus|manutencao (corretiva )?d[aeo]s? (frota|ambulancia|motoniveladora|retroescavadeira|veiculos)|manutencao da frota/;
 const r1 = (n: number) => Math.round(n * 10) / 10;
 const mesDe = (iso: string) => Number(iso.slice(5, 7));
 const rotulo = (l: Licitacao) => `${modalidadeCidada(l.modalidade) ?? l.modalidade} nº ${l.numeroModalidade ?? l.numero}/${l.ano}`;
@@ -286,6 +289,7 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
     compras,
     fotos,
     radar: {
+      frotaTotal: r2(gastos.filter((g) => FROTA.test(g.descricao.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''))).reduce((s, g) => s + g.reservado, 0)),
       diarias: !diarias.length ? {
         total: r2(diariasDeEmpenhos.reduce((s, d) => s + d.valor, 0)),
         qtd: diariasDeEmpenhos.length,
@@ -329,6 +333,50 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
 
 /** Versão para gravar em disco: o extrato vai no formato compacto (lib/compacto.ts). */
 export function paraArquivo(ds: F.Dataset) {
-  const { gastos, ...resto } = ds;
+  const { gastos, compras, fotos, pessoal, ...resto } = ds;
   return { ...resto, gastosC: compactar(ds.resumo.ano, gastos) };
+}
+
+const resumoDaFolha = (p: F.Pessoal | null | undefined): F.PessoalResumo | null => {
+  if (!p?.servidores.length) return null;
+  const soma = (s: F.Servidor[]) => r2(s.reduce((t, x) => t + x.total, 0));
+  return {
+    referencia: p.referencia, n: p.servidores.length, total: soma(p.servidores),
+    camara: p.camara?.servidores.length ? { referencia: p.camara.referencia, n: p.camara.servidores.length, total: soma(p.camara.servidores) } : null,
+  };
+};
+
+/**
+ * Os arquivos que o site lê, em public/dados/:
+ * - resumo.json: só o que a primeira tela usa (abre rápido no celular);
+ * - extrato.json: tudo para as outras abas (gastos, empresas, radar);
+ * - compras.json e pessoal.json: carregados só quando a pessoa abre um gasto com itens ou a aba Salários.
+ */
+export function paraArquivos(ds: F.Dataset) {
+  const pessoalResumo = resumoDaFolha(ds.pessoal);
+  const { gastos, fornecedores, radar, compras, fotos, pessoal, ...base } = ds;
+  return {
+    'resumo.json': {
+      ...base, pessoalResumo, parcial: true, totalFornecedores: fornecedores.length,
+      resumoFornecedores: {
+        n: fornecedores.length, total: r2(fornecedores.reduce((s, f) => s + f.total, 0)),
+        semLicitacao: fornecedores.filter((f) => f.semLicitacao > 0).length, comAvisos: fornecedores.filter((f) => f.alertas.length).length,
+      },
+      fornecedores: fornecedores.slice(0, 50), gastos: gastos.slice(0, 40), radar,
+    },
+    'extrato.json': { ...paraArquivo(ds), pessoalResumo },
+    'compras.json': { compras: compras ?? {}, fotos: fotos ?? {} },
+    'pessoal.json': pessoal ?? null,
+  };
+}
+
+export function gravarArquivos(ds: F.Dataset, dir = 'public/dados') {
+  mkdirSync(dir, { recursive: true });
+  const tamanhos: string[] = [];
+  for (const [nome, conteudo] of Object.entries(paraArquivos(ds))) {
+    const txt = JSON.stringify(conteudo);
+    writeFileSync(`${dir}/${nome}`, txt);
+    tamanhos.push(`${nome} ${Math.round(txt.length / 1024)} KB`);
+  }
+  return tamanhos.join(', ');
 }

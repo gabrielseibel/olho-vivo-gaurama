@@ -15,7 +15,7 @@ import { baixarEmpenhosTce } from './sources/tce-rs';
 import { enriquecerCnpjs } from './sources/cnpj';
 import { lerArquivoOpcional, lerContratosJson, lerDiariasCsv } from './sources/portal';
 import { montarBundle } from './merge';
-import { paraArquivo, paraDataset } from './export';
+import { gravarArquivos, paraDataset } from './export';
 import { lerPessoal } from './pessoal';
 import { gravarBundle } from './load';
 import { onlyDigits } from './normalize';
@@ -108,12 +108,11 @@ async function main() {
   console.log(ds.pessoal ? `    servidores: ${ds.pessoal.servidores.length} pessoas (folha ${ds.pessoal.referencia})` : '    servidores: sem dados (rode scripts/servidores.py)');
   // Proteção: nunca troca um snapshot bom por um vazio ou quebrado — o site segue com a última versão válida.
   if (ds.gastos.length < 100) {
-    console.error(`✖ Só ${ds.gastos.length} gastos com data. public/dataset.json mantido como estava.`);
+    console.error(`✖ Só ${ds.gastos.length} gastos com data. public/dados mantido como estava.`);
     process.exit(2);
   }
-  mkdirSync('public', { recursive: true });
-  writeFileSync('public/dataset.json', JSON.stringify(paraArquivo(ds)));
-  console.log(`✔ public/dataset.json: ${ds.gastos.length} gastos, ${ds.alertas.length} alertas, em ${((Date.now() - t0) / 1000).toFixed(0)} s`);
+  const tamanhos = gravarArquivos(ds);
+  console.log(`✔ public/dados (${tamanhos}): ${ds.gastos.length} gastos, ${ds.alertas.length} alertas, em ${((Date.now() - t0) / 1000).toFixed(0)} s`);
 }
 
 main().catch((e) => {

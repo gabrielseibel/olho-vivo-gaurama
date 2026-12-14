@@ -4,7 +4,7 @@
 import { useCallback, useMemo, useState } from 'react';
 import { ArrowLeft } from 'lucide-react';
 import type { Gasto } from '@/lib/types';
-import { useDados } from './Dados';
+import { Esqueleto, useDados, useExtrato } from './Dados';
 import { AcoesGasto, DetalheGasto, LinhaGasto } from './Gasto';
 import { brl, dataCurta, idade, int } from './format';
 import { CATEGORIAS } from './labels';
@@ -29,6 +29,7 @@ export function usePilha() {
 
 export function Detalhes({ p }: { p: ReturnType<typeof usePilha> }) {
   const ds = useDados();
+  const completo = useExtrato(p.pilha.length > 0 ? 'ja' : 'nunca');
   const porId = useMemo(() => new Map(ds.gastos.map((g) => [g.id, g])), [ds.gastos]);
   const topo = p.pilha[p.pilha.length - 1];
   const abrirGasto = (g: Gasto) => p.empilhar({ tipo: 'gasto', id: g.id });
@@ -111,6 +112,10 @@ export function Detalhes({ p }: { p: ReturnType<typeof usePilha> }) {
     );
   }
 
+  if (!completo && p.pilha.length > 0) {
+    corpo = <Esqueleto dentro />;
+    rodape = null;
+  }
   return (
     <Sheet aberto={p.pilha.length > 0} aoFechar={p.fechar} titulo={titulo} rodape={rodape}>
       {p.pilha.length > 1 && (

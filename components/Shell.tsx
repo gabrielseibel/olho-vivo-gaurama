@@ -7,6 +7,7 @@ import { GLOSSARIO } from './labels';
 import { useNav, type Aba } from './nav';
 import { Sheet } from './Sheet';
 import { cx } from './ui';
+import { MarcaDagua } from './MarcaDagua';
 
 const ABAS: { aba: Aba; nome: string; Icone: typeof Radar }[] = [
   { aba: 'resumo', nome: 'Resumo', Icone: WalletCards },
@@ -40,8 +41,8 @@ export function Shell({ aba, ds, children }: { aba: Aba; ds: Pick<Dataset, 'orig
             <p className="text-[17px] font-extrabold leading-tight tracking-[-0.02em]">Olho Vivo {ds.municipio.nome}</p>
             <p className="truncate text-[13px] text-suave">Prefeitura de {ds.municipio.nome}/{ds.municipio.uf}</p>
           </div>
-          <button type="button" onClick={() => setGlossario(true)} className="inline-flex h-10 items-center gap-1.5 rounded-full border border-linha bg-white px-3 text-[13px] font-semibold active:bg-slate-50">
-            <BookOpen size={16} aria-hidden /> Termos
+          <button type="button" onClick={() => setGlossario(true)} className="inline-flex h-11 min-w-11 items-center justify-center gap-1.5 rounded-full border border-linha bg-white px-3 text-[13px] font-semibold active:bg-slate-50">
+            <BookOpen size={16} aria-hidden /> <span className="sr-only min-[360px]:not-sr-only">Termos</span>
           </button>
         </div>
         {ds.origem === 'exemplo' && (
@@ -54,6 +55,7 @@ export function Shell({ aba, ds, children }: { aba: Aba; ds: Pick<Dataset, 'orig
       <main className="pb-nav">{children}</main>
 
       <nav aria-label="Seções" className="fixed inset-x-0 bottom-0 z-40 mx-auto max-w-[520px] border-t border-linha bg-white/95 backdrop-blur" style={{ paddingBottom: 'env(safe-area-inset-bottom)' }}>
+        <MarcaDagua faixa />
         <ul className="grid grid-cols-5">
           {ABAS.map(({ aba: a, nome, Icone }) => {
             const ativo = a === aba;

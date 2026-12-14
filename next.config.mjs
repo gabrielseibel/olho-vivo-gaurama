@@ -10,6 +10,8 @@ const nextConfig = {
   trailingSlash: true,
   images: { unoptimized: true },
   reactStrictMode: true,
+  // CSS dentro do HTML: a página desenha sem esperar outro arquivo (o CSS do site é pequeno)
+  experimental: { inlineCss: true },
   env: { NEXT_PUBLIC_BASE_PATH: basePath },
 };
 export default nextConfig;

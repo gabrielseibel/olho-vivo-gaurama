@@ -1,10 +1,6 @@
-import { Suspense } from 'react';
 import { AppNext } from '../AppNext';
+import { pessoalInicial, resumoInicial } from '../dados-iniciais';
 
 export default function Page() {
-  return (
-    <Suspense>
-      <AppNext aba="salarios" />
-    </Suspense>
-  );
+  return <AppNext aba="salarios" inicial={resumoInicial('salarios')} arquivos={{ pessoal: pessoalInicial() }} />;
 }

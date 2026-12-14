@@ -2,7 +2,7 @@
 // Uso: npm run mock && npm run preview
 
 import { execSync } from 'node:child_process';
-import { copyFileSync, mkdirSync, writeFileSync } from 'node:fs';
+import { cpSync, mkdirSync, writeFileSync } from 'node:fs';
 import { build } from 'esbuild';
 
 const OUT = 'preview-dist';
@@ -22,7 +22,7 @@ await build({
 });
 
 execSync(`npx tailwindcss -i app/globals.css -o ${OUT}/app.css --minify`, { stdio: 'inherit' });
-copyFileSync('public/dataset.json', `${OUT}/dataset.json`);
+cpSync('public/dados', `${OUT}/dados`, { recursive: true });
 
 writeFileSync(`${OUT}/index.html`, `<!DOCTYPE html>
 <html lang="pt-BR">

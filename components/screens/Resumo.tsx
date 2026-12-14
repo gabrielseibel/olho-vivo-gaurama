@@ -9,7 +9,7 @@ import { useNav } from '../nav';
 import { Barra, Cartao, cx, IconeCategoria, Titulo } from '../ui';
 
 function Destaque() {
-  const { resumo: r, qualidade: q, fornecedores } = useDados();
+  const { resumo: r, qualidade: q, fornecedores, totalFornecedores } = useDados();
   const aprox = q.datas === 'aproximadas';
   const sobe = r.anterior.variacaoPct >= 0;
   const [inteiro, resto] = (r.total >= 1e6 ? (r.total / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) : int(r.total)).split(',');
@@ -46,7 +46,7 @@ function Destaque() {
         ) : (
           <div>
             <p className="text-[13px] text-white/70">Quem recebeu</p>
-            <p className="num text-[19px] font-bold">{int(fornecedores.length)} credores</p>
+            <p className="num text-[19px] font-bold">{int(totalFornecedores ?? fornecedores.length)} credores</p>
           </div>
         )}
         <div>
@@ -173,13 +173,13 @@ export function TelaResumo() {
         </Cartao>
       </section>
 
-      {ds.pessoal && ds.pessoal.servidores.length > 0 && (
+      {ds.pessoalResumo && (
         <Link aba="salarios" className="flex items-center gap-4 rounded-2xl border border-linha bg-white p-4 active:bg-slate-50">
           <span className="inline-flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-marca-claro text-marca"><IdCard size={24} aria-hidden /></span>
           <span className="min-w-0 flex-1">
             <span className="block text-[16px] font-bold">Salários dos servidores</span>
             <span className="block text-[14px] leading-snug text-suave">
-              Folha de {nomeMes(Number(ds.pessoal.referencia.slice(5, 7)))}: {porExtenso(ds.pessoal.servidores.reduce((t, x) => t + x.total, 0))} para {int(ds.pessoal.servidores.length)} pessoas. Veja quem recebe quanto.
+              Folha de {nomeMes(Number(ds.pessoalResumo.referencia.slice(5, 7)))}: {porExtenso(ds.pessoalResumo.total)} para {int(ds.pessoalResumo.n)} pessoas na prefeitura{ds.pessoalResumo.camara ? ', mais a Câmara de Vereadores' : ''}. Veja quem recebe quanto.
             </span>
           </span>
           <ChevronRight size={20} className="shrink-0 text-suave" aria-hidden />

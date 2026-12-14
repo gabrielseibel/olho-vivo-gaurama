@@ -12,7 +12,9 @@
     "fixtures": "tsx ingest/fixtures/generate.ts",
     "ingest": "tsx ingest/run.ts",
     "test:sql": "tsx scripts/validate-sql.ts",
-    "preview": "tsx scripts/build-preview.ts"
+    "preview": "tsx scripts/build-preview.ts",
+    "test": "node --import tsx --test tests/*.test.ts",
+    "test:e2e": "python3 tests/e2e_celular.py"
   },
   "dependencies": {
     "@fontsource-variable/plus-jakarta-sans": "5.3.1",

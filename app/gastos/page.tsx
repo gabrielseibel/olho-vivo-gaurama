@@ -1,10 +1,6 @@
-import { Suspense } from 'react';
 import { AppNext } from '../AppNext';
+import { resumoInicial } from '../dados-iniciais';
 
 export default function Page() {
-  return (
-    <Suspense>
-      <AppNext aba="gastos" />
-    </Suspense>
-  );
+  return <AppNext aba="gastos" inicial={resumoInicial('gastos')} />;
 }

@@ -2,10 +2,10 @@
 // Salários dos servidores: folha do mês mais recente do Portal da Transparência, em linguagem simples.
 // Valores brutos (antes dos descontos). Aposentados, pensionistas, estagiários e aprendizes só em totais.
 
-import { useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState, useDeferredValue } from 'react';
 import { ExternalLink, Search, X } from 'lucide-react';
-import type { Pessoal, Servidor, Vinculo } from '@/lib/types';
-import { useDados } from '../Dados';
+import type { FolhaOrgao, Pessoal, Servidor, Vinculo } from '@/lib/types';
+import { Esqueleto, useArquivo, useDados } from '../Dados';
 import { brl, brlCurto, dataCurta, idade, int, nomeMes, pct, porExtenso } from '../format';
 import { PARTES, VINCULOS } from '../labels';
 import type { Params } from '../nav';
@@ -14,7 +14,10 @@ import { Sheet } from '../Sheet';
 import { Barra, Cartao, Chip, cx, Selo, Titulo, Vazio } from '../ui';
 
 type Filtro = 'todos' | Vinculo | 'fg';
+type Orgao = 'prefeitura' | 'camara';
+const NOME_VINCULO = (v: Vinculo, o: Orgao) => (o === 'camara' && v === 'politico' ? 'Vereadores' : VINCULOS[v].nome);
 const ORDEM: Vinculo[] = ['concursado', 'contratado', 'cc', 'politico', 'outro'];
+const PAGINA = 50;
 
 const mesRef = (ref: string) => `${nomeMes(Number(ref.slice(5, 7)))} de ${ref.slice(0, 4)}`;
 const setorCurto = (s: string) => s.split(/,| e /)[0].trim();
@@ -33,9 +36,9 @@ function Selos({ s }: { s: Servidor }) {
   );
 }
 
-function DetalheServidor({ s, p, aoFechar }: { s: Servidor | null; p: Pessoal; aoFechar: () => void }) {
+function DetalheServidor({ s, p, folha, aoFechar }: { s: Servidor | null; p: Pessoal; folha: FolhaOrgao; aoFechar: () => void }) {
   const ds = useDados();
-  const ref = `${p.referencia}-28`;
+  const ref = `${folha.referencia}-28`;
   return (
     <Sheet aberto={!!s} aoFechar={aoFechar} titulo="Servidor"
       rodape={
@@ -49,9 +52,9 @@ function DetalheServidor({ s, p, aoFechar }: { s: Servidor | null; p: Pessoal; a
           <p className="pt-1 text-[22px] font-extrabold leading-tight tracking-[-0.02em]">{s.nome}</p>
           <p className="mt-1 text-[15px] text-suave">{s.vinculos[0].funcao}, {s.vinculos[0].setor}</p>
           <div className="mt-4 rounded-2xl bg-fundo p-4">
-            <p className="text-[13px] font-semibold text-suave">Salário bruto em {mesRef(p.referencia)}</p>
+            <p className="text-[13px] font-semibold text-suave">Salário bruto em {mesRef(folha.referencia)}</p>
             <p className="num mt-1 text-[28px] font-extrabold tracking-[-0.02em]">{brl(s.total)}</p>
-            <p className="num mt-0.5 text-[13.5px] text-suave">{s.posicao}º maior de {int(p.servidores.length)} na folha</p>
+            <p className="num mt-0.5 text-[13.5px] text-suave">{s.posicao}º maior de {int(folha.servidores.length)} na folha {folha === p ? 'da prefeitura' : 'da Câmara'}</p>
           </div>
 
           {s.vinculos.map((v, i) => {
@@ -65,7 +68,7 @@ function DetalheServidor({ s, p, aoFechar }: { s: Servidor | null; p: Pessoal; a
                     ['Setor', v.setor],
                     v.lotacao ? ['Lotação no sistema', v.lotacao] : null,
                     ['Vínculo', v.cc ? `Cargo em comissão, nível ${v.cc}` : v.vinculo === 'outro' ? v.regime : VINCULOS[v.vinculo].curto],
-                    v.admissao ? ['Na prefeitura desde', `${dataCurta(v.admissao)} (${idade(v.admissao, ref)})`] : null,
+                    v.admissao ? [folha === p ? 'Na prefeitura desde' : 'Na Câmara desde', `${dataCurta(v.admissao)} (${idade(v.admissao, ref)})`] : null,
                     v.rescisao ? ['Desligamento', dataCurta(v.rescisao)] : null,
                   ].filter(Boolean) as [string, string][]).map(([k, x]) => (
                     <div key={k} className="flex items-start justify-between gap-4 px-4 py-3">
@@ -74,7 +77,7 @@ function DetalheServidor({ s, p, aoFechar }: { s: Servidor | null; p: Pessoal; a
                     </div>
                   ))}
                 </dl>
-                <p className="mt-2 px-1 text-[13px] leading-relaxed text-suave">{VINCULOS[v.vinculo].explicacao}</p>
+                <p className="mt-2 px-1 text-[13px] leading-relaxed text-suave">{folha !== p && v.vinculo === 'politico' ? 'Vereador eleito pela população. Recebe subsídio fixado em lei.' : VINCULOS[v.vinculo].explicacao}</p>
 
                 {partes.length > 0 && (
                   <>
@@ -113,16 +116,45 @@ function DetalheServidor({ s, p, aoFechar }: { s: Servidor | null; p: Pessoal; a
 }
 
 export function TelaSalarios({ params }: { params: Params }) {
+  const { dados: p, erro } = useArquivo<Pessoal>('pessoal');
+  const [orgao, setOrgao] = useState<Orgao>(params.servidor && params.servidor > 10000 ? 'camara' : 'prefeitura');
+  useEffect(() => { if (params.servidor && params.servidor > 10000) setOrgao('camara'); }, [params.servidor]);
+  if (erro) return <div className="px-4 pt-5"><Vazio titulo="Os salários não carregaram" texto="Confira sua conexão e abra a aba de novo." /></div>;
+  if (!p) return <Esqueleto dentro />;
+  if (!p.servidores?.length) {
+    return <div className="px-4 pt-5"><Vazio titulo="Salários ainda não carregados" texto="A folha de pagamento entra na próxima atualização automática dos dados." /></div>;
+  }
+  const folha = orgao === 'camara' && p.camara ? p.camara : p;
+  return (
+    <div className="px-4 pt-5">
+      <h1 className="text-[24px] font-extrabold leading-tight tracking-[-0.02em]">Salários</h1>
+      {p.camara && (
+        <div className="mt-3 grid grid-cols-2 rounded-2xl bg-slate-100 p-1" role="group" aria-label="Escolher órgão">
+          {(['prefeitura', 'camara'] as Orgao[]).map((o) => (
+            <button key={o} type="button" aria-pressed={orgao === o} onClick={() => setOrgao(o)}
+              className={cx('h-11 rounded-xl text-[15px] font-bold transition-colors', orgao === o ? 'bg-white text-marca shadow-sm' : 'text-slate-600')}>
+              {o === 'prefeitura' ? 'Prefeitura' : 'Câmara de Vereadores'}
+            </button>
+          ))}
+        </div>
+      )}
+      <Folha key={orgao} p={p} folha={folha} orgao={orgao} params={params} />
+    </div>
+  );
+}
+
+function Folha({ p, folha, orgao, params }: { p: Pessoal; folha: FolhaOrgao; orgao: Orgao; params: Params }) {
   const ds = useDados();
-  const p = ds.pessoal;
   const [q, setQ] = useState('');
+  const qAdiado = useDeferredValue(q); // digitar continua fluido em celulares mais lentos
+  const [limite, setLimite] = useState(PAGINA);
   const [filtro, setFiltro] = useState<Filtro>('todos');
   const [setor, setSetor] = useState<string | null>(null);
   const [aberto, setAberto] = useState<number | null>(params.servidor ?? null);
   const ranking = useRef<HTMLDivElement>(null);
   useEffect(() => { if (params.servidor) setAberto(params.servidor); }, [params.servidor]);
 
-  const lista = p?.servidores ?? [];
+  const lista = folha.servidores;
   const total = lista.reduce((t, s) => t + s.total, 0);
   const porVinculo = useMemo(() => ORDEM.map((v) => {
     const vs = lista.filter((s) => s.vinculos[0].vinculo === v);
@@ -141,16 +173,15 @@ export function TelaSalarios({ params }: { params: Params }) {
   }, [lista]);
 
   const filtrada = useMemo(() => {
-    const t = normalizar(q.trim());
+    const t = normalizar(qAdiado.trim());
     return lista.filter((s) =>
       (filtro === 'todos' || (filtro === 'fg' ? temFg(s) : s.vinculos[0].vinculo === filtro)) &&
       (!setor || s.vinculos.some((v) => v.setor === setor)) &&
       (!t || normalizar(`${s.nome} ${s.vinculos.map((v) => `${v.funcao} ${v.setor} ${v.cc ?? ''} ${v.fg.join(' ')}`).join(' ')}`).includes(t)));
-  }, [lista, q, filtro, setor]);
+  }, [lista, qAdiado, filtro, setor]);
+  useEffect(() => setLimite(PAGINA), [qAdiado, filtro, setor]);
 
-  if (!p || !lista.length) {
-    return <div className="px-4 pt-5"><Vazio titulo="Salários ainda não carregados" texto="A folha de pagamento entra na próxima atualização automática dos dados." /></div>;
-  }
+  if (!lista.length) return <Vazio titulo="Folha não publicada" texto="O portal ainda não tem a folha deste órgão." />;
 
   const max = lista[0].total;
   const irPara = (f: Filtro, s: string | null = null) => {
@@ -158,16 +189,18 @@ export function TelaSalarios({ params }: { params: Params }) {
     ranking.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
   };
   const servidor = aberto ? lista.find((s) => s.id === aberto) ?? null : null;
-  const { aposentadosPensionistas: ap, estagiariosAprendizes: ea } = p.fora;
+  const { aposentadosPensionistas: ap, estagiariosAprendizes: ea } = folha.fora;
+  const chips: [Filtro, string][] = [
+    ['todos', 'Todos'],
+    ...porVinculo.map(({ v }) => [v, v === 'politico' ? (orgao === 'camara' ? 'Vereadores' : 'Prefeito e secretários') : v === 'cc' ? 'CC' : v === 'concursado' ? 'Concursados' : v === 'contratado' ? 'Contratados' : 'Outros'] as [Filtro, string]),
+    ...(fg.length ? [['fg', 'FG'] as [Filtro, string]] : []),
+  ];
 
   return (
-    <div className="space-y-6 px-4 pt-5">
-      <div>
-        <h1 className="text-[24px] font-extrabold leading-tight tracking-[-0.02em]">Salários dos servidores</h1>
-        <p className="mt-1.5 text-[15px] leading-relaxed text-suave">
-          Na folha de {mesRef(p.referencia)}, <b className="text-tinta">{int(lista.length)} pessoas</b> receberam <b className="num text-tinta">{porExtenso(total)}</b> brutos, antes dos descontos.
-        </p>
-      </div>
+    <div className="space-y-6 pt-4">
+      <p className="text-[15px] leading-relaxed text-suave">
+        {orgao === 'camara' ? 'Na Câmara de Vereadores, na' : 'Na'} folha de {mesRef(folha.referencia)}, <b className="text-tinta">{int(lista.length)} {lista.length === 1 ? 'pessoa recebeu' : 'pessoas receberam'}</b> <b className="num text-tinta">{porExtenso(total)}</b> brutos, antes dos descontos.
+      </p>
 
       <section aria-labelledby="vinculos">
         <Titulo id="vinculos">Por tipo de vínculo</Titulo>
@@ -177,11 +210,11 @@ export function TelaSalarios({ params }: { params: Params }) {
               <li key={v}>
                 <button type="button" onClick={() => irPara(v)} className="w-full px-4 py-3.5 text-left active:bg-slate-50">
                   <span className="flex items-baseline justify-between gap-3">
-                    <span className="text-[15px] font-semibold">{VINCULOS[v].nome}</span>
+                    <span className="text-[15px] font-semibold">{NOME_VINCULO(v, orgao)}</span>
                     <span className="num shrink-0 text-[15px] font-bold">{brlCurto(t)}</span>
                   </span>
                   <span className="num mt-0.5 flex justify-between gap-3 text-[13px] text-suave">
-                    <span>{n} {n === 1 ? 'pessoa' : 'pessoas'}, média de {brl(t / n).replace(/,\d\d$/, '')}</span>
+                    <span>{n} {n === 1 ? 'pessoa' : 'pessoas'}{n > 1 ? `, média de ${brl(t / n).replace(/,\d\d$/, '')}` : ''}</span>
                     <span>{pct((100 * t) / total)}</span>
                   </span>
                   <span className="mt-2 block"><Barra valor={t / total} altura={6} /></span>
@@ -205,58 +238,58 @@ export function TelaSalarios({ params }: { params: Params }) {
         </Cartao>
       </section>
 
-      <section aria-labelledby="setores">
-        <Titulo id="setores">Por setor</Titulo>
-        <Cartao as="div">
-          <ul className="divide-y divide-linha">
-            {porSetor.map(([nome, x]) => (
-              <li key={nome}>
-                <button type="button" onClick={() => irPara('todos', nome)} className="w-full px-4 py-3 text-left active:bg-slate-50">
-                  <span className="flex items-baseline justify-between gap-3">
-                    <span className="min-w-0 truncate text-[15px] font-semibold">{nome}</span>
-                    <span className="num shrink-0 text-[15px] font-bold">{brlCurto(x.total)}</span>
-                  </span>
-                  <span className="num mt-0.5 block text-[13px] text-suave">{x.n} {x.n === 1 ? 'pessoa' : 'pessoas'}</span>
-                  <span className="mt-2 block"><Barra valor={x.total / porSetor[0][1].total} altura={5} cor="#64748B" /></span>
-                </button>
-              </li>
-            ))}
-          </ul>
-        </Cartao>
-      </section>
+      {porSetor.length > 1 && (
+        <section aria-labelledby="setores">
+          <Titulo id="setores">Por setor</Titulo>
+          <Cartao as="div">
+            <ul className="divide-y divide-linha">
+              {porSetor.map(([nome, x]) => (
+                <li key={nome}>
+                  <button type="button" onClick={() => irPara('todos', nome)} className="w-full px-4 py-3 text-left active:bg-slate-50">
+                    <span className="flex items-baseline justify-between gap-3">
+                      <span className="min-w-0 truncate text-[15px] font-semibold">{nome}</span>
+                      <span className="num shrink-0 text-[15px] font-bold">{brlCurto(x.total)}</span>
+                    </span>
+                    <span className="num mt-0.5 block text-[13px] text-suave">{x.n} {x.n === 1 ? 'pessoa' : 'pessoas'}</span>
+                    <span className="mt-2 block"><Barra valor={x.total / porSetor[0][1].total} altura={5} cor="#64748B" /></span>
+                  </button>
+                </li>
+              ))}
+            </ul>
+          </Cartao>
+        </section>
+      )}
 
       <section aria-labelledby="ranking" ref={ranking} className="scroll-mt-20">
         <Titulo id="ranking">Quem recebe quanto</Titulo>
-        <label className="relative block">
-          <span className="sr-only">Buscar por nome, função ou setor</span>
-          <Search size={20} className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-suave" aria-hidden />
-          <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Nome, função ou setor"
-            className="h-12 w-full rounded-2xl border border-linha bg-white pl-11 pr-4 text-[16px] placeholder:text-slate-400 focus:border-marca focus:outline-none focus:ring-2 focus:ring-marca/20" />
-        </label>
-        <div className="sem-barra -mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-1" role="group" aria-label="Filtrar por vínculo">
-          <Chip ativo={filtro === 'todos'} onClick={() => setFiltro('todos')}>Todos</Chip>
-          <Chip ativo={filtro === 'concursado'} onClick={() => setFiltro('concursado')}>Concursados</Chip>
-          <Chip ativo={filtro === 'contratado'} onClick={() => setFiltro('contratado')}>Contratados</Chip>
-          <Chip ativo={filtro === 'cc'} onClick={() => setFiltro('cc')}>CC</Chip>
-          <Chip ativo={filtro === 'fg'} onClick={() => setFiltro('fg')}>FG</Chip>
-          <Chip ativo={filtro === 'politico'} onClick={() => setFiltro('politico')}>Prefeito e secretários</Chip>
-          {porVinculo.some((x) => x.v === 'outro') && <Chip ativo={filtro === 'outro'} onClick={() => setFiltro('outro')}>Outros</Chip>}
-        </div>
+        {lista.length > 15 && (
+          <label className="relative block">
+            <span className="sr-only">Buscar por nome, função ou setor</span>
+            <Search size={20} className="pointer-events-none absolute left-3.5 top-1/2 -translate-y-1/2 text-suave" aria-hidden />
+            <input type="search" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Nome, função ou setor" enterKeyHint="search" autoComplete="off"
+              className="h-12 w-full rounded-2xl border border-linha bg-white pl-11 pr-4 text-[16px] placeholder:text-slate-400 focus:border-marca focus:outline-none focus:ring-2 focus:ring-marca/20" />
+          </label>
+        )}
+        {chips.length > 2 && (
+          <div className="sem-barra -mx-4 mt-3 flex gap-2 overflow-x-auto px-4 pb-1" role="group" aria-label="Filtrar por vínculo">
+            {chips.map(([f, nome]) => <Chip key={f} ativo={filtro === f} onClick={() => setFiltro(f)}>{nome}</Chip>)}
+          </div>
+        )}
         {setor && (
-          <button type="button" onClick={() => setSetor(null)} className="mt-2 inline-flex h-9 items-center gap-1.5 rounded-full bg-marca-claro px-3.5 text-[14px] font-semibold text-marca">
+          <button type="button" onClick={() => setSetor(null)} className="mt-2 inline-flex h-10 items-center gap-1.5 rounded-full bg-marca-claro px-3.5 text-[14px] font-semibold text-marca">
             Setor: {setorCurto(setor)} <X size={16} aria-label="Tirar filtro de setor" />
           </button>
         )}
         <p className="num mt-3 px-1 text-[13px] text-suave">
-          {filtrada.length === lista.length ? `${int(lista.length)} pessoas, do maior para o menor salário bruto` : `${int(filtrada.length)} de ${int(lista.length)} pessoas, somando ${brl(filtrada.reduce((t, s) => t + s.total, 0))}`}
+          {filtrada.length === lista.length ? `${int(lista.length)} ${lista.length === 1 ? 'pessoa' : 'pessoas'}, do maior para o menor salário bruto` : `${int(filtrada.length)} de ${int(lista.length)} pessoas, somando ${brl(filtrada.reduce((t, s) => t + s.total, 0))}`}
         </p>
         <Cartao as="div" className="mt-2">
           {filtrada.length === 0 ? (
             <Vazio titulo="Ninguém encontrado" texto="Confira a grafia ou tire algum filtro." />
           ) : (
             <ol className="divide-y divide-linha">
-              {filtrada.map((s) => (
-                <li key={s.id}>
+              {filtrada.slice(0, limite).map((s) => (
+                <li key={s.id} className="linha-lista">
                   <button type="button" onClick={() => setAberto(s.id)} className="w-full px-4 py-3.5 text-left active:bg-slate-50">
                     <span className="flex items-start gap-3">
                       <span className="num mt-0.5 w-8 shrink-0 text-[14px] font-bold text-suave">{s.posicao}º</span>
@@ -275,12 +308,19 @@ export function TelaSalarios({ params }: { params: Params }) {
               ))}
             </ol>
           )}
+          {filtrada.length > limite && (
+            <div className="border-t border-linha p-3">
+              <button type="button" onClick={() => setLimite((l) => l + PAGINA)} className="h-12 w-full rounded-2xl border border-linha bg-white text-[15px] font-bold text-marca active:bg-slate-50">
+                Mostrar mais {Math.min(PAGINA, filtrada.length - limite)} de {int(filtrada.length - limite)}
+              </button>
+            </div>
+          )}
         </Cartao>
       </section>
 
-      <footer className={cx('space-y-2 px-1 pb-4 text-[13px] leading-relaxed text-suave')}>
+      <footer className="space-y-2 px-1 pb-4 text-[13px] leading-relaxed text-suave">
         <p>
-          Salário bruto do mês, como publicado no Portal da Transparência da prefeitura (Relação de Servidores/Remunerações), sem os descontos.
+          Salário bruto do mês, como publicado no Portal da Transparência (Relação de Servidores/Remunerações{orgao === 'camara' ? ', entidade Câmara Municipal de Vereadores' : ''}), sem os descontos.
           Pode variar de um mês para outro por horas extras, férias e convocações.
         </p>
         {(ap.n > 0 || ea.n > 0) && (
@@ -294,7 +334,7 @@ export function TelaSalarios({ params }: { params: Params }) {
         </p>
       </footer>
 
-      <DetalheServidor s={servidor} p={p} aoFechar={() => setAberto(null)} />
+      <DetalheServidor s={servidor} p={p} folha={folha} aoFechar={() => setAberto(null)} />
     </div>
   );
 }

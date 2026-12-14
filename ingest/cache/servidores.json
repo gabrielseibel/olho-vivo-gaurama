@@ -4052,5 +4052,178 @@
 "n": 5,
 "total": 6725.32
 }
+},
+"camara": {
+"referencia": "2026-11",
+"total": 12,
+"pessoas": [
+{
+"nome": "Andre Antonio Andrioli",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 4418.24,
+"partes": {
+"salario": 4418.24
+},
+"fg": []
+},
+{
+"nome": "Cassiano Gentil Toigo",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 4418.24,
+"partes": {
+"salario": 4418.24
+},
+"fg": []
+},
+{
+"nome": "Celito Edson Grieser",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 4418.24,
+"partes": {
+"salario": 4418.24
+},
+"fg": []
+},
+{
+"nome": "Daniel André Dezordi",
+"funcao": "CC4 - Assessor Jurídico Câmara Municipal",
+"lotacao": "PODER LEGISLATIVO/Demais Servidores da Câmara - CC",
+"regime": "Cargo em Comissão",
+"admissao": "05/01/2017",
+"rescisao": "",
+"bruto": 6669.23,
+"partes": {
+"salario": 6669.23
+},
+"fg": []
+},
+{
+"nome": "Delcio Olimpio Graboski",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2017",
+"rescisao": "",
+"bruto": 4418.24,
+"partes": {
+"salario": 4418.24
+},
+"fg": []
+},
+{
+"nome": "Glauber Feldens",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2013",
+"rescisao": "",
+"bruto": 4418.24,
+"partes": {
+"salario": 4418.24
+},
+"fg": []
+},
+{
+"nome": "Jairo Afonso Ferreira Scheffer",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 6627.37,
+"partes": {
+"salario": 6627.37
+},
+"fg": []
+},
+{
+"nome": "João Vitor Todeschini Francescon",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 4418.24,
+"partes": {
+"salario": 4418.24
+},
+"fg": []
+},
+{
+"nome": "Jéssica Paula Chiaparini",
+"funcao": "CC3 - Secretário Executivo Câmara Municipal",
+"lotacao": "PODER LEGISLATIVO/Demais Servidores da Câmara - CC",
+"regime": "Cargo em Comissão",
+"admissao": "24/08/2020",
+"rescisao": "",
+"bruto": 4302.74,
+"partes": {
+"salario": 4302.74
+},
+"fg": []
+},
+{
+"nome": "Paulo Comandulli",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "15/10/2024",
+"rescisao": "",
+"bruto": 4418.24,
+"partes": {
+"salario": 4418.24
+},
+"fg": []
+},
+{
+"nome": "Silvana Fátima Miszewski",
+"funcao": "Auxiliar de Serviços Gerais",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "06/05/2008",
+"rescisao": "",
+"bruto": 3242.1,
+"partes": {
+"salario": 2474.07,
+"adicionais": 768.03
+},
+"fg": []
+},
+{
+"nome": "Tobias Tonin",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 4418.24,
+"partes": {
+"salario": 4418.24
+},
+"fg": []
+}
+],
+"fora": {
+"aposentadosPensionistas": {
+"n": 0,
+"total": 0.0
+},
+"estagiariosAprendizes": {
+"n": 0,
+"total": 0.0
+}
+}
 }
 }

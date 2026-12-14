@@ -136,6 +136,8 @@ export interface Resumo {
 }
 
 export interface Radar {
+  /** peças e manutenção da frota (calculado na exportação, para a aba abrir sem o extrato) */
+  frotaTotal?: number;
   diarias: {
     total: number;
     qtd: number;
@@ -190,13 +192,28 @@ export interface Servidor {
   vinculos: VinculoServidor[];
 }
 
-export interface Pessoal {
+export interface FolhaOrgao {
   referencia: string;         // "2026-11"
-  coletadoEm: string;
-  fonte: string;
   servidores: Servidor[];
   fora: { aposentadosPensionistas: { n: number; total: number }; estagiariosAprendizes: { n: number; total: number } };
 }
+
+/** Folha da Prefeitura (campos de topo) e, quando publicada, da Câmara de Vereadores. */
+export interface Pessoal extends FolhaOrgao {
+  coletadoEm: string;
+  fonte: string;
+  camara?: FolhaOrgao | null;
+}
+
+export interface PessoalResumo {
+  referencia: string;
+  n: number;
+  total: number;
+  camara?: { referencia: string; n: number; total: number } | null;
+}
+
+/** Arquivo carregado só quando a pessoa abre um gasto com itens. */
+export interface DadosCompras { compras: Record<string, Compra>; fotos: Record<string, FotoCredito> }
 
 export interface Dataset {
   geradoEm: string;
@@ -210,9 +227,16 @@ export interface Dataset {
   fornecedores: Fornecedor[];
   alertas: Alerta[];
   radar: Radar;
+  /** só na exportação: vão para arquivos separados (compras.json, pessoal.json) */
   compras?: Record<string, Compra>;
   pessoal?: Pessoal | null;
   fotos?: Record<string, FotoCredito>;
-  /** endereço base dos arquivos estáticos (preenchido ao carregar) */
+  pessoalResumo?: PessoalResumo | null;
+  /** no resumo.json (primeira tela): quantas empresas há no total, já que só vêm as 5 maiores */
+  totalFornecedores?: number;
+  resumoFornecedores?: { n: number; total: number; semLicitacao: number; comAvisos: number };
+  /** true enquanto só o resumo carregou */
+  parcial?: boolean;
+  /** endereço base dos arquivos estáticos (preenchido ao carregar), terminando em / */
   base?: string;
 }
