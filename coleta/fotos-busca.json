@@ -1,0 +1,370 @@
+[
+{
+"id": "odonto",
+"busca": "dental instruments tray"
+},
+{
+"id": "gas",
+"busca": "gas cylinders"
+},
+{
+"id": "informatica",
+"busca": "hard disk drive"
+},
+{
+"id": "carrinho-mao",
+"busca": "wheelbarrow"
+},
+{
+"id": "conexao-pvc",
+"busca": "PVC pipe fittings"
+},
+{
+"id": "cano-pvc",
+"busca": "PVC pipes stack"
+},
+{
+"id": "tubo-concreto",
+"busca": "concrete culvert pipes"
+},
+{
+"id": "mangueira",
+"busca": "black polyethylene irrigation pipe coil"
+},
+{
+"id": "luva-epi",
+"busca": "work gloves"
+},
+{
+"id": "parafuso",
+"busca": "screws bolts hardware"
+},
+{
+"id": "porca",
+"busca": "nuts and washers"
+},
+{
+"id": "bucha-parede",
+"busca": "wall plugs anchors"
+},
+{
+"id": "prego",
+"busca": "nails pile"
+},
+{
+"id": "broca",
+"busca": "drill bits set"
+},
+{
+"id": "disco-freio",
+"busca": "brake disc"
+},
+{
+"id": "disco-corte",
+"busca": "cutting disc angle grinder"
+},
+{
+"id": "lixa",
+"busca": "sandpaper sheets"
+},
+{
+"id": "tinta",
+"busca": "paint cans"
+},
+{
+"id": "rolo-pintura",
+"busca": "paint roller"
+},
+{
+"id": "pincel",
+"busca": "paint brushes"
+},
+{
+"id": "solvente",
+"busca": "paint thinner can"
+},
+{
+"id": "fita",
+"busca": "electrical tape rolls"
+},
+{
+"id": "cola",
+"busca": "glue tube"
+},
+{
+"id": "luminaria",
+"busca": "ceiling light fixture"
+},
+{
+"id": "lampada",
+"busca": "LED light bulb"
+},
+{
+"id": "refletor",
+"busca": "LED floodlight"
+},
+{
+"id": "tela-arame",
+"busca": "wire mesh fence roll"
+},
+{
+"id": "cabo-eletrico",
+"busca": "electrical cable coil"
+},
+{
+"id": "cabo-hdmi",
+"busca": "HDMI cable"
+},
+{
+"id": "disjuntor",
+"busca": "circuit breakers panel"
+},
+{
+"id": "tomada",
+"busca": "electrical outlet socket"
+},
+{
+"id": "bateria",
+"busca": "car battery"
+},
+{
+"id": "filtro",
+"busca": "oil filter automotive"
+},
+{
+"id": "oleo",
+"busca": "motor oil bottles"
+},
+{
+"id": "combustivel",
+"busca": "fuel pump nozzle"
+},
+{
+"id": "arla",
+"busca": "AdBlue"
+},
+{
+"id": "pneu",
+"busca": "truck tires"
+},
+{
+"id": "abracadeira",
+"busca": "hose clamps"
+},
+{
+"id": "lona",
+"busca": "black plastic tarpaulin"
+},
+{
+"id": "cimento",
+"busca": "cement bags"
+},
+{
+"id": "areia-brita",
+"busca": "crushed stone gravel pile"
+},
+{
+"id": "tijolo",
+"busca": "bricks stack"
+},
+{
+"id": "telha",
+"busca": "roof tiles"
+},
+{
+"id": "asfalto",
+"busca": "asphalt road paving"
+},
+{
+"id": "madeira",
+"busca": "lumber planks stack"
+},
+{
+"id": "porta",
+"busca": "wooden door"
+},
+{
+"id": "fechadura",
+"busca": "door lock handle"
+},
+{
+"id": "cadeado",
+"busca": "padlock"
+},
+{
+"id": "torneira",
+"busca": "faucet tap"
+},
+{
+"id": "espelho",
+"busca": "wall mirror"
+},
+{
+"id": "trofeu",
+"busca": "trophy cups"
+},
+{
+"id": "uniforme",
+"busca": "football jerseys"
+},
+{
+"id": "bola",
+"busca": "football ball grass"
+},
+{
+"id": "mesa",
+"busca": "wooden table"
+},
+{
+"id": "cadeira",
+"busca": "office chair"
+},
+{
+"id": "toalha",
+"busca": "towels stack"
+},
+{
+"id": "calendario",
+"busca": "desk calendar"
+},
+{
+"id": "papel",
+"busca": "ream of paper"
+},
+{
+"id": "caderno",
+"busca": "school notebooks"
+},
+{
+"id": "toner",
+"busca": "toner cartridge"
+},
+{
+"id": "computador",
+"busca": "laptop computer"
+},
+{
+"id": "monitor",
+"busca": "computer monitor"
+},
+{
+"id": "impressora",
+"busca": "office printer"
+},
+{
+"id": "roteador",
+"busca": "wifi router"
+},
+{
+"id": "camera",
+"busca": "security camera"
+},
+{
+"id": "oxigenio",
+"busca": "oxygen cylinders"
+},
+{
+"id": "limpeza",
+"busca": "cleaning products bottles"
+},
+{
+"id": "vassoura",
+"busca": "broom"
+},
+{
+"id": "lixeira",
+"busca": "recycling bins"
+},
+{
+"id": "ferramenta",
+"busca": "hand tools"
+},
+{
+"id": "rocadeira",
+"busca": "brush cutter"
+},
+{
+"id": "corrente",
+"busca": "steel chain"
+},
+{
+"id": "corda",
+"busca": "rope coil"
+},
+{
+"id": "extintor",
+"busca": "fire extinguisher"
+},
+{
+"id": "epi",
+"busca": "personal protective equipment"
+},
+{
+"id": "inflavel",
+"busca": "inflatable bounce slide"
+},
+{
+"id": "pipoca",
+"busca": "popcorn machine"
+},
+{
+"id": "algodao-doce",
+"busca": "cotton candy"
+},
+{
+"id": "chimarrao",
+"busca": "chimarrão cuia"
+},
+{
+"id": "alimento",
+"busca": "groceries vegetables fruits"
+},
+{
+"id": "refeicao",
+"busca": "plate of food meal"
+},
+{
+"id": "medicamento",
+"busca": "medicine pills blister"
+},
+{
+"id": "sinalizacao",
+"busca": "road traffic signs"
+},
+{
+"id": "pneu-ferramenta-veiculo",
+"busca": "car parts"
+},
+{
+"id": "cozinha",
+"busca": "kitchen utensils"
+},
+{
+"id": "movel",
+"busca": "office cabinet shelves"
+},
+{
+"id": "metal",
+"busca": "steel rebar bundle"
+},
+{
+"id": "som",
+"busca": "loudspeaker"
+},
+{
+"id": "livro",
+"busca": "stack of books"
+},
+{
+"id": "adubo",
+"busca": "fertilizer bags"
+},
+{
+"id": "semente",
+"busca": "grass seeds"
+},
+{
+"id": "brinquedo",
+"busca": "educational toys"
+}
+]

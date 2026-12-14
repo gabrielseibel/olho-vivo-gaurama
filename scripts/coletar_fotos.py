@@ -1,0 +1,63 @@
+#!/usr/bin/env python3
+"""Busca no Wikimedia Commons fotos candidatas (licença livre) para cada tipo de produto.
+
+Entrada: coleta/fotos-busca.json [{id, busca}]. Saída: coleta/fotos/<id>__<n>.jpg (largura 330)
+e coleta/fotos/candidatos.json com título, autor, licença e links para dar o crédito.
+A escolha final de cada foto é feita por uma pessoa olhando a folha de contato.
+"""
+import html, json, os, re, time, urllib.parse, urllib.request
+
+OUT = 'coleta/fotos'
+UA = 'OlhoVivoGaurama/1.0 (https://github.com/gabrielseibel/olho-vivo-gaurama; transparencia municipal)'
+API = 'https://commons.wikimedia.org/w/api.php'
+LIVRES = re.compile(r'^(cc0|public domain|pd|cc by(-sa)? \d|cc by(-sa)?$)', re.I)
+os.makedirs(OUT, exist_ok=True)
+
+
+def get(url):
+    for t in range(4):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=60) as r:
+                return r.read()
+        except Exception as e:
+            print('  erro', url[:120], repr(e), flush=True)
+            time.sleep(3 * (t + 1))
+    return None
+
+
+def limpo(t):
+    return html.unescape(re.sub(r'<[^>]+>', '', t or '')).strip()[:120]
+
+
+arq = f'{OUT}/candidatos.json'
+cand = json.load(open(arq)) if os.path.exists(arq) else {}
+for c in json.load(open('coleta/fotos-busca.json')):
+    if c['id'] in cand and cand[c['id']].get('busca') == c['busca']:
+        continue
+    q = {'action': 'query', 'format': 'json', 'generator': 'search', 'gsrsearch': c['busca'] + ' filetype:bitmap', 'gsrnamespace': '6',
+         'gsrlimit': '20', 'prop': 'imageinfo', 'iiprop': 'url|size|mime|extmetadata', 'iiurlwidth': '330',
+         'iiextmetadatafilter': 'LicenseShortName|Artist|LicenseUrl'}
+    b = get(API + '?' + urllib.parse.urlencode(q))
+    paginas = sorted((json.loads(b) if b else {}).get('query', {}).get('pages', {}).values(), key=lambda p: p.get('index', 99))
+    lista = []
+    for p in paginas:
+        ii = (p.get('imageinfo') or [{}])[0]
+        meta = ii.get('extmetadata', {})
+        lic = meta.get('LicenseShortName', {}).get('value', '')
+        w, h = ii.get('width', 0), ii.get('height', 0)
+        if ii.get('mime') not in ('image/jpeg', 'image/png') or w < 500 or not h or not (0.6 <= w / h <= 1.9) or not LIVRES.search(lic.strip()):
+            continue
+        n = len(lista)
+        img = get(ii['thumburl'])
+        if not img:
+            continue
+        open(f'{OUT}/{c["id"]}__{n}.jpg', 'wb').write(img)
+        lista.append({'n': n, 'titulo': p['title'], 'autor': limpo(meta.get('Artist', {}).get('value')), 'licenca': lic,
+                      'licencaUrl': meta.get('LicenseUrl', {}).get('value', ''), 'pagina': ii.get('descriptionurl'), 'thumb': ii['thumburl']})
+        time.sleep(0.5)
+        if len(lista) == 6:
+            break
+    cand[c['id']] = {'busca': c['busca'], 'opcoes': lista}
+    print(f'{c["id"]:16} {len(lista)} candidatas', flush=True)
+    json.dump(cand, open(arq, 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    time.sleep(1)
