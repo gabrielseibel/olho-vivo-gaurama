@@ -84,7 +84,9 @@ def estrutura(html):
         linhas = [l for l in linhas if any(l)]
         if len(linhas) >= 3 and max(len(l) for l in linhas) >= 3:
             tabelas.append({'id': t.get('id'), 'linhas': len(linhas), 'amostra': linhas[:4]})
-    return {'campos': conteudo, 'tabelas': tabelas[:8], 'textoInicio': masc(' '.join(s.get_text(' ', strip=True).split()))[-1500:]}
+    main = s.find(id=re.compile('MainContent')) or s
+    links = sorted({(a.get('href') or '')[:160] + ' | ' + a.get_text(' ', strip=True)[:50] for a in main.find_all('a') if a.get('href') and not a.get('href').startswith('#')})
+    return {'campos': conteudo, 'tabelas': tabelas[:8], 'links': links[:80], 'texto': masc(' '.join(main.get_text(' ', strip=True).split()))[:2500]}
 
 
 def resumo_dados(b, info, nome):
@@ -141,4 +143,27 @@ for k, el in enumerate(botoes[:3]):
         log('  links na resposta:', sorted(set(l for l in links if 'sinsoft' in l or 'api' in l.lower()))[:30])
     else:
         resumo_dados(r, info, f'dadosabertos-resposta{k}')
+log('== API pagamentos-efetuados')
+API = 'https://solucoes.sinsoft.com.br/api/pagamentos-efetuados/porAno/{ano}?banco=NONOAI&numero={n}'
+for n in (1, 2, 3):
+    url = API.format(ano=2026, n=n)
+    corpo = json.dumps({'banco': {'banco': 'NONOAI', 'numero': n}}).encode()
+    try:
+        with op.open(urllib.request.Request(url, corpo, {'User-Agent': UA, 'Content-Type': 'application/json', 'Accept': 'application/json'}), timeout=180) as r:
+            b = r.read(); info = (r.status, r.headers.get('Content-Type', ''), '')
+    except urllib.error.HTTPError as e:
+        b = e.read(); info = (e.code, '', '')
+    except Exception as e:
+        log('  ERRO', url, repr(e)); continue
+    log(f'  numero={n}: {info[0]} {len(b)} bytes {info[1]}')
+    resumo_dados(b, info, f'api-pagamentos-2026-n{n}')
+    try:
+        j = json.loads(b.decode('utf-8', 'replace'))
+        lista = j if isinstance(j, list) else next((v for v in j.values() if isinstance(v, list)), []) if isinstance(j, dict) else []
+        amostra = [{k: masc(str(v))[:80] for k, v in x.items()} for x in lista[:3]] if lista and isinstance(lista[0], dict) else lista[:3]
+        json.dump({'total': len(lista), 'chaves': list(lista[0].keys()) if lista and isinstance(lista[0], dict) else None, 'amostra': amostra},
+                  open(f'{OUT}/api-pagamentos-2026-n{n}-amostra.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+    except Exception as e:
+        log('  não é JSON:', repr(e))
+    time.sleep(2)
 log('== fim')
