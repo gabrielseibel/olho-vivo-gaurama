@@ -1,0 +1,82 @@
+{
+ "consultar-empenhos 2026": {
+  "registros": 8633,
+  "campos": [
+   "ano",
+   "cpfCnpj",
+   "descricao",
+   "entidade",
+   "fonteRecurso",
+   "numeroEmpenho",
+   "valor"
+  ],
+  "entidades": [
+   1,
+   2
+  ],
+  "total_valor": 56770121.22
+ },
+ "consultar-licitacoes 2026": {
+  "registros": 1479,
+  "campos": [
+   "abertura",
+   "ano",
+   "entidade",
+   "homologacao",
+   "listaItensxLicitacoes",
+   "modalidade",
+   "numeroLicitacao",
+   "numeroModalidade",
+   "objetivo",
+   "prazoFinal",
+   "prazoInicial",
+   "situacao",
+   "valorEstimado",
+   "valorHomologado"
+  ],
+  "entidades": [
+   1
+  ],
+  "total_valor": 0.0
+ },
+ "consultar-empenhos 2025": {
+  "registros": 9969,
+  "campos": [
+   "ano",
+   "cpfCnpj",
+   "descricao",
+   "entidade",
+   "fonteRecurso",
+   "numeroEmpenho",
+   "valor"
+  ],
+  "entidades": [
+   1,
+   2
+  ],
+  "total_valor": 41033220.37
+ },
+ "consultar-licitacoes 2025": {
+  "registros": 168,
+  "campos": [
+   "abertura",
+   "ano",
+   "entidade",
+   "homologacao",
+   "listaItensxLicitacoes",
+   "modalidade",
+   "numeroLicitacao",
+   "numeroModalidade",
+   "objetivo",
+   "prazoFinal",
+   "prazoInicial",
+   "situacao",
+   "valorEstimado",
+   "valorHomologado"
+  ],
+  "entidades": [
+   1
+  ],
+  "total_valor": 0.0
+ }
+}

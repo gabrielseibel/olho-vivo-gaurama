@@ -1,0 +1,23 @@
+== diagnóstico de conexão ==
+  conecta  sistema.gaurama.rs.gov.br:8181 (45.160.165.224) em 0.9s
+  conecta  sistema.gaurama.rs.gov.br:443 (45.160.165.224) em 0.6s
+  conecta  www.gaurama.rs.gov.br:443 (155.138.242.92) em 1.3s
+  FALHA    portal.gaurama.rs.gov.br:8090 :: TimeoutError('timed out') após 12.7s
+  FALHA    dados.tce.rs.gov.br:443 :: TimeoutError('timed out') após 24.5s
+  IP de saída deste servidor: 20.64.220.81
+== TCE-RS ==
+  pulado: sem conexão com dados.tce.rs.gov.br
+== sys523 (prefeitura) ==
+TLS 8181: ok com as raízes padrão, TLSv1.2
+  200    242214 bytes  https://sistema.gaurama.rs.gov.br:8181/sys523/publico/dadosPublicos.xhtml
+  200    212825 bytes  https://sistema.gaurama.rs.gov.br:8181/sys523/publico/despesas.xhtml
+  200    202225 bytes  https://sistema.gaurama.rs.gov.br:8181/sys523/publico/diarias.xhtml
+  200   3019498 bytes  https://sistema.gaurama.rs.gov.br:8181/sys523/webresources/api/consultar-empenhos?ano=2026
+  consultar-empenhos 2026: 8633 registros, campos=['ano', 'cpfCnpj', 'descricao', 'entidade', 'fonteRecurso', 'numeroEmpenho', 'valor'], entidades=[1, 2]
+  200   2494277 bytes  https://sistema.gaurama.rs.gov.br:8181/sys523/webresources/api/consultar-licitacoes?ano=2026
+  consultar-licitacoes 2026: 1479 registros, campos=['abertura', 'ano', 'entidade', 'homologacao', 'listaItensxLicitacoes', 'modalidade', 'numeroLicitacao', 'numeroModalidade', 'objetivo', 'prazoFinal', 'prazoInicial', 'situacao', 'valorEstimado', 'valorHomologado'], entidades=[1]
+  200   3090535 bytes  https://sistema.gaurama.rs.gov.br:8181/sys523/webresources/api/consultar-empenhos?ano=2025
+  consultar-empenhos 2025: 9969 registros, campos=['ano', 'cpfCnpj', 'descricao', 'entidade', 'fonteRecurso', 'numeroEmpenho', 'valor'], entidades=[1, 2]
+  200    507648 bytes  https://sistema.gaurama.rs.gov.br:8181/sys523/webresources/api/consultar-licitacoes?ano=2025
+  consultar-licitacoes 2025: 168 registros, campos=['abertura', 'ano', 'entidade', 'homologacao', 'listaItensxLicitacoes', 'modalidade', 'numeroLicitacao', 'numeroModalidade', 'objetivo', 'prazoFinal', 'prazoInicial', 'situacao', 'valorEstimado', 'valorHomologado'], entidades=[1]
+== fim ==
