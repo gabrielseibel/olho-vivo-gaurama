@@ -35,7 +35,10 @@ const PREFIXOS = [
   /^empenho\s+(?=ref\b|refer[eê]nte\b)/i,
   /^(valor|pagamento|despesa)\s+(?=ref\b|refer[eê]nte\b)/i,
   /^(ref\b\.?|refer[eê]nte\b(\s+(a|à|ao|aos|às)\b)?)\s*[:\-–]?\s*/i,
+  /^[Rr][Ee][Ff](?=[A-ZÀ-Ý][a-zà-ÿ])/, // "RefEncargos"
 ];
+const CURTAS = new Set(['DE', 'DA', 'DO', 'DAS', 'DOS', 'E', 'A', 'O', 'AS', 'OS', 'EM', 'NO', 'NA', 'NOS', 'NAS', 'AO', 'AOS', 'À', 'ÀS',
+  'COM', 'POR', 'SEM', 'UM', 'UMA', 'P/', 'C/', 'S/', 'REF', 'NF', 'Nº']);
 
 /** Proporção de letras maiúsculas — decide se o texto está "gritando". */
 function proporcaoMaiusculas(s: string) {
@@ -57,12 +60,18 @@ export function limparDescricao(original: string): string {
     for (const re of PREFIXOS) s = s.replace(re, '');
     if (s === antes) break;
   }
-  if (proporcaoMaiusculas(s) > 0.6) {
-    s = s.toLocaleLowerCase('pt-BR');
-    for (const [k, v] of Object.entries(NOMES)) s = s.replace(new RegExp(`\\b${k}\\b`, 'g'), v);
-    s = s.replace(SIGLAS_RE, (m) => m.toUpperCase());
-    s = s.replace(/\blinha (\d+)/g, 'Linha $1');
-  }
+  // Palavra a palavra: só "desgrita" o que está TODO em maiúsculas; palavras já escritas
+  // normalmente (Ijuí, Porto Alegre) ficam como estão.
+  const tudoCaixaAlta = proporcaoMaiusculas(s) > 0.85;
+  s = s.replace(/[A-Za-zÀ-ÿº0-9]+[/]?/g, (w) => {
+    const letras = w.replace(/[^A-Za-zÀ-ÿ]/g, '');
+    if (letras.length < 1 || letras !== letras.toUpperCase()) return w;
+    if (SIGLAS.includes(w.replace('/', '').toUpperCase()) || /\d/.test(w)) return w;
+    if (letras.length >= 4 || CURTAS.has(w.toUpperCase()) || tudoCaixaAlta) return w.toLocaleLowerCase('pt-BR');
+    return w;
+  });
+  for (const [k, v] of Object.entries(NOMES)) s = s.replace(new RegExp(`(^|[^\\p{L}])${k}(?![\\p{L}])`, 'gu'), (_m, p) => p + v);
+  s = s.replace(/\blinha (\d+)/g, 'Linha $1');
   s = s.replace(/[.;,\s]+$/, '');
   return s.charAt(0).toLocaleUpperCase('pt-BR') + s.slice(1);
 }
@@ -138,4 +147,33 @@ export function modalidadeCidada(m: string | null | undefined): string | null {
   if (/dispensa\s+(por\s+)?pequeno\s+valor|dispensa\s+por\s+valor/i.test(m)) return 'Dispensa por pequeno valor';
   if (/n[aã]o se aplica/i.test(m)) return null;
   return m;
+}
+
+// ---------------------------------------------------------------------------
+// Privacidade: descrições de diárias e transporte citam pacientes pelo nome
+// ("levar a paciente FULANA para consulta"). Isso é dado de saúde de pessoa comum:
+// o nome é trocado por "(nome omitido)" antes de qualquer publicação.
+const CONECTORES = new Set(['da', 'de', 'do', 'dos', 'das', 'e', 'di', 'del']);
+const FIM_DO_NOME = new Set([
+  'para', 'pra', 'em', 'no', 'na', 'nos', 'nas', 'com', 'ao', 'aos', 'a', 'à', 'até', 'ate', 'que', 'do', 'da', 'de',
+  'consulta', 'consultas', 'exame', 'exames', 'tratamento', 'cirurgia', 'hemodiálise', 'hemodialise', 'sessão', 'sessao',
+  'retorno', 'acompanhante', 'acompanhado', 'acompanhada', 'residente', 'internado', 'internada', 'conforme', 'ref',
+]);
+export function ocultarPacientes(texto: string): string {
+  return (texto ?? '').replace(/\b(pacientes?|gestantes?)\b(\s*:?\s+)([^\s,.;:()/]+(?:\s+[^\s,.;:()/]+){0,7})/gi, (m, chave: string, sep: string, resto: string) => {
+    const toks = resto.split(/\s+/);
+    const nome: string[] = [];
+    let n = 0;
+    for (const t of toks) {
+      const low = t.toLowerCase();
+      if (n > 0 && CONECTORES.has(low)) { nome.push(t); continue; }
+      if (!/^[A-ZÀ-Ý]/.test(t) || FIM_DO_NOME.has(low)) break;
+      nome.push(t);
+      n++;
+    }
+    while (nome.length && CONECTORES.has(nome[nome.length - 1].toLowerCase())) nome.pop();
+    if (!n) return m;
+    const sobra = toks.slice(nome.length).join(' ');
+    return `${chave}${sep}(nome omitido)${sobra ? ` ${sobra}` : ''}`;
+  });
 }

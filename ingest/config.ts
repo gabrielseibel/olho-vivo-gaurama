@@ -8,6 +8,8 @@ export const MUNICIPIO = {
   ibge: '4308706',
   // Censo 2022 (IBGE). Estimativa 2025 publicada pela prefeitura: 5.779.
   populacao: 5665,
+  // CNPJ do Município: no sys523 é o "credor" dos lançamentos de folha (férias, salários).
+  cnpj: env('MUNICIPIO_CNPJ', '87613428000198'),
   fontePopulacao: 'IBGE, Censo 2022',
 };
 
@@ -33,9 +35,8 @@ export const SYS523 = {
   // Se o servidor :8181 não envia a cadeia completa do certificado, salve a
   // cadeia (intermediário) num .pem e aponte aqui. Não desligue a verificação TLS.
   caFile: env('SYS523_CA_FILE'),
-  // Entidades a incluir (1 = Município; os fundos costumam ser 3, 4, 5).
-  // Confira os códigos na página "Consulta Automatizada Dados Públicos" de Gaurama.
-  entidades: env('SYS523_ENTIDADES', '').split(',').filter(Boolean).map(Number),
+  // Entidades em Gaurama (página "Consulta Automatizada Dados Públicos"): 1 = Município, 2 = Câmara de Vereadores.
+  entidades: env('SYS523_ENTIDADES', '1').split(',').filter(Boolean).map(Number),
 };
 
 export const LINKS = {
@@ -57,6 +58,8 @@ export const TCE = {
 
 export const CNPJ_API = {
   base: env('CNPJ_API_BASE', 'https://brasilapi.com.br/api/cnpj/v1'),
+  // Fica no repositório (dados cadastrais públicos de empresas) para não repetir consultas todo dia.
+  cacheArquivo: env('CNPJ_CACHE_FILE', 'ingest/cache/cnpj.json'),
   intervaloMs: Number(env('CNPJ_API_INTERVALO_MS', '400')),
 };
 

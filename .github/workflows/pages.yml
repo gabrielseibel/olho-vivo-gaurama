@@ -19,7 +19,7 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -28,26 +28,24 @@ jobs:
           cache: npm
       - run: npm ci
 
-      # Só roda quando a variável do repositório SINCRONIZAR = true (Settings → Secrets and variables → Actions → Variables).
-      # Enquanto isso, o site mostra os dados de exemplo já commitados em public/dataset.json.
+      # Busca os dados oficiais todo dia, ao rodar manualmente, ou num push com "[sincronizar]" na mensagem.
+      # Para desligar: variável do repositório SINCRONIZAR = false. Se falhar, o site sai com o último snapshot bom.
       - name: Buscar dados oficiais
         id: sync
-        if: vars.SINCRONIZAR == 'true' && github.event_name != 'push'
+        if: vars.SINCRONIZAR != 'false' && (github.event_name != 'push' || contains(github.event.head_commit.message, '[sincronizar]'))
         continue-on-error: true
+        timeout-minutes: 35
         run: npm run ingest -- --ano $(TZ=America/Sao_Paulo date +%Y)
         env:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
-          SYS523_ENTIDADES: ${{ vars.SYS523_ENTIDADES }}
           TCE_EMPENHOS_CSV_URL: ${{ vars.TCE_EMPENHOS_CSV_URL }}
-          TCE_CODIGO_ORGAO: ${{ vars.TCE_CODIGO_ORGAO }}
-          MUNICIPIO_CNPJ: ${{ vars.MUNICIPIO_CNPJ }}
 
       - name: Guardar o snapshot no repositório
         if: steps.sync.outcome == 'success'
         run: |
           git config user.name "olho-vivo-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add public/dataset.json
+          git add public/dataset.json ingest/cache/cnpj.json
           git diff --cached --quiet || (git commit -m "dados: $(TZ=America/Sao_Paulo date +%F)" && git push)
 
       - id: pages

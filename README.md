@@ -20,26 +20,22 @@ npm run preview     # prévia de arquivo único em preview-dist/ (sem Next)
 
 Requer Node 20 ou mais novo.
 
-## O que foi conferido nas fontes (dezembro/2026)
+## Dados oficiais em uso (conferidos em 14/12/2026)
 
 | Fonte | Situação |
 |---|---|
-| Portal sys523 de Gaurama (`sistema.gaurama.rs.gov.br:8181/sys523`) | Existe e está linkado no site da prefeitura, inclusive a página **Consulta Automatizada Dados Públicos**. A porta 8181 não abriu do ambiente onde o projeto foi montado. |
-| API `consultar-empenhos` | Formato real conferido em outra prefeitura com o mesmo sistema (Carlos Gomes/RS). Retorna **só** `entidade, ano, numeroEmpenho, valor, cpfCnpj, fonteRecurso, descricao`. **Não traz** nome do credor, data, liquidação, pagamento, secretaria nem modalidade. |
-| API `consultar-licitacoes` | Rica: modalidade, datas, valor homologado, objeto e itens com quantidade, unidade e preço unitário. |
-| Limite de chamadas | A documentação oficial diz: **no máximo 1 chamada a cada 60 segundos**. O cliente espera 61 s entre chamadas. |
-| TCE-RS (dados.tce.rs.gov.br) | Portal CKAN com "Balancete de despesa" por órgão e ano (empenhos, liquidações e pagamentos). Completa o que a API não traz. **Layout das colunas e código do órgão (48600) a confirmar**: o portal não abriu durante a montagem. |
+| API sys523 da Prefeitura (`sistema.gaurama.rs.gov.br:8181`) | **Em uso.** Entidades: 1 = Município, 2 = Câmara (o app usa só a 1). Limite de 1 chamada por minuto. Em 2026: 8.451 empenhos do Município. |
+| O que a API **não** traz | Data do empenho, nome do credor, secretaria, liquidação e pagamento. |
+| Datas | **Estimadas** pela numeração dos empenhos (sequencial no tempo), usando como âncoras ~1.000 empenhos ligados às suas licitações (mesmo valor e texto parecido) e as datas escritas nas diárias. Validação cruzada a cada atualização: 9 em cada 10 datas testadas ficam a até ~6 dias da real. O app mostra "aproximado" em tudo que depende disso. |
+| Nomes das empresas | Cadastro de CNPJ (BrasilAPI), com cache em `ingest/cache/cnpj.json`. |
+| TCE-RS (dados.tce.rs.gov.br) | **Não alcançável** dos servidores do GitHub nem deste ambiente. Opcional: com `TCE_EMPENHOS_CSV_URL`, o app passa a ter datas exatas, secretarias e andamento do pagamento. |
 | Limites de dispensa 2026 | R$ 65.492,11 (compras e serviços) e R$ 130.984,20 (obras e engenharia), Decreto 12.807/2025. |
 | População | 5.665 habitantes (IBGE, Censo 2022). |
 
-### Primeiro passo com os dados reais
+**Privacidade.** CPF sempre mascarado. Descrições que citam pacientes pelo nome ("levar a paciente FULANA para consulta")
+são publicadas com "(nome omitido)": é dado de saúde de pessoa comum (`ocultarPacientes`, em `ingest/normalize.ts`).
 
-1. Abra no navegador `https://sistema.gaurama.rs.gov.br:8181/sys523/publico/dadosPublicos.xhtml` e confira os
-   **códigos de entidade** (Município, Câmara, fundos). Coloque os que interessam em `SYS523_ENTIDADES`
-   (ex.: `1,3,4,5` para excluir a Câmara).
-2. Teste uma chamada: `.../webresources/api/consultar-empenhos?ano=2026&numero=10`.
-3. Baixe o CSV de despesa de Gaurama no TCE-RS, confira o cabeçalho e, se algum nome de coluna for diferente,
-   acrescente em `ALIASES` (`ingest/sources/tce-rs.ts`). Nada mais precisa mudar.
+A branch `coleta` guarda um workflow de diagnóstico que baixa os dados brutos (com CPF mascarado) para conferência.
 
 ## Estrutura
 
@@ -105,19 +101,11 @@ O workflow `.github/workflows/pages.yml` faz tudo: instala, gera o site com o en
 
 Pronto: o site já funciona com os dados de exemplo (com o aviso amarelo no topo).
 
-### Ligar os dados oficiais (quando confirmar as fontes)
+### Dados oficiais
 
-Em **Settings → Secrets and variables → Actions**:
-
-| Tipo | Nome | Valor |
-|---|---|---|
-| Variable | `SINCRONIZAR` | `true` |
-| Variable | `TCE_EMPENHOS_CSV_URL` | URL do CSV de despesa do TCE-RS (aceita `{ano}`) |
-| Variable | `SYS523_ENTIDADES` | ex.: `1,3,4,5` |
-| Variable | `TCE_CODIGO_ORGAO` | `48600` (confirmar) |
-| Secret | `DATABASE_URL` | conexão do Supabase (opcional: sem ela, só atualiza o site) |
-
-A sincronização roda só na agenda diária e no disparo manual. Se ela falhar (servidor da prefeitura fora do ar,
+A sincronização já vem ligada: roda todo dia às 6h17, no disparo manual e em pushes com `[sincronizar]` na mensagem.
+Opcional, em **Settings → Secrets and variables → Actions**: `TCE_EMPENHOS_CSV_URL` (variável) para datas exatas e pagamentos,
+`DATABASE_URL` (secret) para gravar no Supabase e `SINCRONIZAR = false` para desligar. Se ela falhar (servidor da prefeitura fora do ar,
 TCE sem arquivo do dia), o site é publicado com o último snapshot bom: ele nunca fica vazio.
 O snapshot novo é salvo de volta em `public/dataset.json`, então o histórico fica no próprio repositório.
 

@@ -22,7 +22,7 @@ export interface Gasto {
   fornecedorId: number | null;
   tipoCredor: TipoCredor;
   descricao: string;          // descrição limpa
-  descricaoOriginal: string;  // como veio do sistema
+  descricaoOriginal?: string; // como veio do sistema (omitido no arquivo compacto)
   secretaria: string;
   categoria: Categoria;
   modalidade: string | null;  // "Pregão Eletrônico", "Dispensa"...
@@ -116,7 +116,7 @@ export interface Resumo {
   transferido: number;
   qtd: number;
   porHabitante: number;
-  anterior: { ano: number; mesmoPeriodo: number; variacaoPct: number };
+  anterior: { ano: number; mesmoPeriodo: number; variacaoPct: number; total: number; mensal: boolean };
   mes: { mes: number; total: number; anteriorMesmoMes: number };
   porMes: { mes: number; atual: number; anterior: number }[];
   porCategoria: { categoria: Categoria; valor: number; pct: number; qtd: number }[];
@@ -141,9 +141,21 @@ export interface Radar {
   concentracao: { categoria: Categoria; fornecedorId: number; nome: string; pct: number; valor: number }[];
 }
 
+/** O que os dados disponíveis permitem afirmar (o app adapta textos e telas a isto). */
+export interface Qualidade {
+  datas: 'exatas' | 'aproximadas';   // aproximadas = estimadas pela numeração dos empenhos
+  erroMedianoDias: number | null;
+  erroP90Dias?: number | null;      // 9 em cada 10 datas testadas ficaram a até N dias da real
+  pagamentos: boolean;               // há liquidação/pagamento (TCE-RS)
+  secretarias: boolean;
+  modalidades: 'completas' | 'parciais';
+  fontes: string[];
+}
+
 export interface Dataset {
   geradoEm: string;
   origem: 'exemplo' | 'oficial';
+  qualidade: Qualidade;
   municipio: { nome: string; uf: string; ibge: string; populacao: number; fontePopulacao: string };
   limitesDispensa: { ano: number; obras: number; compras: number; fonte: string };
   links: { portal: string; despesas: string; licitacoes: string; dadosAbertos: string; apiEmpenho: string };

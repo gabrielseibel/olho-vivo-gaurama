@@ -154,6 +154,8 @@ export interface Empenho {
   ano: number;
   numero: number;
   dataEmpenho: string | null;
+  dataAproximada: boolean;        // estimada pela numeração (sem TCE-RS)
+  dataLicitacao: string | null;   // homologação da licitação/dispensa ligada (exata)
   cpfCnpj: string | null;
   tipoCredor: TipoCredor;
   credorNome: string;
@@ -218,4 +220,6 @@ export interface Bundle {
   diarias: Diaria[];
   alertas: Alerta[];
   historicoAnterior: { mes: number; valor: number }[]; // totais mensais do ano anterior
+  anteriorTotal: number;                                // total empenhado no ano anterior
+  qualidade: import('../lib/types').Qualidade;
 }

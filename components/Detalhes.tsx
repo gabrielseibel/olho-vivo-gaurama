@@ -55,10 +55,17 @@ export function Detalhes({ p }: { p: ReturnType<typeof usePilha> }) {
             <p className="text-[13px] font-semibold text-suave">Reservado em {ds.resumo.ano}</p>
             <p className="num mt-1 text-[19px] font-extrabold">{brl(f.total)}</p>
           </div>
-          <div className="rounded-2xl bg-fundo p-3.5">
-            <p className="text-[13px] font-semibold text-suave">Já transferido</p>
-            <p className="num mt-1 text-[19px] font-extrabold">{brl(f.transferido)}</p>
-          </div>
+          {ds.qualidade.pagamentos ? (
+            <div className="rounded-2xl bg-fundo p-3.5">
+              <p className="text-[13px] font-semibold text-suave">Já transferido</p>
+              <p className="num mt-1 text-[19px] font-extrabold">{brl(f.transferido)}</p>
+            </div>
+          ) : (
+            <div className="rounded-2xl bg-fundo p-3.5">
+              <p className="text-[13px] font-semibold text-suave">Gastos no ano</p>
+              <p className="num mt-1 text-[19px] font-extrabold">{int(f.qtd)}</p>
+            </div>
+          )}
         </div>
         <dl className="mt-3 divide-y divide-linha rounded-2xl border border-linha text-[14px]">
           {[

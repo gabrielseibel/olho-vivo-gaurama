@@ -4,13 +4,21 @@
 
 import { createContext, useContext, useEffect, useState, type ReactNode } from 'react';
 import type { Dataset } from '@/lib/types';
+import { descompactar, type GastosCompactos } from '@/lib/compacto';
 
 const promessas = new Map<string, Promise<Dataset>>();
 function carregar(url: string) {
   if (!promessas.has(url)) {
     promessas.set(url, fetch(url).then((r) => {
       if (!r.ok) throw new Error(`Não foi possível carregar os dados (${r.status}).`);
-      return r.json() as Promise<Dataset>;
+      return r.json().then((bruto: Dataset & { gastosC?: GastosCompactos }) => {
+        const { gastosC, ...ds } = bruto;
+        return {
+          ...ds,
+          gastos: gastosC ? descompactar(gastosC) : ds.gastos,
+          qualidade: ds.qualidade ?? { datas: 'exatas', erroMedianoDias: 0, pagamentos: true, secretarias: true, modalidades: 'completas', fontes: [] },
+        } as Dataset;
+      });
     }));
   }
   return promessas.get(url)!;

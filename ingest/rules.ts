@@ -6,12 +6,21 @@ import type { Alerta, Contrato, Empenho, Fornecedor, Licitacao } from './types';
 import { ITENS_COMPARAVEIS } from './categorize';
 import { NOMES_CATEGORIA } from './categorize';
 import { REGRAS, limitesDoAno } from './config';
-import { modalidadeCidada } from './normalize';
+import { modalidadeCidada, semAcento } from './normalize';
 
 const brl = (n: number) => n.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
 const pct = (n: number) => `${n.toLocaleString('pt-BR', { maximumFractionDigits: 1 })}%`;
 const dataBR = (iso: string) => iso.split('-').reverse().join('/');
 const dias = (a: string, b: string) => Math.round((Date.parse(b) - Date.parse(a)) / 86400000);
+// Limite legal de dispensa por valor: obras/serviços de engenharia (e manutenção de veículos) têm limite maior.
+// Compra de material ("aquisição de pedrisco para a Secretaria de Obras") segue o limite de compras.
+const ehEngenharia = (texto: string) => {
+  const t = semAcento(texto.toLowerCase()).trim();
+  return !/^(a\s+)?aquisic/.test(t) && /execucao|implantacao|paviment|construc|reforma|ampliac|engenharia|manutencao .*veicul|recuperacao d[oe] motor|\bobras? de\b/.test(t);
+};
+
+// Data confiável para regras de prazo: a homologação da compra (exata) ou a data do empenho quando é exata.
+const dataRegra = (x: Empenho) => x.dataLicitacao ?? (x.dataAproximada ? null : x.dataEmpenho);
 const rotuloLicitacao = (l: Licitacao) => `${modalidadeCidada(l.modalidade) ?? l.modalidade} nº ${l.numeroModalidade ?? l.numero}/${l.ano}`;
 
 interface Entrada {
@@ -44,6 +53,31 @@ export function detectarAlertas(e: Entrada): Alerta[] {
       const l = lista[0].licitacaoKey ? lic.get(lista[0].licitacaoKey) : undefined;
       const como = l ? rotuloLicitacao(l) : (modalidadeCidada(lista[0].modalidade) ?? 'contratação direta').toLowerCase();
       const ultima = lista.map((x) => x.dataEmpenho!).sort().pop()!;
+      // Registrada como "pequeno valor" mas acima do limite dessa modalidade: fato verificável que merece pergunta.
+      const engenharia = ehEngenharia(l?.objetivoLimpo ?? lista[0].descricao);
+      const limiteModalidade = engenharia ? limites.obras : limites.compras;
+      if (/pequeno valor/i.test(l?.modalidade ?? lista[0].modalidade ?? '') && total > limiteModalidade) {
+        out.push({
+          chave: `sem_licitacao_alto_valor:${e.ano}:${k}`,
+          regra: 'sem_licitacao_alto_valor',
+          severidade: 'atencao',
+          ano: e.ano,
+          titulo: 'Dispensa por valor acima do limite',
+          resumo: `${brl(total)} para ${nome(lista[0].cpfCnpj)} na ${como}. ` +
+            `O limite da dispensa por pequeno valor em ${limites.ano} é ${brl(limiteModalidade)}${engenharia ? ' para obras e serviços de engenharia' : ' para compras e serviços'}.`,
+          explicacao:
+            'A Lei 14.133 (art. 75) tem outras hipóteses de compra sem licitação, como emergência, e o processo pode ter usado uma delas com esse nome no sistema. ' +
+            'O aviso só mostra a diferença entre o valor e o limite. A justificativa pode ser conferida no processo da compra, ou pedida pelo SIC da prefeitura.',
+          valorReferencia: total,
+          cpfCnpj: lista[0].cpfCnpj,
+          empenhoKeys: lista.map((x) => x.key),
+          licitacaoKey: l?.key ?? null,
+          contratoKey: null,
+          evidencias: { limite: limiteModalidade, fonteLimite: limites.fonte, qtd: lista.length, modalidade: l?.modalidade },
+          data: l?.homologacao ?? ultima,
+        });
+        continue;
+      }
       out.push({
         chave: `sem_licitacao_alto_valor:${e.ano}:${k}`,
         regra: 'sem_licitacao_alto_valor',
@@ -70,17 +104,17 @@ export function detectarAlertas(e: Entrada): Alerta[] {
     const { janelaDias, minCompras } = REGRAS.comprasSeguidas;
     const grupos = new Map<string, Empenho[]>();
     for (const x of vendaveis) {
-      if (!x.semLicitacao || !/dispensa/i.test(x.modalidade ?? '') || x.categoria === 'diarias') continue;
+      if (!x.semLicitacao || !/dispensa/i.test(x.modalidade ?? '') || x.categoria === 'diarias' || !dataRegra(x)) continue;
       const k = `${x.cpfCnpj}:${x.categoria}`;
       grupos.set(k, [...(grupos.get(k) ?? []), x]);
     }
     for (const [k, lista] of grupos) {
-      lista.sort((a, b) => a.dataEmpenho!.localeCompare(b.dataEmpenho!));
-      const limite = lista[0].categoria === 'obras' ? limites.obras : limites.compras;
+      lista.sort((a, b) => dataRegra(a)!.localeCompare(dataRegra(b)!));
+      const limite = ehEngenharia(lista[0].descricao) ? limites.obras : limites.compras;
       let melhor: Empenho[] | null = null;
       let melhorSoma = 0;
       for (let i = 0; i < lista.length; i++) {
-        const janela = lista.filter((y, j) => j >= i && dias(lista[i].dataEmpenho!, y.dataEmpenho!) <= janelaDias);
+        const janela = lista.filter((y, j) => j >= i && dias(dataRegra(lista[i])!, dataRegra(y)!) <= janelaDias);
         const soma = janela.reduce((s, y) => s + y.valorEmpenhado, 0);
         const todosAbaixo = janela.every((y) => y.valorEmpenhado < limite);
         if (janela.length >= minCompras && soma > limite && todosAbaixo && soma > melhorSoma) {
@@ -89,7 +123,7 @@ export function detectarAlertas(e: Entrada): Alerta[] {
         }
       }
       if (!melhor) continue;
-      const periodo = dias(melhor[0].dataEmpenho!, melhor[melhor.length - 1].dataEmpenho!);
+      const periodo = dias(dataRegra(melhor[0])!, dataRegra(melhor[melhor.length - 1])!);
       out.push({
         chave: `compras_seguidas:${e.ano}:${k}`,
         regra: 'compras_seguidas',
@@ -108,7 +142,7 @@ export function detectarAlertas(e: Entrada): Alerta[] {
         licitacaoKey: null,
         contratoKey: null,
         evidencias: { limite, fonteLimite: limites.fonte, janelaDias, periodo },
-        data: melhor[melhor.length - 1].dataEmpenho!,
+        data: dataRegra(melhor[melhor.length - 1])!,
       });
     }
   }
@@ -120,7 +154,9 @@ export function detectarAlertas(e: Entrada): Alerta[] {
     for (const [doc, lista] of primeiras) {
       const f = forn.get(doc);
       if (!f || f.tipo !== 'PJ' || !f.dataAbertura) continue;
-      const primeira = lista.map((x) => x.dataEmpenho!).sort()[0];
+      const ordenada = [...lista].sort((a, b) => (dataRegra(a) ?? a.dataEmpenho!).localeCompare(dataRegra(b) ?? b.dataEmpenho!));
+      const primeira = dataRegra(ordenada[0]) ?? ordenada[0].dataEmpenho!;
+      const aprox = !dataRegra(ordenada[0]) && ordenada[0].dataAproximada;
       const d = dias(f.dataAbertura, primeira);
       if (d < 0 || d > REGRAS.empresaRecente.diasMax) continue;
       const total = lista.reduce((s, x) => s + x.valorEmpenhado, 0);
@@ -130,7 +166,7 @@ export function detectarAlertas(e: Entrada): Alerta[] {
         severidade: 'info',
         ano: e.ano,
         titulo: 'Empresa aberta há pouco tempo',
-        resumo: `${f.nome} abriu o CNPJ em ${dataBR(f.dataAbertura)}, ${d} dias antes da primeira venda à prefeitura. Recebeu ${brl(total)} no ano.`,
+        resumo: `${f.nome} abriu o CNPJ em ${dataBR(f.dataAbertura)}, ${aprox ? 'cerca de ' : ''}${d} dias antes da primeira venda à prefeitura. Recebeu ${brl(total)} no ano.`,
         explicacao:
           'Empresas novas podem vender ao poder público normalmente. O aviso serve para conferir se a empresa tinha estrutura para entregar o que foi comprado. ' +
           'Data de abertura: cadastro público da Receita Federal.',

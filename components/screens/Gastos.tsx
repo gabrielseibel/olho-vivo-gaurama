@@ -5,16 +5,16 @@ import type { Categoria, Gasto } from '@/lib/types';
 import { useDados } from '../Dados';
 import { Detalhes, usePilha } from '../Detalhes';
 import { LinhaGasto } from '../Gasto';
-import { brl, int, porExtenso, rotuloDia, somaDias } from '../format';
+import { brl, int, mesAno, porExtenso, rotuloDia, somaDias } from '../format';
 import { CATEGORIAS } from '../labels';
 import type { Filtro, Params } from '../nav';
 import { filtrarPorTexto } from '../search';
 import { Cartao, Chip, Vazio } from '../ui';
 
-const FILTROS: { id: Filtro; nome: string }[] = [
+const FILTROS: { id: Filtro; nome: string; aprox?: string }[] = [
   { id: 'sem-licitacao', nome: 'Sem licitação' },
   { id: 'acima-50mil', nome: 'Acima de R$ 50 mil' },
-  { id: '7-dias', nome: 'Últimos 7 dias' },
+  { id: '7-dias', nome: 'Últimos 7 dias', aprox: 'Últimos 100' },
 ];
 const SUGESTOES = ['asfalto', 'show', 'combustível', 'merenda', 'medicamentos', 'diárias'];
 const PAGINA = 40;
@@ -33,14 +33,18 @@ export function TelaGastos({ params }: { params: Params }) {
   useEffect(() => setLimite(PAGINA), [q, filtros, categoria]);
 
   const ref = ds.resumo.atualizadoEm;
+  const aprox = ds.qualidade.datas === 'aproximadas';
   const lista = useMemo(() => {
     let l = ds.gastos;
     if (categoria) l = l.filter((g) => g.categoria === categoria);
     if (filtros.has('sem-licitacao')) l = l.filter((g) => g.semLicitacao);
     if (filtros.has('acima-50mil')) l = l.filter((g) => g.reservado > 50000);
-    if (filtros.has('7-dias')) { const desde = somaDias(ds.resumo.ultimoGasto, -6); l = l.filter((g) => g.data >= desde); }
-    return filtrarPorTexto(l, q);
-  }, [ds.gastos, categoria, filtros, q, ref]);
+    if (filtros.has('7-dias') && !aprox) { const desde = somaDias(ds.resumo.ultimoGasto, -6); l = l.filter((g) => g.data >= desde); }
+    l = filtrarPorTexto(l, q);
+    // sem datas exatas, "mais recentes" = maiores números de empenho (a numeração segue a ordem de emissão)
+    if (filtros.has('7-dias') && aprox) l = [...l].sort((a, b) => b.numero - a.numero).slice(0, 100);
+    return l;
+  }, [ds.gastos, categoria, filtros, q, ref, aprox, ds.resumo.ultimoGasto]);
 
   const total = lista.reduce((s, g) => s + g.reservado, 0);
   const contagem = useMemo(() => {
@@ -52,12 +56,14 @@ export function TelaGastos({ params }: { params: Params }) {
   const grupos = useMemo(() => {
     const out: { dia: string; itens: Gasto[] }[] = [];
     for (const g of lista.slice(0, limite)) {
+      const chave = aprox ? g.data.slice(0, 7) : g.data;
       const ult = out[out.length - 1];
-      if (ult?.dia === g.data) ult.itens.push(g);
-      else out.push({ dia: g.data, itens: [g] });
+      if (ult?.dia === chave) ult.itens.push(g);
+      else out.push({ dia: chave, itens: [g] });
     }
     return out;
-  }, [lista, limite]);
+  }, [lista, limite, aprox]);
+  const rotulo = (dia: string) => (aprox ? `${mesAno(`${dia}-01`).replace(/^./, (c) => c.toUpperCase())}, aproximado` : rotuloDia(dia, ref));
 
   const alternar = (f: Filtro) => setFiltros((s) => {
     const n = new Set(s);
@@ -98,7 +104,7 @@ export function TelaGastos({ params }: { params: Params }) {
       </div>
 
       <div className="sem-barra mt-3 flex gap-2 overflow-x-auto px-4 pb-1" role="group" aria-label="Filtros rápidos">
-        {FILTROS.map((f) => <Chip key={f.id} ativo={filtros.has(f.id)} onClick={() => alternar(f.id)}>{f.nome}</Chip>)}
+        {FILTROS.map((f) => <Chip key={f.id} ativo={filtros.has(f.id)} onClick={() => alternar(f.id)}>{aprox && f.aprox ? f.aprox : f.nome}</Chip>)}
       </div>
       <div className="sem-barra mt-2 flex gap-2 overflow-x-auto px-4 pb-1" role="group" aria-label="Categorias">
         {(Object.keys(CATEGORIAS) as Categoria[]).filter((c) => contagem.get(c)).map((c) => (
@@ -127,9 +133,9 @@ export function TelaGastos({ params }: { params: Params }) {
           </Cartao>
         )}
         {grupos.map((gr) => (
-          <section key={gr.dia} aria-label={rotuloDia(gr.dia, ref)}>
+          <section key={gr.dia} aria-label={rotulo(gr.dia)}>
             <h3 className="mb-1.5 flex items-baseline justify-between px-1 text-[13.5px] font-semibold text-suave">
-              <span>{rotuloDia(gr.dia, ref)}</span>
+              <span>{rotulo(gr.dia)}</span>
               <span className="num">{brl(gr.itens.reduce((s, g) => s + g.reservado, 0))}</span>
             </h3>
             <Cartao as="div">

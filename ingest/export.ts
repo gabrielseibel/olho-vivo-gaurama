@@ -7,6 +7,7 @@ import { ITENS_COMPARAVEIS } from './categorize';
 import { LINKS, MUNICIPIO, REGRAS, limitesDoAno } from './config';
 import { formatarDocumento, modalidadeCidada } from './normalize';
 import { mediana } from './rules';
+import { compactar } from '../lib/compacto';
 
 const r2 = (n: number) => Math.round(n * 100) / 100;
 const r1 = (n: number) => Math.round(n * 10) / 10;
@@ -138,7 +139,13 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
     transferido: r2(gastos.reduce((s, g) => s + g.transferido, 0)),
     qtd: gastos.length,
     porHabitante: r2(total / MUNICIPIO.populacao),
-    anterior: { ano: ano - 1, mesmoPeriodo: r2(mesmoPeriodo), variacaoPct: mesmoPeriodo ? r1((100 * (total - mesmoPeriodo)) / mesmoPeriodo) : 0 },
+    anterior: {
+      ano: ano - 1,
+      mesmoPeriodo: r2(mesmoPeriodo),
+      variacaoPct: mesmoPeriodo ? r1((100 * (total - mesmoPeriodo)) / mesmoPeriodo) : 0,
+      total: r2(b.anteriorTotal || anterior.reduce((s, h) => s + h.valor, 0)),
+      mensal: anterior.some((h) => h.valor > 0),
+    },
     mes: { mes: mesAtual, total: r2(porMesAtual[mesAtual - 1]), anteriorMesmoMes: r2(antMes(mesAtual) * (diaAtual / diasNoMes)) },
     porMes: porMesAtual.map((v, i) => ({ mes: i + 1, atual: r2(v), anterior: r2(antMes(i + 1)) })).filter((m) => m.mes <= mesAtual),
     porCategoria: [...cats.entries()]
@@ -163,6 +170,13 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
     }
     return [...m.entries()].map(([key, v]) => ({ key, valor: r2(v.valor), qtd: v.qtd })).sort((a, c) => c.valor - a.valor);
   };
+
+  // Sem o arquivo de diárias do portal, monta a seção a partir dos empenhos de diárias.
+  const diariasDeEmpenhos: F.Diaria[] = gastos.filter((g) => g.categoria === 'diarias').map((g) => {
+    const destino = g.descricao.match(/[Dd]i[aá]rias?\s+(?:à|a|para|em)\s+([A-ZÀ-Ý][\p{L}' ]+?)(?=\/[A-Z]{2}|,|\s+-|\s+para\b|\s+no\b|\s+em\b|\.|$)/u)?.[1]?.trim();
+    const qtd = Number(g.descricao.match(/(\d+(?:[,.]\d+)?)\s*di[aá]ria/i)?.[1]?.replace(',', '.')) || 1;
+    return { id: g.id, data: g.data, cargo: '', secretaria: g.secretaria, destino: destino ?? 'Não informado', motivo: g.descricao, quantidade: qtd, valor: g.reservado };
+  });
 
   // ---- radar: combustível ----
   const comb = gastos.filter((g) => g.categoria === 'combustivel');
@@ -243,6 +257,7 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
   return {
     geradoEm: opts.hoje,
     origem: opts.origem,
+    qualidade: b.qualidade,
     municipio: { nome: MUNICIPIO.nome, uf: MUNICIPIO.uf, ibge: MUNICIPIO.ibge, populacao: MUNICIPIO.populacao, fontePopulacao: MUNICIPIO.fontePopulacao },
     limitesDispensa: { ano: lim.ano, obras: lim.obras, compras: lim.compras, fonte: lim.fonte },
     links: LINKS,
@@ -251,7 +266,22 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
     fornecedores,
     alertas,
     radar: {
-      diarias: {
+      diarias: !diarias.length ? {
+        total: r2(diariasDeEmpenhos.reduce((s, d) => s + d.valor, 0)),
+        qtd: diariasDeEmpenhos.length,
+        porSecretaria: [],
+        porDestino: (() => {
+          const m = new Map<string, { valor: number; qtd: number }>();
+          for (const d of diariasDeEmpenhos) {
+            if (d.destino === 'Não informado') continue;
+            const x = m.get(d.destino) ?? { valor: 0, qtd: 0 };
+            x.valor += d.valor; x.qtd++;
+            m.set(d.destino, x);
+          }
+          return [...m.entries()].map(([destino, v]) => ({ destino, valor: r2(v.valor), qtd: v.qtd })).sort((a, c) => c.qtd - a.qtd).slice(0, 12);
+        })(),
+        lista: diariasDeEmpenhos.slice(0, 60),
+      } : {
         total: r2(diarias.reduce((s, d) => s + d.valorTotal, 0)),
         qtd: diarias.length,
         porSecretaria: agrupa(diarias, (d) => d.secretaria).map(({ key, ...v }) => ({ secretaria: key, ...v })),
@@ -273,4 +303,10 @@ export function paraDataset(b: Bundle, opts: { origem: 'exemplo' | 'oficial'; ho
       concentracao: concentracao.filter((c) => c.pct >= 0 && REGRAS.concentracao.minPct > 0),
     },
   };
+}
+
+/** Versão para gravar em disco: o extrato vai no formato compacto (lib/compacto.ts). */
+export function paraArquivo(ds: F.Dataset) {
+  const { gastos, ...resto } = ds;
+  return { ...resto, gastosC: compactar(ds.resumo.ano, gastos) };
 }

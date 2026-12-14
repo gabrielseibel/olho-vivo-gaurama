@@ -9,7 +9,8 @@ import { useNav } from '../nav';
 import { Barra, Cartao, cx, IconeCategoria, Titulo } from '../ui';
 
 function Destaque() {
-  const { resumo: r } = useDados();
+  const { resumo: r, qualidade: q, fornecedores } = useDados();
+  const aprox = q.datas === 'aproximadas';
   const sobe = r.anterior.variacaoPct >= 0;
   const [inteiro, resto] = (r.total >= 1e6 ? (r.total / 1e6).toLocaleString('pt-BR', { maximumFractionDigits: 1 }) : int(r.total)).split(',');
   return (
@@ -25,29 +26,44 @@ function Destaque() {
         {r.total >= 1e6 && <span className="text-[22px] font-bold text-white/85">{r.total >= 2e6 ? 'milhões' : 'milhão'}</span>}
       </p>
       <p className="num mt-1.5 text-[14px] text-white/70">{brl(r.total)} em {int(r.qtd)} gastos</p>
-      {r.anterior.mesmoPeriodo > 0 && (
+      {!aprox && r.anterior.mesmoPeriodo > 0 && (
         <p className="mt-4 inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13.5px] font-semibold" style={{ background: 'rgba(255,255,255,.13)' }}>
           {sobe ? <TrendingUp size={16} aria-hidden /> : <TrendingDown size={16} aria-hidden />}
           {sobe ? '+' : ''}{pct(r.anterior.variacaoPct)} que no mesmo período de {r.anterior.ano}
         </p>
       )}
+      {aprox && r.anterior.total > 0 && (
+        <p className="mt-4 inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-[13.5px] font-semibold" style={{ background: 'rgba(255,255,255,.13)' }}>
+          Em {r.anterior.ano} inteiro: {porExtenso(r.anterior.total)}
+        </p>
+      )}
       <div className="mt-5 grid grid-cols-2 gap-4 border-t border-white/15 pt-4">
-        <div>
-          <p className="text-[13px] text-white/70">Já transferido</p>
-          <p className="num text-[19px] font-bold">{brlCurto(r.transferido)}</p>
-        </div>
+        {q.pagamentos ? (
+          <div>
+            <p className="text-[13px] text-white/70">Já transferido</p>
+            <p className="num text-[19px] font-bold">{brlCurto(r.transferido)}</p>
+          </div>
+        ) : (
+          <div>
+            <p className="text-[13px] text-white/70">Quem recebeu</p>
+            <p className="num text-[19px] font-bold">{int(fornecedores.length)} credores</p>
+          </div>
+        )}
         <div>
           <p className="text-[13px] text-white/70">Por habitante</p>
           <p className="num text-[19px] font-bold">{brl(r.porHabitante).replace(/,\d\d$/, '')}</p>
         </div>
       </div>
-      <p className="mt-3 text-[12.5px] text-white/60">Até {diaMes(r.ultimoGasto)}. {int(r.populacao)} habitantes (IBGE, Censo 2022).</p>
+      <p className="mt-3 text-[12.5px] text-white/60">
+        {aprox ? `Dados de ${dataLonga(r.atualizadoEm)}.` : `Até ${diaMes(r.ultimoGasto)}.`} {int(r.populacao)} habitantes (IBGE, Censo 2022).
+      </p>
     </section>
   );
 }
 
 function MesAMes() {
-  const { resumo: r } = useDados();
+  const { resumo: r, qualidade: q } = useDados();
+  const aprox = q.datas === 'aproximadas';
   const max = Math.max(...r.porMes.flatMap((m) => [m.atual, m.anterior]));
   const parcial = r.mes.total;
   const dif = r.mes.anteriorMesmoMes ? (100 * (parcial - r.mes.anteriorMesmoMes)) / r.mes.anteriorMesmoMes : 0;
@@ -55,10 +71,10 @@ function MesAMes() {
     <Cartao className="p-4">
       <div className="flex items-start justify-between gap-3">
         <div>
-          <p className="text-[14px] font-semibold text-suave">Em {nomeMes(r.mes.mes)}, até o dia {Number(r.ultimoGasto.slice(8, 10))}</p>
+          <p className="text-[14px] font-semibold text-suave">{aprox ? `Em ${nomeMes(r.mes.mes)}, estimado` : `Em ${nomeMes(r.mes.mes)}, até o dia ${Number(r.ultimoGasto.slice(8, 10))}`}</p>
           <p className="num mt-0.5 text-[26px] font-extrabold tracking-[-0.02em]">{brl(r.mes.total)}</p>
         </div>
-        {r.mes.anteriorMesmoMes > 0 && (
+        {!aprox && r.mes.anteriorMesmoMes > 0 && (
           <span className="num mt-1 shrink-0 rounded-full bg-slate-100 px-2.5 py-1 text-[13px] font-semibold text-slate-700">
             {dif >= 0 ? '+' : ''}{pct(dif)} vs {r.anterior.ano}
           </span>
@@ -77,8 +93,10 @@ function MesAMes() {
       </div>
       <div className="mt-3 flex flex-wrap gap-x-4 gap-y-1 text-[13px] text-suave">
         <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-marca" />{r.ano}</span>
-        <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-slate-200" />{r.anterior.ano}</span>
-        <span>Dezembro costuma subir por causa do 13º salário.</span>
+        {r.anterior.mensal && <span className="inline-flex items-center gap-1.5"><span className="h-2.5 w-2.5 rounded-sm bg-slate-200" />{r.anterior.ano}</span>}
+        <span>{aprox
+          ? `Meses estimados pela numeração dos empenhos e pelas datas das licitações${q.erroP90Dias != null ? ` (em teste, 9 de cada 10 datas ficaram a até ${q.erroP90Dias} ${q.erroP90Dias === 1 ? 'dia' : 'dias'} da real)` : ''}. Janeiro concentra reservas feitas para o ano inteiro, como energia e contratos.`
+          : 'Dezembro costuma subir por causa do 13º salário.'}</span>
       </div>
     </Cartao>
   );
@@ -130,7 +148,7 @@ export function TelaResumo() {
         <p className="text-[14px] font-semibold text-[#7A3E06]">Compras sem licitação</p>
         <p className="num mt-0.5 text-[26px] font-extrabold tracking-[-0.02em] text-[#5C2E04]">{brl(r.semLicitacao.valor)}</p>
         <p className="mt-1 text-[14px] leading-snug text-[#7A3E06]">
-          {int(r.semLicitacao.qtd)} compras feitas sem disputa entre empresas, {pct(r.semLicitacao.pct)} de tudo o que foi comprado de empresas.
+          {int(r.semLicitacao.qtd)} compras feitas sem disputa entre empresas{ds.qualidade.modalidades === 'parciais' ? ' identificadas nos dados abertos' : ''}, {pct(r.semLicitacao.pct)} de tudo o que foi comprado de empresas.
         </p>
         <span className="mt-3 inline-flex items-center gap-1 text-[14px] font-bold text-[#5C2E04]">Ver essas compras <ChevronRight size={16} aria-hidden /></span>
       </Link>
@@ -176,10 +194,13 @@ export function TelaResumo() {
       </section>
 
       <footer className="space-y-2 px-1 pb-4 text-[13px] leading-relaxed text-suave">
-        <p>
-          Fontes: API de dados públicos da Prefeitura de {ds.municipio.nome} (empenhos e licitações), Tribunal de Contas do Estado (datas e pagamentos)
-          e cadastro de CNPJ da Receita Federal. Atualizado em {dataLonga(r.atualizadoEm)}.
-        </p>
+        <p>Fontes: {ds.qualidade.fontes.length ? ds.qualidade.fontes.join('; ') : 'dados de exemplo'}. Atualizado em {dataLonga(r.atualizadoEm)}.</p>
+        {!ds.qualidade.pagamentos && (
+          <p>
+            A API da prefeitura não informa a data exata de cada gasto nem se ele já foi pago. Por isso os meses são estimados
+            e o andamento do pagamento não aparece. Isso muda quando os dados do Tribunal de Contas (TCE-RS) forem ligados.
+          </p>
+        )}
         <p>
           <a className="font-semibold text-marca underline underline-offset-2" href={ds.links.portal} target="_blank" rel="noopener noreferrer">Portal da Transparência oficial</a>
           {' e '}

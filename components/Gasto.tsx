@@ -1,13 +1,16 @@
 'use client';
 import { Check, ExternalLink, FileJson, Share2, Store } from 'lucide-react';
 import type { Alerta, Dataset, Gasto } from '@/lib/types';
-import { brl, dataCurta, dataLonga } from './format';
+import { brl, dataCurta, dataLonga, mesAno, mesCurto } from './format';
+import { useDados } from './Dados';
 import { CATEGORIAS, STATUS } from './labels';
 import { useNav } from './nav';
 import { cx, IconeCategoria, Selo, SeloSeveridade } from './ui';
 
 export function LinhaGasto({ g, aoAbrir, mostrarData = false }: { g: Gasto; aoAbrir: (g: Gasto) => void; mostrarData?: boolean }) {
   const st = STATUS[g.status];
+  const { qualidade } = useDados();
+  const aprox = qualidade.datas === 'aproximadas';
   return (
     <li>
       <button type="button" onClick={() => aoAbrir(g)} className="flex w-full items-start gap-3 px-4 py-3.5 text-left active:bg-slate-50">
@@ -17,7 +20,7 @@ export function LinhaGasto({ g, aoAbrir, mostrarData = false }: { g: Gasto; aoAb
           <span className="mt-0.5 line-clamp-2 block text-[14px] leading-snug text-suave">{g.descricao}</span>
           {(g.semLicitacao || g.alertas.length > 0 || mostrarData) && (
             <span className="mt-1.5 flex flex-wrap gap-1.5">
-              {mostrarData && <Selo>{dataCurta(g.data)}</Selo>}
+              {mostrarData && <Selo>{aprox ? `${mesCurto(g.data)}, aprox.` : dataCurta(g.data)}</Selo>}
               {g.semLicitacao && <Selo tom="atencao">Sem licitação</Selo>}
               {g.alertas.length > 0 && <Selo tom="alerta">{g.alertas.length === 1 ? '1 aviso' : `${g.alertas.length} avisos`}</Selo>}
             </span>
@@ -25,7 +28,9 @@ export function LinhaGasto({ g, aoAbrir, mostrarData = false }: { g: Gasto; aoAb
         </span>
         <span className="shrink-0 text-right">
           <span className="num block text-[15px] font-bold">{brl(g.reservado)}</span>
-          <span className={cx('mt-1 inline-block rounded-full px-2 py-0.5 text-[11.5px] font-semibold', st.classe)}>{st.curto}</span>
+          {qualidade.pagamentos
+            ? <span className={cx('mt-1 inline-block rounded-full px-2 py-0.5 text-[11.5px] font-semibold', st.classe)}>{st.curto}</span>
+            : <span className="num mt-1 block text-[12px] text-suave">nº {g.numero}</span>}
         </span>
       </button>
     </li>
@@ -44,8 +49,9 @@ function textoWhatsApp(g: Gasto, link: string | null, municipio: string) {
   return linhas.filter(Boolean).join('\n');
 }
 
-export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alertas: Alerta[]; ds: Pick<Dataset, 'links' | 'municipio' | 'origem'>; aoVerEmpresa?: (id: number) => void }) {
+export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alertas: Alerta[]; ds: Pick<Dataset, 'links' | 'municipio' | 'origem' | 'qualidade'>; aoVerEmpresa?: (id: number) => void }) {
   const cat = CATEGORIAS[g.categoria];
+  const q = ds.qualidade;
   const meus = alertas.filter((a) => g.alertas.includes(a.id));
   const etapas = [
     { nome: 'Reservado para pagar', valor: g.reservado, feito: true },
@@ -60,8 +66,10 @@ export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alert
       </div>
       <p className="num mt-3 text-[34px] font-extrabold leading-none tracking-[-0.03em]">{brl(g.reservado)}</p>
       <p className="mt-3 flex flex-wrap items-center gap-2 text-[14px] text-suave">
-        <span className={cx('rounded-full px-2.5 py-0.5 text-[13px] font-semibold', STATUS[g.status].classe)}>{STATUS[g.status].longo}</span>
-        <span>em {dataLonga(g.data)}</span>
+        {q.pagamentos
+          ? <><span className={cx('rounded-full px-2.5 py-0.5 text-[13px] font-semibold', STATUS[g.status].classe)}>{STATUS[g.status].longo}</span><span>em {dataLonga(g.data)}</span></>
+          : <><span className="rounded-full bg-slate-100 px-2.5 py-0.5 text-[13px] font-semibold text-slate-700">Reservado para pagar</span>
+              <span>{q.datas === 'aproximadas' ? `por volta de ${mesAno(g.data)}` : `em ${dataLonga(g.data)}`}</span></>}
       </p>
 
       <div className="mt-5 rounded-2xl bg-fundo p-4">
@@ -87,6 +95,13 @@ export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alert
         </div>
       ))}
 
+      {!q.pagamentos && (
+        <p className="mt-5 rounded-2xl bg-fundo p-4 text-[14px] leading-relaxed text-slate-600">
+          A API da prefeitura informa o valor reservado, mas não a data exata nem se já foi pago.
+          {q.datas === 'aproximadas' && ' O mês foi estimado pela numeração dos empenhos.'} O andamento aparece quando os dados do TCE-RS forem ligados.
+        </p>
+      )}
+      {q.pagamentos && <>
       <h3 className="mt-5 text-[13px] font-semibold text-suave">Andamento do pagamento</h3>
       <ol className="mt-2 space-y-0">
         {etapas.map((e, i) => (
@@ -102,16 +117,17 @@ export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alert
           </li>
         ))}
       </ol>
+      </>}
 
       <dl className="mt-5 divide-y divide-linha rounded-2xl border border-linha text-[14px]">
         {[
           ['Como foi comprado', (
             <span key="m" className="flex flex-col items-end gap-1">
-              <span>{g.licitacao ?? g.modalidade ?? (g.tipoCredor === 'FOLHA' || g.categoria === 'diarias' ? 'Não se aplica' : 'Não informado')}</span>
+              <span>{g.licitacao ?? g.modalidade ?? (g.tipoCredor === 'FOLHA' || g.categoria === 'diarias' ? 'Não se aplica' : q.modalidades === 'parciais' ? 'Não identificado nos dados abertos' : 'Não informado')}</span>
               {g.semLicitacao && <Selo tom="atencao">Compra sem licitação</Selo>}
             </span>
           )],
-          ['Secretaria', g.secretaria],
+          ...(q.secretarias ? [['Secretaria', g.secretaria]] : []),
           ['De onde veio o dinheiro', g.fonteRecurso || 'Não informado'],
           ['Número do empenho', `${g.numero}/${g.ano}`],
         ].map(([k, v]) => (
@@ -122,10 +138,12 @@ export function DetalheGasto({ g, alertas, ds, aoVerEmpresa }: { g: Gasto; alert
         ))}
       </dl>
 
-      <details className="mt-4 rounded-2xl bg-fundo px-4 py-3 text-[14px]">
-        <summary className="cursor-pointer font-semibold text-suave">Texto original do sistema da prefeitura</summary>
-        <p className="mt-2 break-words text-slate-600">{g.descricaoOriginal}</p>
-      </details>
+      {g.descricaoOriginal && (
+        <details className="mt-4 rounded-2xl bg-fundo px-4 py-3 text-[14px]">
+          <summary className="cursor-pointer font-semibold text-suave">Texto original do sistema da prefeitura</summary>
+          <p className="mt-2 break-words text-slate-600">{g.descricaoOriginal}</p>
+        </details>
+      )}
     </div>
   );
 }

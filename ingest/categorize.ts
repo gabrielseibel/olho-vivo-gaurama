@@ -6,7 +6,7 @@ import { semAcento } from './normalize';
 
 const POR_DESCRICAO: [Categoria, RegExp][] = [
   ['diarias', /\bdiarias?\b|\bdiaria de viagem/],
-  ['folha', /folha de pagamento|encargos patronais|obrigacoes patronais|13o salario|decimo terceiro|vencimentos e vantagens|contribuicao previdenciaria patronal/],
+  ['folha', /folha de pagamento|\bencargos\b|obrigacoes patronais|13o\.? ?sal|decimo terceiro|vencimentos e vantagens|contribuicao previdenciaria patronal|\bferias\b|rescis/],
   ['combustivel', /combustive|oleo diesel|\bdiesel\b|gasolina|etanol|\barla\b|lubrificante/],
   ['eventos', /\bshows?\b|\bfestas?\b|festival|\bevento|palco|sonorizacao|locacao de som|iluminacao (cenica|de palco)|\bbanda\b|apresentacao artistica|artistic|decoracao natalina|\bnatal\b|carnaval|rodeio|aniversario do municipio|\bflag\b/],
   ['obras', /paviment|calcament|asfalt|\bcbuq\b|pedra|brita|cascalho|construc|reforma|ampliac|\bponte\b|bueiro|hora[- ]?maquina|retroescavadeira|escavadeira|motoniveladora|patrola|drenagem|\bobras?\b|meio-fio|tubos de concreto/],
@@ -49,8 +49,8 @@ export const NOMES_CATEGORIA: Record<Categoria, string> = {
 // Itens que dá para comparar preço por unidade entre compras.
 // Exige descrição E unidade compatíveis (ex.: "retroescavadeira" só conta se for por hora).
 export const ITENS_COMPARAVEIS: { chave: string; nome: string; unidade: string; unidades: string[]; re: RegExp }[] = [
-  { chave: 'oleo-diesel-s10', nome: 'Óleo diesel S10', unidade: 'litro', unidades: ['L', 'LT', 'LTS', 'LITRO', 'LITROS'], re: /diesel.*s-?10|s-?10.*diesel/ },
-  { chave: 'gasolina-comum', nome: 'Gasolina comum', unidade: 'litro', unidades: ['L', 'LT', 'LTS', 'LITRO', 'LITROS'], re: /gasolina/ },
+  { chave: 'oleo-diesel-s10', nome: 'Óleo diesel S10', unidade: 'litro', unidades: ['L', 'LT', 'LTS', 'LITRO', 'LITROS'], re: /^(?!.*(lubrificante|filtro|mangueira|aditivo|arla)).*(diesel.*s-?10|s-?10.*diesel)/ },
+  { chave: 'gasolina-comum', nome: 'Gasolina comum', unidade: 'litro', unidades: ['L', 'LT', 'LTS', 'LITRO', 'LITROS'], re: /^(?!.*(oleo|lubrificante|filtro|motor|aditivo|2 tempos)).*gasolina/ },
   { chave: 'hora-retroescavadeira', nome: 'Hora de retroescavadeira', unidade: 'hora', unidades: ['H', 'HR', 'HRS', 'HORA', 'HORAS'], re: /horas?[- ]?maquina.*retroescavadeira/ },
   { chave: 'hora-escavadeira', nome: 'Hora de escavadeira hidráulica', unidade: 'hora', unidades: ['H', 'HR', 'HRS', 'HORA', 'HORAS'], re: /horas?[- ]?maquina.*(?<!retro)escavadeira hidr/ },
   { chave: 'brita-1', nome: 'Brita nº 1', unidade: 'm³', unidades: ['M3', 'M³', 'MT3'], re: /brita\s*(n\W*)?1\b/ },

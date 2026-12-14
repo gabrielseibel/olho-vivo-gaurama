@@ -5,3 +5,4 @@ preview-dist
 ingest/.cache
 .env
 *.tsbuildinfo
+next-env.d.ts

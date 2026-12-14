@@ -82,7 +82,7 @@ export function TelaEmpresas({ params }: { params: Params }) {
         )}
       </Cartao>
       <p className="mt-3 px-1 text-[13px] leading-relaxed text-suave">
-        Valores reservados (empenhados) em {ds.resumo.ano}. Toque numa empresa para ver o que já foi transferido, a data de abertura do CNPJ e cada gasto.
+        Valores reservados (empenhados) em {ds.resumo.ano}. Toque numa empresa para ver {ds.qualidade.pagamentos ? 'o que já foi transferido, ' : ''}a data de abertura do CNPJ e cada gasto.
       </p>
 
       <Detalhes p={pilha} />

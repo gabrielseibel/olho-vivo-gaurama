@@ -4,7 +4,7 @@ import { ChevronDown } from 'lucide-react';
 import type { Alerta } from '@/lib/types';
 import { useDados } from '../Dados';
 import { Detalhes, usePilha } from '../Detalhes';
-import { brl, brlCurto, dataCurta, int, MESES_CURTOS, pct } from '../format';
+import { brl, brlCurto, dataCurta, int, mesCurto, MESES_CURTOS, pct } from '../format';
 import { CATEGORIAS } from '../labels';
 import { normalizar } from '../search';
 import { Barra, Cartao, Chip, cx, IconeCategoria, SeloSeveridade, Titulo } from '../ui';
@@ -126,6 +126,7 @@ export function TelaRadar() {
             <p className="num text-[28px] font-extrabold tracking-[-0.02em]">{brl(diarias.total)}</p>
             <p className="text-[14px] text-suave">{int(diarias.qtd)} viagens</p>
           </div>
+          {diarias.porSecretaria.length > 0 && <>
           <h3 className="mt-4 text-[14px] font-semibold text-suave">Por secretaria</h3>
           <ul className="mt-2 space-y-2.5">
             {diarias.porSecretaria.map((s) => (
@@ -138,7 +139,8 @@ export function TelaRadar() {
               </li>
             ))}
           </ul>
-          <h3 className="mt-5 text-[14px] font-semibold text-suave">Destinos</h3>
+          </>}
+          {diarias.porDestino.length > 0 && <h3 className="mt-5 text-[14px] font-semibold text-suave">Destinos mais frequentes</h3>}
           <div className="mt-2 flex flex-wrap gap-1.5">
             {diarias.porDestino.map((d) => (
               <span key={d.destino} className="rounded-full border border-linha px-3 py-1 text-[13.5px]">
@@ -154,7 +156,9 @@ export function TelaRadar() {
                   <span className="text-[14.5px] font-semibold">{d.destino}</span>
                   <span className="num text-[14.5px] font-bold">{brl(d.valor)}</span>
                 </div>
-                <p className="text-[13.5px] leading-snug text-suave">{d.cargo.toLowerCase().replace(/^./, (c) => c.toUpperCase())}, {dataCurta(d.data)}. {d.motivo}.</p>
+                <p className="text-[13.5px] leading-snug text-suave">
+                  {d.cargo ? `${d.cargo.toLowerCase().replace(/^./, (c) => c.toUpperCase())}, ${dataCurta(d.data)}. ` : ds.qualidade.datas === 'aproximadas' ? `${mesCurto(d.data)}, aprox. ` : `${dataCurta(d.data)}. `}{d.motivo}.
+                </p>
               </li>
             ))}
           </ul>
@@ -202,7 +206,7 @@ export function TelaRadar() {
         </Cartao>
       </section>
 
-      <section aria-labelledby="aditivos">
+      {aditivos.length > 0 && <section aria-labelledby="aditivos">
         <Titulo id="aditivos">Aditivos de contrato</Titulo>
         <Cartao as="div">
           <ul className="divide-y divide-linha">
@@ -220,7 +224,7 @@ export function TelaRadar() {
             ))}
           </ul>
         </Cartao>
-      </section>
+      </section>}
 
       <section aria-labelledby="concentracao">
         <Titulo id="concentracao">Quanto do gasto de cada área foi para uma só empresa</Titulo>
