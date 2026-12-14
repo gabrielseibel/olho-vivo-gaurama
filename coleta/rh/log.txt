@@ -1,5 +1,5 @@
 == Relação de Servidores/Remunerações (padrão do portal: mês mais recente) ==
-  200   269940b 2.8s GET https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml
+  200   269940b 2.2s GET https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml
   remuneracao : paginador = Registros: 1 - 10 / 270 F P 1 2 3 4 5 6 7 8 9 10 N E Exibir:
    página first=0: 10 linhas, data-ri [0, 1, 2]...
    10/270
