@@ -3,7 +3,7 @@ name: Coletar dados brutos oficiais
 on:
   push:
     branches: [coleta]
-    paths: [scripts/coletar_rh.py, .github/workflows/coleta.yml]
+    paths: [scripts/coletar_rh.py, scripts/servidores.py, .github/workflows/coleta.yml]
   workflow_dispatch:
 
 permissions:
@@ -19,12 +19,12 @@ jobs:
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
-      - name: Coletar páginas de Recursos Humanos do portal
+      - name: Testar coleta da Câmara de Vereadores
         timeout-minutes: 20
         continue-on-error: true
         run: |
           pip install -q beautifulsoup4
-          python3 -u scripts/coletar_rh.py
+          python3 -u scripts/servidores.py --somente camara --saida coleta/rh/camara-teste.json --forcar
       - name: Salvar na branch coleta (mesmo se a coleta parar no meio)
         if: always()
         run: |
