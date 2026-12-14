@@ -1,22 +1,21 @@
 #!/usr/bin/env python3
-"""Coleta as páginas de Recursos Humanos do portal de Gaurama (roda no GitHub Actions).
+"""Coleta a relação de servidores e remunerações do portal de Gaurama (roda no GitHub Actions).
 
-Páginas: Relação de Servidores/Remunerações, Remuneração com Funções Gratificadas,
-Salários por Cargo e Estagiários. São páginas JSF/PrimeFaces: abre cada uma, salva o HTML,
-descreve formulários e botões e tenta a consulta (POST normal e AJAX) para ver a tabela.
-
-Privacidade: qualquer CPF que aparecer é mascarado antes de salvar.
+1. Relação de Servidores/Remunerações (folha do mês mais recente): todas as linhas da tabela.
+2. Detalhe de cada linha (expansão): só para identificar Função Gratificada (FG) e cargo em comissão.
+   Descontos pessoais (pensão, empréstimos etc.) NÃO são salvos; das rubricas só se guarda a contagem.
+3. Página de Funções Gratificadas em alguns meses, para ver se tem dados.
 """
-import http.cookiejar, json, os, re, ssl, time, urllib.parse, urllib.request
+import collections, http.cookiejar, json, os, re, ssl, time, urllib.parse, urllib.request
 from bs4 import BeautifulSoup
 
 OUT = 'coleta/rh'
 BASE = 'https://sistema.gaurama.rs.gov.br:8181/sys523/publico'
 UA = 'Mozilla/5.0 (X11; Linux x86_64) OlhoVivoGaurama/1.0 (+https://github.com/gabrielseibel/olho-vivo-gaurama)'
-PAGINAS = ['remuneracao', 'remuneracaoFG', 'rhSalarios', 'remuneracaoEstagiarios']
 os.makedirs(OUT, exist_ok=True)
 LOG = open(f'{OUT}/log.txt', 'w', encoding='utf-8')
 CPF = re.compile(r'\b(\d{3})[.\s]?(\d{3})[.\s]?(\d{3})-?(\d{2})\b')
+FG_RE = re.compile(r'fun[cç][aã]o gratif|gratifica[cç][aã]o (de|p/|por|pela)? ?fun|\bf\.? ?g\.?\b|\bfg ?\d|cargo em comiss|\bc\.?c\.?\b|\bcc ?\d|comissionad|fun[cç][aã]o de confian', re.I)
 
 
 def log(*a):
@@ -26,148 +25,152 @@ def log(*a):
     LOG.flush()
 
 
-def mascarar(txt):
-    return CPF.sub(lambda m: f'***.{m.group(2)}.{m.group(3)}-**', txt)
+def mascarar(t):
+    return CPF.sub(lambda m: f'***.{m.group(2)}.{m.group(3)}-**', t)
 
 
 jar = http.cookiejar.CookieJar()
 op = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar), urllib.request.HTTPSHandler(context=ssl.create_default_context()))
 
 
-def req(url, dados=None, ajax=False, referer=None):
-    h = {'User-Agent': UA, 'Accept': 'text/html,application/xhtml+xml,application/xml,*/*', 'Accept-Language': 'pt-BR'}
-    if referer:
-        h['Referer'] = referer
+def req(url, dados=None, ajax=False, silencioso=False):
+    h = {'User-Agent': UA, 'Accept': '*/*', 'Accept-Language': 'pt-BR', 'Referer': url}
     if ajax:
         h.update({'Faces-Request': 'partial/ajax', 'X-Requested-With': 'XMLHttpRequest'})
     corpo = urllib.parse.urlencode(dados).encode() if dados is not None else None
     if corpo:
         h['Content-Type'] = 'application/x-www-form-urlencoded; charset=UTF-8'
-    t0 = time.time()
-    try:
-        with op.open(urllib.request.Request(url, corpo, h), timeout=180) as r:
-            b = r.read()
-            ct = r.headers.get('Content-Type', '')
-            disp = r.headers.get('Content-Disposition', '')
-            log(f'  {r.status} {len(b):>9}b {time.time()-t0:.1f}s {ct} {disp} {"POST" if corpo else "GET"} {url}')
-            return b, ct, disp
-    except urllib.error.HTTPError as e:
-        b = e.read()
-        log(f'  HTTP {e.code} {url} :: {b[:300]!r}')
-        return b, '', ''
-    except Exception as e:
-        log(f'  ERRO {url} :: {e!r}')
-        return b'', '', ''
+    for t in range(3):
+        t0 = time.time()
+        try:
+            with op.open(urllib.request.Request(url, corpo, h), timeout=180) as r:
+                b = r.read().decode('utf-8', 'replace')
+                if not silencioso:
+                    log(f'  {r.status} {len(b):>8}b {time.time()-t0:.1f}s {"AJAX" if ajax else "POST" if corpo else "GET"} {url}')
+                return b
+        except Exception as e:
+            log(f'  ERRO {url} :: {e!r}')
+            time.sleep(4 * (t + 1))
+    return ''
 
 
-def texto(b):
-    return mascarar(b.decode('utf-8', 'replace'))
-
-
-def descrever(html):
+def campos(html, form='form1'):
     s = BeautifulSoup(html, 'html.parser')
-    forms = []
-    for f in s.find_all('form'):
-        campos = []
-        for el in f.find_all(['input', 'select', 'textarea', 'button', 'a']):
-            nome, id_ = el.get('name'), el.get('id')
-            if el.name == 'a' and not (el.get('onclick') or '').strip():
-                continue
-            d = {'tag': el.name, 'id': id_, 'name': nome, 'type': el.get('type'), 'value': (el.get('value') or '')[:80],
-                 'texto': el.get_text(' ', strip=True)[:80], 'onclick': (el.get('onclick') or '')[:400]}
-            if el.name == 'select':
-                d['opcoes'] = [(o.get('value'), o.get_text(strip=True), o.has_attr('selected')) for o in el.find_all('option')][:60]
-            campos.append(d)
-        forms.append({'id': f.get('id'), 'action': f.get('action'), 'campos': campos})
-    # widgets PrimeFaces declarados em script (selectOneMenu etc.)
-    widgets = re.findall(r'PrimeFaces\.cw\("(\w+)","([^"]+)",\{id:"([^"]+)"', html)
-    return forms, widgets
-
-
-def tabelas(html, n=8):
-    s = BeautifulSoup(html, 'html.parser')
-    out = []
-    for t in s.find_all('table'):
-        linhas = [[c.get_text(' ', strip=True) for c in tr.find_all(['th', 'td'])] for tr in t.find_all('tr')]
-        linhas = [l for l in linhas if any(l)]
-        if len(linhas) >= 2:
-            out.append({'id': t.get('id') or (t.find_parent(id=True) or {}).get('id'), 'linhas': len(linhas), 'amostra': linhas[:n]})
-    return out
-
-
-def campos_do_form(form_html):
-    s = BeautifulSoup(form_html, 'html.parser')
-    f = s.find('form')
-    dados = {}
+    f = s.find('form', id=form)
+    d = {}
     for el in f.find_all(['input', 'select', 'textarea']):
         n = el.get('name')
         if not n or el.get('type') in ('submit', 'button', 'image', 'reset', 'file'):
             continue
-        if el.get('type') in ('checkbox', 'radio') and not el.has_attr('checked'):
-            continue
         if el.name == 'select':
-            sel = el.find('option', selected=True) or el.find('option')
-            dados[n] = sel.get('value', sel.get_text(strip=True)) if sel else ''
+            o = el.find('option', selected=True) or el.find('option')
+            d[n] = o.get('value', '') if o else ''
         else:
-            dados[n] = el.get('value', '')
-    return dados
+            d[n] = el.get('value', '')
+    return d
 
 
-BOTOES = re.compile(r'consult|pesquis|busca|filtr|gerar|listar|exibir|visualiz|aplicar', re.I)
-EXPORT = re.compile(r'csv|xls|planilha|export|excel|json|xml', re.I)
+def atualizacao(xml, id_):
+    m = re.search(r'<update id="' + re.escape(id_) + r'"><!\[CDATA\[(.*?)\]\]></update>', xml, re.S)
+    return m.group(1) if m else ''
 
-resumo = {}
-req(f'{BASE}/index.xhtml')
-for p in PAGINAS:
-    log(f'== {p} ==')
-    url = f'{BASE}/{p}.xhtml'
-    b, ct, _ = req(url, referer=f'{BASE}/index.xhtml')
-    html = texto(b)
-    open(f'{OUT}/{p}.html', 'w', encoding='utf-8').write(html)
-    forms, widgets = descrever(html)
-    tabs = tabelas(html)
-    info = {'forms': [{'id': f['id'], 'action': f['action'], 'campos': [c for c in f['campos'] if c['tag'] != 'input' or c['type'] != 'hidden' or 'ViewState' in (c['name'] or '')]} for f in forms if f['id'] not in ('menuform',)],
-            'widgets': widgets, 'tabelas': tabs}
-    # tenta as consultas
-    tentativas = []
-    soup = BeautifulSoup(html, 'html.parser')
-    for f in soup.find_all('form'):
-        fid = f.get('id') or ''
-        if fid in ('menuform',) or not f.get('action'):
+
+def viewstate(xml, d):
+    m = re.search(r'<update id="[^"]*ViewState[^"]*"><!\[CDATA\[(.*?)\]\]>', xml, re.S)
+    if m:
+        d['javax.faces.ViewState'] = m.group(1)
+
+
+def linhas_tabela(html):
+    s = BeautifulSoup(html, 'html.parser')
+    out = []
+    for tr in s.find_all('tr', attrs={'data-ri': True}):
+        c = [td.get_text(' ', strip=True) for td in tr.find_all('td', recursive=False)]
+        out.append((int(tr['data-ri']), c))
+    return out
+
+
+def ajax_tabela(url, base, tbl, evento, extra):
+    d = dict(base)
+    d.update({'javax.faces.partial.ajax': 'true', 'javax.faces.source': tbl, 'javax.faces.partial.execute': tbl,
+              'javax.faces.partial.render': tbl, 'javax.faces.behavior.event': evento, 'javax.faces.partial.event': evento,
+              f'{tbl}_encodeFeature': 'true', f'{tbl}_skipChildren': 'true', 'form1': 'form1'})
+    d.update(extra)
+    return d
+
+
+def valor(t):
+    t = t.replace('R$', '').replace('\xa0', '').strip()
+    return float(t.replace('.', '').replace(',', '.')) if re.fullmatch(r'-?[\d.]+,\d{2}', t) else None
+
+
+def servidores(pagina, filtros=None, expandir=False, rotulo=''):
+    url = f'{BASE}/{pagina}.xhtml'
+    html = req(url)
+    base = campos(html)
+    if filtros:
+        d = dict(base); d.update(filtros); d['form1:btnPesquisar:btnPesquisar'] = 'form1:btnPesquisar:btnPesquisar'
+        html = req(url, d)
+        base = campos(html)
+    s = BeautifulSoup(html, 'html.parser')
+    pag = s.find(id='form1:tbl_paginator_bottom')
+    log(f'  {pagina} {rotulo}: paginador =', pag.get_text(" ", strip=True)[:60] if pag else '(sem)')
+    m = re.search(r'rowCount:(\d+)', html)
+    total = int(m.group(1)) if m else 0
+    if not total:
+        vazio = s.find(id='form1:tbl')
+        log('   sem linhas:', vazio.get_text(' ', strip=True)[:200] if vazio else '')
+        return []
+    xml = req(url, ajax_tabela(url, base, 'form1:tbl', 'page', {'form1:tbl_pagination': 'true', 'form1:tbl_first': '0', 'form1:tbl_rows': str(total)}), ajax=True)
+    viewstate(xml, base)
+    rows = linhas_tabela('<table>' + atualizacao(xml, 'form1:tbl') + '</table>')
+    log(f'   linhas recebidas: {len(rows)} de {total}')
+    lista = []
+    for ri, c in rows:
+        if len(c) < 8:
             continue
-        acao = urllib.parse.urljoin(url, f['action'])
-        base = campos_do_form(str(f))
-        for el in f.find_all(['button', 'input', 'a']):
-            rot = ' '.join([el.get_text(' ', strip=True), el.get('value') or '', el.get('title') or '', el.get('id') or ''])
-            if not el.get('id') or not (BOTOES.search(rot) or EXPORT.search(rot)):
+        lista.append({'ri': ri, 'nome': c[1], 'funcao': c[2], 'lotacao': c[3], 'regime': c[4], 'admissao': c[5], 'rescisao': c[6], 'proventos': valor(c[7])})
+    if not expandir:
+        return lista
+    rubricas = collections.Counter()
+    estrutura = None
+    for i, sv in enumerate(lista):
+        xml = req(url, ajax_tabela(url, base, 'form1:tbl', 'rowToggle', {'form1:tbl_rowExpansion': 'true', 'form1:tbl_expandedRowIndex': str(sv['ri'])}), ajax=True, silencioso=True)
+        viewstate(xml, base)
+        frag = BeautifulSoup(atualizacao(xml, 'form1:tbl'), 'html.parser')
+        if estrutura is None:  # só a forma (cabeçalhos e rótulos), sem valores e sem nome
+            estrutura = [[re.sub(r'[\d.,]+', '#', td.get_text(' ', strip=True))[:60] for td in tr.find_all(['th', 'td'])] for tr in frag.find_all('tr')][:60]
+        achados = []
+        for tr in frag.find_all('tr'):
+            c = [td.get_text(' ', strip=True) for td in tr.find_all(['td', 'th'])]
+            if len(c) < 2:
                 continue
-            bid = el['id']
-            nome = re.sub(r'\W+', '_', bid)[-40:]
-            # 1) POST normal (como o navegador sem AJAX)
-            d = dict(base); d[bid] = bid
-            r, ct2, disp = req(acao, d, referer=url)
-            arq = f'{p}__{nome}__post'
-            if 'html' in ct2 or not ct2:
-                t2 = texto(r); open(f'{OUT}/{arq}.html', 'w', encoding='utf-8').write(t2)
-                tentativas.append({'botao': rot[:120], 'modo': 'post', 'bytes': len(r), 'tabelas': tabelas(t2)})
-            else:
-                ext = 'csv' if 'csv' in ct2 or '.csv' in disp else 'xls' if 'excel' in ct2 or '.xls' in disp else 'bin'
-                conteudo = r
-                if ext == 'csv':
-                    conteudo = mascarar(r.decode('latin-1')).encode('utf-8')
-                open(f'{OUT}/{arq}.{ext}', 'wb').write(conteudo)
-                tentativas.append({'botao': rot[:120], 'modo': 'post', 'bytes': len(r), 'arquivo': f'{arq}.{ext}', 'tipo': ct2, 'disp': disp})
-            # 2) AJAX PrimeFaces
-            d = dict(base)
-            d.update({'javax.faces.partial.ajax': 'true', 'javax.faces.source': bid, 'javax.faces.partial.execute': '@all',
-                      'javax.faces.partial.render': '@all', bid: bid, fid: fid})
-            r, ct2, _ = req(acao, d, ajax=True, referer=url)
-            t2 = texto(r)
-            open(f'{OUT}/{p}__{nome}__ajax.xml', 'w', encoding='utf-8').write(t2)
-            tentativas.append({'botao': rot[:120], 'modo': 'ajax', 'bytes': len(r), 'tabelas': tabelas(t2)})
-            time.sleep(2)
-    info['tentativas'] = tentativas
-    resumo[p] = info
-    json.dump(resumo, open(f'{OUT}/resumo.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
-    time.sleep(3)
+            nums = [valor(x) for x in c]
+            rotulo_r = next((x for x, n in zip(c, nums) if n is None and re.search(r'[A-Za-zÀ-ú]{3}', x)), '')
+            if not rotulo_r:
+                continue
+            rubricas[rotulo_r[:60]] += 1
+            if FG_RE.search(rotulo_r):
+                achados.append({'rubrica': rotulo_r[:80], 'valores': [n for n in nums if n is not None]})
+        sv['fg'] = achados
+        if i % 25 == 0:
+            log(f'   expandidas {i+1}/{len(lista)}')
+        time.sleep(0.3)
+    json.dump(estrutura, open(f'{OUT}/expansao-estrutura.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    json.dump(rubricas.most_common(), open(f'{OUT}/rubricas.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+    return lista
+
+
+log('== Relação de Servidores/Remunerações (padrão do portal: mês mais recente) ==')
+lst = servidores('remuneracao', expandir=True)
+json.dump(lst, open(f'{OUT}/servidores-recente.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+log('   regimes:', collections.Counter(s['regime'] for s in lst).most_common())
+log('   com rubrica FG/CC:', sum(1 for s in lst if s.get('fg')))
+
+log('== Funções Gratificadas ==')
+for ano, mes in [(2026, 11), (2026, 10), (2026, 6), (2025, 12)]:
+    f = servidores('remuneracaoFG', {'form1:j_idt185_input': str(mes), 'form1:j_idt190_input': str(ano)}, rotulo=f'{mes}/{ano}')
+    if f:
+        json.dump(f, open(f'{OUT}/fg-{ano}-{mes:02d}.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0)
+        break
 log('== fim ==')
