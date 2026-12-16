@@ -1,0 +1,2939 @@
+{
+"referencia": "2025-01",
+"total": 227,
+"pessoas": [
+{
+"nome": "Adriana Regina Gehlen",
+"funcao": "Agente Administrativo Auxiliar",
+"lotacao": "SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+"regime": "Efetivo",
+"admissao": "05/05/1998",
+"rescisao": "",
+"bruto": 7523.76,
+"partes": {
+"salario": 3418.07,
+"adicionais": 888.7,
+"outros": 3216.99
+},
+"fg": []
+},
+{
+"nome": "Adriana Salete Ianke Rzeznik",
+"funcao": "Atendente de Creche",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Servidores Educ. Infantil - Creche - FUNDEB",
+"regime": "Efetivo",
+"admissao": "18/02/2019",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Alcir Elias De Morais",
+"funcao": "Conselheiro Tutelar",
+"lotacao": "CONSELHO TUTELAR/Conselho Tutelar",
+"regime": "Sem Enquadramento",
+"admissao": "10/01/2024",
+"rescisao": "",
+"bruto": 404.8,
+"partes": {
+"salario": 404.8
+},
+"fg": []
+},
+{
+"nome": "Aldemio José Dallagnol",
+"funcao": "Agente Administrativo Auxiliar",
+"lotacao": "GABINETE DO PREFEITO/Chefia de Gabinete - Livre",
+"regime": "Efetivo",
+"admissao": "22/07/2014",
+"rescisao": "",
+"bruto": 3408.0,
+"partes": {
+"salario": 3015.93,
+"adicionais": 392.07
+},
+"fg": []
+},
+{
+"nome": "Alecssander de Paris",
+"funcao": "Agente Administrativo Auxiliar - II",
+"lotacao": "SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+"regime": "Efetivo",
+"admissao": "03/01/2008",
+"rescisao": "",
+"bruto": 4115.41,
+"partes": {
+"salario": 1658.76,
+"adicionais": 298.58,
+"outros": 2158.07
+},
+"fg": []
+},
+{
+"nome": "Aliane Ströher Barbosa",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "15/06/2015",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Aline Mezalira",
+"funcao": "Psicólogo",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Demais Serv. Edu.- MDE",
+"regime": "Efetivo",
+"admissao": "16/07/2012",
+"rescisao": "",
+"bruto": 3195.08,
+"partes": {
+"salario": 2359.16,
+"adicionais": 235.92,
+"outros": 600.0
+},
+"fg": []
+},
+{
+"nome": "Alvadi Marcos Goronci",
+"funcao": "Operário",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Urbanos - Livre",
+"regime": "Efetivo",
+"admissao": "17/01/2011",
+"rescisao": "07/10/2026",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Alíssia Barberini",
+"funcao": "Nutricionista",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Merenda Escolar - Livre",
+"regime": "Efetivo",
+"admissao": "18/01/2012",
+"rescisao": "",
+"bruto": 4089.63,
+"partes": {
+"salario": 3619.14,
+"adicionais": 470.49
+},
+"fg": []
+},
+{
+"nome": "Ana Claudia Weirich",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Prof. Fundeb Fundamental",
+"regime": "Contrato Temporário",
+"admissao": "08/04/2024",
+"rescisao": "01/07/2025",
+"bruto": 3189.04,
+"partes": {
+"salario": 3189.04
+},
+"fg": []
+},
+{
+"nome": "Ana Julia Vedoy",
+"funcao": "Atendente de Creche Especial",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Cont. Emerg. Atendente de Creche",
+"regime": "Contrato Temporário",
+"admissao": "12/06/2023",
+"rescisao": "01/07/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Ana Paula Bernstein",
+"funcao": "Contínuo",
+"lotacao": "SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+"regime": "Efetivo",
+"admissao": "07/07/1994",
+"rescisao": "",
+"bruto": 2867.15,
+"partes": {
+"salario": 2312.22,
+"adicionais": 554.93
+},
+"fg": []
+},
+{
+"nome": "Anderson Cleiton Cambruzzi",
+"funcao": "Operador de Máquinas",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviarios - Cont. Emergencial",
+"regime": "Contrato Temporário",
+"admissao": "03/04/2023",
+"rescisao": "01/07/2025",
+"bruto": 3788.73,
+"partes": {
+"salario": 3015.97,
+"adicionais": 301.59,
+"extras": 471.17
+},
+"fg": []
+},
+{
+"nome": "Andrei Benito Nardelli",
+"funcao": "Secretário Municipal",
+"lotacao": "SECRETARIA MUNICIPAL DA FAZENDA, INDÚSTRIA E COMÉRCIO/Tributário - CC Livre",
+"regime": "Agente Político",
+"admissao": "02/01/2025",
+"rescisao": "",
+"bruto": 7240.33,
+"partes": {
+"salario": 7240.33
+},
+"fg": []
+},
+{
+"nome": "Andressa Lucia Borsa Dall Agnol",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Educação em Tempo Integral - Educação Infantil - Creche",
+"regime": "Efetivo",
+"admissao": "03/08/2015",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Andressa Paula Dias",
+"funcao": "Cargo em Comissão CC6",
+"lotacao": "GABINETE DO PREFEITO/Assessoria Jurídica - Livre",
+"regime": "Cargo em Comissão",
+"admissao": "02/01/2025",
+"rescisao": "",
+"bruto": 5830.79,
+"partes": {
+"salario": 5830.79
+},
+"fg": []
+},
+{
+"nome": "Andressa Sbardella Azzolini",
+"funcao": "Atendente de Creche",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Servidores Educ. Infantil - Creche - FUNDEB",
+"regime": "Efetivo",
+"admissao": "15/03/2018",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Andrieli de Paula",
+"funcao": "Atendente de Creche Especial",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Cont. Emerg. Atendente de Creche",
+"regime": "Contrato Temporário",
+"admissao": "10/06/2024",
+"rescisao": "01/01/2026",
+"bruto": 2781.36,
+"partes": {
+"salario": 2580.3,
+"adicionais": 201.06
+},
+"fg": []
+},
+{
+"nome": "Andriza Fátima Mazutti",
+"funcao": "Auxiliar de Serviços Gerais",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Cont. Temporário-Aux. de Serv. Gerais FUNDEB",
+"regime": "Contrato Temporário",
+"admissao": "06/05/2022",
+"rescisao": "01/07/2025",
+"bruto": 2312.21,
+"partes": {
+"salario": 2010.62,
+"adicionais": 301.59
+},
+"fg": []
+},
+{
+"nome": "André José Kraemer",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE/Contratos Emergencias",
+"regime": "Contrato Temporário",
+"admissao": "22/09/2021",
+"rescisao": "16/01/2026",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Andréia Clara Zilak",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Professores Educação Especial - Fundeb - Contrato Temporário",
+"regime": "Contrato Temporário",
+"admissao": "03/11/2021",
+"rescisao": "20/06/2026",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Antonio José da Silva",
+"funcao": "Cargo em Comissão CC3",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Secretaria - CC Livre",
+"regime": "Cargo em Comissão",
+"admissao": "07/01/2025",
+"rescisao": "",
+"bruto": 3217.0,
+"partes": {
+"salario": 3217.0
+},
+"fg": []
+},
+{
+"nome": "Antonio Luis Longo Weirich",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temp. - Motorista Fundeb",
+"regime": "Contrato Temporário",
+"admissao": "17/04/2023",
+"rescisao": "01/07/2025",
+"bruto": 2227.83,
+"partes": {
+"salario": 1749.24,
+"adicionais": 180.95,
+"extras": 297.64
+},
+"fg": []
+},
+{
+"nome": "Ariane Dysarz Zortea",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário - Prof Fundeb - Infantil - Pré-Escola",
+"regime": "Contrato Temporário",
+"admissao": "12/04/2023",
+"rescisao": "01/07/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Armin Schuster",
+"funcao": "Conselheiro Tutelar",
+"lotacao": "CONSELHO TUTELAR/Conselho Tutelar",
+"regime": "Sem Enquadramento",
+"admissao": "10/01/2024",
+"rescisao": "",
+"bruto": 1518.0,
+"partes": {
+"salario": 1518.0
+},
+"fg": []
+},
+{
+"nome": "Bartira Righetto Bussolo Souza",
+"funcao": "Odontólogo 40hs",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Atendimento Odont.-Recurso União",
+"regime": "Efetivo",
+"admissao": "26/09/2011",
+"rescisao": "",
+"bruto": 1619.2,
+"partes": {
+"salario": 1507.99,
+"adicionais": 111.21
+},
+"fg": []
+},
+{
+"nome": "Betina Desordi Iurkiewiecz",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário - Prof Fundeb - Infantil - Pré-Escola",
+"regime": "Contrato Temporário",
+"admissao": "31/07/2023",
+"rescisao": "01/07/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Bruna Kelly Madalós",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário - Prof Fundeb - Infantil - Pré-Escola",
+"regime": "Contrato Temporário",
+"admissao": "01/04/2024",
+"rescisao": "01/07/2025",
+"bruto": 3189.04,
+"partes": {
+"salario": 3189.04
+},
+"fg": []
+},
+{
+"nome": "Carmen Maria Mazutti",
+"funcao": "Merendeira",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Merendeira-Fundeb",
+"regime": "Contrato Temporário",
+"admissao": "08/03/2023",
+"rescisao": "02/02/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Cassiana Marcolin Fontana",
+"funcao": "Agente Administrativo Auxiliar",
+"lotacao": "SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE/Secretaria - Livre",
+"regime": "Efetivo",
+"admissao": "03/06/2015",
+"rescisao": "",
+"bruto": 3395.94,
+"partes": {
+"salario": 1809.56,
+"adicionais": 199.05,
+"gratificacoes": 1387.33
+},
+"fg": [
+"FG4 Controle Interno"
+]
+},
+{
+"nome": "Cassiane Salete Florek",
+"funcao": "Secretário Municipal",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Secretaria - ASPS",
+"regime": "Efetivo",
+"admissao": "11/09/2013",
+"rescisao": "",
+"bruto": 7490.0,
+"partes": {
+"salario": 7490.0
+},
+"fg": []
+},
+{
+"nome": "Cassiano Bruno Schuck",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temp. - Motorista Fundeb",
+"regime": "Contrato Temporário",
+"admissao": "28/03/2022",
+"rescisao": "01/05/2025",
+"bruto": 1407.43,
+"partes": {
+"salario": 971.8,
+"adicionais": 100.53,
+"outros": 335.1
+},
+"fg": []
+},
+{
+"nome": "Cassiano Comarella",
+"funcao": "Agente Comunitario de Saude",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Programa Saúde da Familia - União",
+"regime": "Contrato Temporário",
+"admissao": "07/03/2022",
+"rescisao": "01/07/2025",
+"bruto": 3217.03,
+"partes": {
+"salario": 3015.97,
+"adicionais": 201.06
+},
+"fg": []
+},
+{
+"nome": "Catia Lurdes Aberle",
+"funcao": "Cargo em Comissão CC3",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Museu Municipal Cc - Livre",
+"regime": "Cargo em Comissão",
+"admissao": "08/01/2025",
+"rescisao": "",
+"bruto": 3082.96,
+"partes": {
+"salario": 3082.96
+},
+"fg": []
+},
+{
+"nome": "Celso Antonio Florek",
+"funcao": "Zelador de Escola",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contr Temprário Zelador de Escola - Fundeb",
+"regime": "Contrato Temporário",
+"admissao": "01/03/2023",
+"rescisao": "01/07/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Chaiane Andressa Diehl",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário - Prof Fundeb - Infantil - Pré-Escola",
+"regime": "Contrato Temporário",
+"admissao": "21/02/2022",
+"rescisao": "16/05/2025",
+"bruto": 3189.04,
+"partes": {
+"outros": 3189.04
+},
+"fg": []
+},
+{
+"nome": "Cheila Freitas",
+"funcao": "Monitor Escolar",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Monitor - Fundeb",
+"regime": "Contrato Temporário",
+"admissao": "14/02/2022",
+"rescisao": "02/02/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Clarisse Maria Escher",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário - Prof Fundeb - Infantil - Pré-Escola",
+"regime": "Contrato Temporário",
+"admissao": "03/11/2021",
+"rescisao": "09/05/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Claudiomir José Saccomori",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviarios - Cont. Emergencial",
+"regime": "Contrato Temporário",
+"admissao": "12/04/2023",
+"rescisao": "08/12/2025",
+"bruto": 3216.99,
+"partes": {
+"salario": 2915.4,
+"adicionais": 301.59
+},
+"fg": []
+},
+{
+"nome": "Cledimara Daiane Manthey Zortéa",
+"funcao": "Agente Comunitario de Saude",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Agentes de Saúde - PACS - Rec 1604",
+"regime": "Efetivo",
+"admissao": "01/03/2016",
+"rescisao": "",
+"bruto": 3535.73,
+"partes": {
+"salario": 3116.51,
+"adicionais": 419.22
+},
+"fg": []
+},
+{
+"nome": "Cleonice Terezinha Diehl",
+"funcao": "Atendente de Creche",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Servidores Educ. Infantil - Creche - FUNDEB",
+"regime": "Efetivo",
+"admissao": "15/05/2006",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Cristina Mikulski Novakoski",
+"funcao": "Cargo em Comissão CC2",
+"lotacao": "SECRETARIA MUN. DA ASSISTÊNCIA SOCIAL, TRABALHO E HABITAÇÃO/Secretaria CC - Livre",
+"regime": "Cargo em Comissão",
+"admissao": "02/01/2025",
+"rescisao": "",
+"bruto": 2429.51,
+"partes": {
+"salario": 2429.51
+},
+"fg": []
+},
+{
+"nome": "Daiana Fátima Solletti Chiaparini",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "13/03/2017",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Debora Manfredi",
+"funcao": "Agente Administrativo Auxiliar",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Demais Serv. Edu.- MDE",
+"regime": "Efetivo",
+"admissao": "05/03/2012",
+"rescisao": "",
+"bruto": 1604.47,
+"partes": {
+"salario": 1407.43,
+"adicionais": 197.04
+},
+"fg": []
+},
+{
+"nome": "Denise Fatima Goronsi",
+"funcao": "Agente Comunitario de Saude",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Agentes de Saúde - PACS - Rec 1604",
+"regime": "Efetivo",
+"admissao": "31/03/2016",
+"rescisao": "",
+"bruto": 4440.51,
+"partes": {
+"salario": 3116.51,
+"adicionais": 419.22,
+"outros": 904.78
+},
+"fg": []
+},
+{
+"nome": "Denise Fátima Desordi",
+"funcao": "Enfermeiro",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Contrato Emergencial-Prof. Saúde ASPS",
+"regime": "Contrato Temporário",
+"admissao": "24/01/2023",
+"rescisao": "01/07/2025",
+"bruto": 6434.08,
+"partes": {
+"salario": 6233.02,
+"adicionais": 201.06
+},
+"fg": []
+},
+{
+"nome": "Dirceu Angelo Colling",
+"funcao": "Operador de Máquinas",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviários - Livre",
+"regime": "Efetivo",
+"admissao": "02/07/2013",
+"rescisao": "",
+"bruto": 3808.16,
+"partes": {
+"salario": 3217.04,
+"adicionais": 591.12
+},
+"fg": []
+},
+{
+"nome": "Disiree De Geroni Jorjio",
+"funcao": "Cargo em Comissão CC2",
+"lotacao": "SECRETARIA MUN. DA ASSISTÊNCIA SOCIAL, TRABALHO E HABITAÇÃO/Secretaria CC - Livre",
+"regime": "Cargo em Comissão",
+"admissao": "02/01/2025",
+"rescisao": "",
+"bruto": 2429.51,
+"partes": {
+"salario": 2429.51
+},
+"fg": []
+},
+{
+"nome": "Douglas Giovani Baggio",
+"funcao": "Agente Administrativo Auxiliar",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Tem. Agente Adm. Auxiliar - MDE",
+"regime": "Contrato Temporário",
+"admissao": "06/06/2023",
+"rescisao": "11/06/2025",
+"bruto": 1263.34,
+"partes": {
+"salario": 1263.34
+},
+"fg": []
+},
+{
+"nome": "Dulce Teresinha de Paris",
+"funcao": "Merendeira",
+"lotacao": "SECRETARIA MUN. DA ASSISTÊNCIA SOCIAL, TRABALHO E HABITAÇÃO/Contrato Emergêncial",
+"regime": "Contrato Temporário",
+"admissao": "17/04/2023",
+"rescisao": "05/03/2025",
+"bruto": 686.96,
+"partes": {
+"salario": 686.96
+},
+"fg": []
+},
+{
+"nome": "ELIEZER VAGNER ZANATTA",
+"funcao": "Prefeito",
+"lotacao": "GABINETE DO PREFEITO/Prefeito Vice-Pref. Livre",
+"regime": "Agente Político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 18486.92,
+"partes": {
+"salario": 18486.92
+},
+"fg": []
+},
+{
+"nome": "Edgar Saccomori",
+"funcao": "Operador de Máquinas",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviarios - Cont. Emergencial",
+"regime": "Contrato Temporário",
+"admissao": "14/09/2023",
+"rescisao": "01/07/2025",
+"bruto": 3317.52,
+"partes": {
+"salario": 3015.93,
+"adicionais": 301.59
+},
+"fg": []
+},
+{
+"nome": "Edinéia Clara Diehl Maito",
+"funcao": "Atendente de Creche Especial",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Cont. Emerg. Atendente de Creche",
+"regime": "Contrato Temporário",
+"admissao": "13/03/2023",
+"rescisao": "01/07/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Elder Paulo Sirena",
+"funcao": "Operador de Máquinas",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviários - Livre",
+"regime": "Efetivo",
+"admissao": "15/07/2009",
+"rescisao": "",
+"bruto": 692.87,
+"partes": {
+"salario": 201.06,
+"adicionais": 46.25,
+"outros": 445.56
+},
+"fg": []
+},
+{
+"nome": "Eliane Cristina Baldissera",
+"funcao": "Auxiliar de Biblioteca (Função Original da Readaptação - Técnico em Enfermagem)",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Biblioteca Municipal - Livre",
+"regime": "Efetivo",
+"admissao": "11/06/2008",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Eliane Luisa De David",
+"funcao": "Assistente Social",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Posto de Saúde - ASPS",
+"regime": "Efetivo",
+"admissao": "02/01/2012",
+"rescisao": "",
+"bruto": 5656.61,
+"partes": {
+"salario": 2680.86,
+"adicionais": 294.89,
+"extras": 2680.86
+},
+"fg": []
+},
+{
+"nome": "Elias Seibt",
+"funcao": "Secretário Municipal",
+"lotacao": "SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE/Secretaria - CC Livre",
+"regime": "Agente Político",
+"admissao": "02/01/2025",
+"rescisao": "",
+"bruto": 7240.33,
+"partes": {
+"salario": 7240.33
+},
+"fg": []
+},
+{
+"nome": "Elisa Ana Goronci",
+"funcao": "Agente Comunitario de Saude",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Agentes de Saúde - PACS - Rec 1604",
+"regime": "Efetivo",
+"admissao": "27/04/2009",
+"rescisao": "",
+"bruto": 3868.49,
+"partes": {
+"salario": 3217.04,
+"adicionais": 651.45
+},
+"fg": []
+},
+{
+"nome": "Elisangela Nicolli",
+"funcao": "Atendente de Creche",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Servidores Educ. Infantil - Creche - FUNDEB",
+"regime": "Efetivo",
+"admissao": "01/09/2010",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Elisete Do Nascimento",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário - Prof Fundeb - Infantil - Pré-Escola",
+"regime": "Contrato Temporário",
+"admissao": "26/04/2023",
+"rescisao": "02/02/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Elmar Luis Kujava",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Motorista - Contrato Emergencial",
+"regime": "Contrato Temporário",
+"admissao": "07/03/2022",
+"rescisao": "01/07/2025",
+"bruto": 4825.49,
+"partes": {
+"salario": 2915.4,
+"adicionais": 301.59,
+"outros": 1608.5
+},
+"fg": []
+},
+{
+"nome": "Elsa Márcia Zanette da Cruz",
+"funcao": "Operário",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Urbanos - Livre",
+"regime": "Efetivo",
+"admissao": "26/05/2008",
+"rescisao": "",
+"bruto": 5056.72,
+"partes": {
+"salario": 2211.69,
+"adicionais": 2845.03
+},
+"fg": []
+},
+{
+"nome": "Everson Roberto Burggraf",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Transporte Escolar - MDE Infantil",
+"regime": "Efetivo",
+"admissao": "26/05/2008",
+"rescisao": "",
+"bruto": 6171.62,
+"partes": {
+"salario": 1869.89,
+"adicionais": 3577.91,
+"outros": 723.82
+},
+"fg": []
+},
+{
+"nome": "Fabiane Elizabete Bitencourt da Silva",
+"funcao": "Atendente de Creche Especial",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temp Atendente de Creche-Fundeb",
+"regime": "Contrato Temporário",
+"admissao": "04/05/2023",
+"rescisao": "01/07/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Fabiola Ferrarini",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "03/10/2001",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Fabiula Gedoz",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário - Prof Fundeb - Infantil - Pré-Escola",
+"regime": "Contrato Temporário",
+"admissao": "10/02/2023",
+"rescisao": "15/05/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Fernanda Gedoz",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Professores - Educação Infantil Pré-Escola - Fundeb",
+"regime": "Efetivo",
+"admissao": "29/02/2016",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Fernanda Nunes Scharff Scariot",
+"funcao": "Cargo em Comissão CC5 - Sec. de Educação",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Secretaria - CC MDE",
+"regime": "Cargo em Comissão",
+"admissao": "02/01/2025",
+"rescisao": "01/02/2026",
+"bruto": 5520.41,
+"partes": {
+"salario": 5520.41
+},
+"fg": []
+},
+{
+"nome": "Fernando Alberton",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Transporte Escolar - MDE Infantil",
+"regime": "Efetivo",
+"admissao": "17/01/2012",
+"rescisao": "",
+"bruto": 304.11,
+"partes": {
+"outros": 304.11
+},
+"fg": []
+},
+{
+"nome": "Fernando Luiz Mazutti",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviários - Livre",
+"regime": "Efetivo",
+"admissao": "15/03/2012",
+"rescisao": "",
+"bruto": 1782.75,
+"partes": {
+"salario": 1005.31,
+"adicionais": 241.27,
+"outros": 536.17
+},
+"fg": []
+},
+{
+"nome": "Flavio Luiz Mazutti",
+"funcao": "Operador de Máquinas",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviarios - Cont. Emergencial",
+"regime": "Contrato Temporário",
+"admissao": "27/07/2022",
+"rescisao": "01/07/2025",
+"bruto": 3317.52,
+"partes": {
+"salario": 3015.93,
+"adicionais": 301.59
+},
+"fg": []
+},
+{
+"nome": "Franciele Paula Saccomori",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "30/06/2008",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Francilene Karem Braggio Chiossi",
+"funcao": "Cargo em Comissão CC2",
+"lotacao": "GABINETE DO PREFEITO/Chefia de Gabinete - Livre",
+"regime": "Cargo em Comissão",
+"admissao": "06/01/2025",
+"rescisao": "",
+"bruto": 2680.83,
+"partes": {
+"salario": 2680.83
+},
+"fg": []
+},
+{
+"nome": "GILMAR JOSÉ SACCOMORI",
+"funcao": "Vice-Prefeito",
+"lotacao": "GABINETE DO PREFEITO/Prefeito Vice-Pref. Livre",
+"regime": "Agente Político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 9243.46,
+"partes": {
+"salario": 9243.46
+},
+"fg": []
+},
+{
+"nome": "Gabriela Lorenz",
+"funcao": "Fisioterapeuta",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Contrato Emergencial - ASPS",
+"regime": "Contrato Temporário",
+"admissao": "09/04/2024",
+"rescisao": "21/08/2025",
+"bruto": 6434.08,
+"partes": {
+"salario": 6233.02,
+"adicionais": 201.06
+},
+"fg": []
+},
+{
+"nome": "Gelson Saccomori",
+"funcao": "Agente Sanitário",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Vigilancia Epidemiológica",
+"regime": "Efetivo",
+"admissao": "19/05/2008",
+"rescisao": "",
+"bruto": 2775.67,
+"partes": {
+"salario": 2285.42,
+"adicionais": 490.25
+},
+"fg": []
+},
+{
+"nome": "Gelson Teodoro",
+"funcao": "Secretário Municipal",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Secretaria - Livre",
+"regime": "Agente Político",
+"admissao": "02/01/2025",
+"rescisao": "",
+"bruto": 7240.33,
+"partes": {
+"salario": 7240.33
+},
+"fg": []
+},
+{
+"nome": "Gisele Carla May",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "14/02/2019",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Glaucia Albina Desordi Azzolini",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário - Prof Fundeb - Infantil - Pré-Escola",
+"regime": "Contrato Temporário",
+"admissao": "03/11/2021",
+"rescisao": "21/05/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Graciela Fátima de Paris",
+"funcao": "Cargo em Comissão CC3",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Posto de Saúde - CC ASPS",
+"regime": "Cargo em Comissão",
+"admissao": "02/01/2025",
+"rescisao": "",
+"bruto": 3887.21,
+"partes": {
+"salario": 3887.21
+},
+"fg": []
+},
+{
+"nome": "Graciela Walquiria Müller",
+"funcao": "Atendente de Creche",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Servidores Educ. Infantil - Creche - FUNDEB",
+"regime": "Efetivo",
+"admissao": "15/06/2015",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Graciele Delevatti",
+"funcao": "Agente Comunitario de Saude",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Agentes de Saúde - PACS - Rec 1604",
+"regime": "Efetivo",
+"admissao": "14/10/2013",
+"rescisao": "",
+"bruto": 3707.63,
+"partes": {
+"salario": 3217.04,
+"adicionais": 490.59
+},
+"fg": []
+},
+{
+"nome": "Graciella Fernanda Herek",
+"funcao": "Cargo em Comissão CC4",
+"lotacao": "SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE/Vigilancia Sanitaria - CC Livre",
+"regime": "Cargo em Comissão",
+"admissao": "03/01/2025",
+"rescisao": "",
+"bruto": 4409.97,
+"partes": {
+"salario": 4409.97
+},
+"fg": []
+},
+{
+"nome": "Ieda Maria Maito",
+"funcao": "Conselheiro Tutelar",
+"lotacao": "CONSELHO TUTELAR/Conselho Tutelar",
+"regime": "Sem Enquadramento",
+"admissao": "10/01/2025",
+"rescisao": "11/03/2025",
+"bruto": 1062.6,
+"partes": {
+"salario": 1062.6
+},
+"fg": []
+},
+{
+"nome": "Ilario Ziemniczak",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviários - Livre",
+"regime": "Efetivo",
+"admissao": "10/04/2018",
+"rescisao": "",
+"bruto": 5086.86,
+"partes": {
+"salario": 3015.93,
+"adicionais": 663.5,
+"outros": 1407.43
+},
+"fg": []
+},
+{
+"nome": "Ilda Maria Kowalski Mazutti",
+"funcao": "Auxiliar de Serviços Gerais",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Contrato Emergencial - ASPS",
+"regime": "Contrato Temporário",
+"admissao": "02/03/2022",
+"rescisao": "13/05/2025",
+"bruto": 2312.21,
+"partes": {
+"salario": 2010.62,
+"adicionais": 301.59
+},
+"fg": []
+},
+{
+"nome": "Isabel Boller",
+"funcao": "Operário",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Urbanos - Livre",
+"regime": "Efetivo",
+"admissao": "01/09/2010",
+"rescisao": "",
+"bruto": 3783.99,
+"partes": {
+"salario": 2211.69,
+"adicionais": 566.99,
+"outros": 1005.31
+},
+"fg": []
+},
+{
+"nome": "Ivandra Carlas Gobatto Ziembicki",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Educação em Tempo Integral - Educação Infantil - Creche",
+"regime": "Efetivo",
+"admissao": "02/05/1995",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Ivandra Carlas Gobatto Ziembicki",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Educação em Tempo Integral - Educação Infantil - Creche",
+"regime": "Efetivo",
+"admissao": "03/04/2000",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Ivete Fátima Saccomori",
+"funcao": "Cargo em Comissão CC2",
+"lotacao": "SECRETARIA MUN. DA ASSISTÊNCIA SOCIAL, TRABALHO E HABITAÇÃO/Secretaria CC - Livre",
+"regime": "Cargo em Comissão",
+"admissao": "13/01/2025",
+"rescisao": "04/05/2025",
+"bruto": 1930.2,
+"partes": {
+"salario": 1930.2
+},
+"fg": []
+},
+{
+"nome": "Ivone Fátima Kujava",
+"funcao": "Agente Administrativo Auxiliar",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Secretaria - MDE",
+"regime": "Contrato Temporário",
+"admissao": "19/04/2023",
+"rescisao": "01/07/2025",
+"bruto": 2915.4,
+"partes": {
+"salario": 2915.4
+},
+"fg": []
+},
+{
+"nome": "Jaime Zortea",
+"funcao": "Operador de Máquinas",
+"lotacao": "SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE/Patrulha Agricola - Livre",
+"regime": "Efetivo",
+"admissao": "01/03/2006",
+"rescisao": "01/10/2025",
+"bruto": 5237.96,
+"partes": {
+"salario": 3418.12,
+"adicionais": 985.21,
+"extras": 834.63
+},
+"fg": []
+},
+{
+"nome": "Jaqueline Bebber",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Educação em Tempo Integral - Educação Infantil - Creche",
+"regime": "Efetivo",
+"admissao": "01/03/2005",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Joel Alberton",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUN. DA ASSISTÊNCIA SOCIAL, TRABALHO E HABITAÇÃO/Assistência Social - Livre",
+"regime": "Efetivo",
+"admissao": "01/02/1995",
+"rescisao": "",
+"bruto": 52.43,
+"partes": {
+"outros": 52.43
+},
+"fg": []
+},
+{
+"nome": "Jonas Paolo Arsego",
+"funcao": "Cargo em Comissão CC4",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Posto de Saúde - CC ASPS",
+"regime": "Cargo em Comissão",
+"admissao": "02/01/2025",
+"rescisao": "",
+"bruto": 4567.47,
+"partes": {
+"salario": 4567.47
+},
+"fg": []
+},
+{
+"nome": "Jorge Luis da Silva",
+"funcao": "Operador de Máquinas",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviarios - Cont. Emergencial",
+"regime": "Contrato Temporário",
+"admissao": "14/09/2023",
+"rescisao": "01/07/2025",
+"bruto": 3317.52,
+"partes": {
+"salario": 3015.93,
+"adicionais": 301.59
+},
+"fg": []
+},
+{
+"nome": "Josilca Fátima Zen",
+"funcao": "Atendente de Creche Especial",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temp Atendente de Creche-Fundeb",
+"regime": "Contrato Temporário",
+"admissao": "13/02/2023",
+"rescisao": "01/07/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "José Melito",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "03/04/2000",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Jozitania Mascarello",
+"funcao": "Agente Comunitario de Saude",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Agentes de Saúde - PACS - Rec 1604",
+"regime": "Efetivo",
+"admissao": "06/07/2017",
+"rescisao": "",
+"bruto": 3367.83,
+"partes": {
+"salario": 3015.97,
+"adicionais": 351.86
+},
+"fg": []
+},
+{
+"nome": "João Carlos Lopes",
+"funcao": "Conselheiro Tutelar",
+"lotacao": "CONSELHO TUTELAR/Conselho Tutelar",
+"regime": "Sem Enquadramento",
+"admissao": "15/01/2024",
+"rescisao": "",
+"bruto": 1518.0,
+"partes": {
+"salario": 1518.0
+},
+"fg": []
+},
+{
+"nome": "João Dimas Beviláqua",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Motorista - Contrato Emergencial",
+"regime": "Contrato Temporário",
+"admissao": "17/11/2022",
+"rescisao": "01/07/2025",
+"bruto": 4825.49,
+"partes": {
+"salario": 2915.4,
+"adicionais": 301.59,
+"outros": 1608.5
+},
+"fg": []
+},
+{
+"nome": "Juliana Link de Paris",
+"funcao": "Visitador Domiciliar - PIM",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Visitador Domiciliar - PIM",
+"regime": "Celetista",
+"admissao": "03/06/2024",
+"rescisao": "",
+"bruto": 1583.0,
+"partes": {
+"salario": 1518.0,
+"outros": 65.0
+},
+"fg": []
+},
+{
+"nome": "Juliana Léa Bonkoski",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário - Prof Fundeb - Infantil - Pré-Escola",
+"regime": "Contrato Temporário",
+"admissao": "14/02/2022",
+"rescisao": "13/05/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Juliane Olkoski",
+"funcao": "Monitor Escolar",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Monitor - Fundeb",
+"regime": "Contrato Temporário",
+"admissao": "22/02/2024",
+"rescisao": "10/02/2025",
+"bruto": 2312.22,
+"partes": {
+"salario": 2312.22
+},
+"fg": []
+},
+{
+"nome": "Juliane Salete Hojnowski Munaro",
+"funcao": "Secretário Municipal",
+"lotacao": "SECRETARIA MUN. DA ASSISTÊNCIA SOCIAL, TRABALHO E HABITAÇÃO/Secretaria CC - Livre",
+"regime": "Cargo em Comissão",
+"admissao": "02/01/2025",
+"rescisao": "01/08/2025",
+"bruto": 7240.33,
+"partes": {
+"salario": 7240.33
+},
+"fg": []
+},
+{
+"nome": "Juliano José Adamcy Skowronski",
+"funcao": "Operário",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Urbanos - Livre",
+"regime": "Efetivo",
+"admissao": "01/07/2005",
+"rescisao": "",
+"bruto": 2949.42,
+"partes": {
+"salario": 2111.16,
+"adicionais": 428.26,
+"extras": 410.0
+},
+"fg": []
+},
+{
+"nome": "Juscelino Oziemblowski",
+"funcao": "Agente Comunitario de Saude",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Agentes de Saúde - PACS - Rec 1604",
+"regime": "Efetivo",
+"admissao": "15/07/2009",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Karoline Nicknig Desordi",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário - Prof Fundeb - Infantil - Pré-Escola",
+"regime": "Contrato Temporário",
+"admissao": "14/02/2022",
+"rescisao": "01/07/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Leandra Denise Boller",
+"funcao": "Técnico em Enfermagem",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Servidores Enfermagem - Recurso 1600",
+"regime": "Efetivo",
+"admissao": "12/03/2012",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Leandro Eduardo Ryl",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviarios - Cont. Emergencial",
+"regime": "Contrato Temporário",
+"admissao": "12/04/2023",
+"rescisao": "02/06/2025",
+"bruto": 3307.36,
+"partes": {
+"salario": 2915.4,
+"adicionais": 301.59,
+"extras": 90.37
+},
+"fg": []
+},
+{
+"nome": "Leandro Márcio Hartmann",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE/Contratos Emergencias",
+"regime": "Contrato Temporário",
+"admissao": "01/08/2023",
+"rescisao": "01/07/2025",
+"bruto": 2647.7,
+"partes": {
+"salario": 2376.27,
+"adicionais": 271.43
+},
+"fg": []
+},
+{
+"nome": "Leonardo Coppini",
+"funcao": "Cargo em Comissão CC3",
+"lotacao": "SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO/Cargos em Comissão - Livre",
+"regime": "Cargo em Comissão",
+"admissao": "20/01/2025",
+"rescisao": "01/10/2025",
+"bruto": 1474.46,
+"partes": {
+"salario": 1474.46
+},
+"fg": []
+},
+{
+"nome": "Leonardo Frizzo Weirich",
+"funcao": "Cargo em Comissão CC3",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Secretaria - CC MDE",
+"regime": "Cargo em Comissão",
+"admissao": "02/01/2025",
+"rescisao": "",
+"bruto": 3887.21,
+"partes": {
+"salario": 3887.21
+},
+"fg": []
+},
+{
+"nome": "Leonir Maria Lorenz",
+"funcao": "Auxiliar de Serviços Gerais",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Demais Serv. Edu.- MDE",
+"regime": "Efetivo",
+"admissao": "10/07/2014",
+"rescisao": "01/10/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Leticia Saccomori",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "01/07/2015",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Lilian Denise da Silva Soares de Andrades",
+"funcao": "Secretário Municipal",
+"lotacao": "SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+"regime": "Efetivo",
+"admissao": "10/12/2012",
+"rescisao": "",
+"bruto": 4433.44,
+"partes": {
+"salario": 3116.48,
+"adicionais": 311.65,
+"gratificacoes": 1005.31
+},
+"fg": [
+"Função Gratificada - FG2"
+]
+},
+{
+"nome": "Lilian Falcão Stürmer dos Santos",
+"funcao": "Psicólogo",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Posto de Saúde - ASPS",
+"regime": "Efetivo",
+"admissao": "01/07/2014",
+"rescisao": "",
+"bruto": 6840.23,
+"partes": {
+"salario": 6333.55,
+"adicionais": 506.68
+},
+"fg": []
+},
+{
+"nome": "Lindamir Fátima da Cunha",
+"funcao": "Auxiliar de Serviços Gerais",
+"lotacao": "SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO/Administração - Livre",
+"regime": "Efetivo",
+"admissao": "12/05/2003",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Lisiane Fátima Seibel Saldanha",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Prof. Fundeb Fundamental",
+"regime": "Contrato Temporário",
+"admissao": "17/06/2024",
+"rescisao": "01/07/2025",
+"bruto": 3189.04,
+"partes": {
+"salario": 3189.04
+},
+"fg": []
+},
+{
+"nome": "Lisiane Sabala Blans",
+"funcao": "Agente Sanitário",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Vigilância Sanitária - Contrato Emergencial",
+"regime": "Contrato Temporário",
+"admissao": "12/07/2023",
+"rescisao": "15/07/2025",
+"bruto": 3116.46,
+"partes": {
+"salario": 2915.4,
+"adicionais": 201.06
+},
+"fg": []
+},
+{
+"nome": "Luana Aparecida Dezordi Lazarotto",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "04/12/2018",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Luane Zortea Cadore",
+"funcao": "Cargo em Comissão CC3",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Secretaria - CC Livre",
+"regime": "Cargo em Comissão",
+"admissao": "06/01/2025",
+"rescisao": "",
+"bruto": 3351.04,
+"partes": {
+"salario": 3351.04
+},
+"fg": []
+},
+{
+"nome": "Luciana Jacqueline Parmigiani De Gregori",
+"funcao": "Fiscal",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Secretaria - Livre",
+"regime": "Efetivo",
+"admissao": "28/09/2011",
+"rescisao": "",
+"bruto": 2070.9,
+"partes": {
+"salario": 1400.76,
+"adicionais": 154.08,
+"outros": 516.06
+},
+"fg": []
+},
+{
+"nome": "Luciano Bezerra dos Santos",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviarios - Cont. Emergencial",
+"regime": "Contrato Temporário",
+"admissao": "15/02/2024",
+"rescisao": "08/05/2025",
+"bruto": 3216.99,
+"partes": {
+"salario": 2915.4,
+"adicionais": 301.59
+},
+"fg": []
+},
+{
+"nome": "Luiza Ivete Berlanda Jabuonski",
+"funcao": "Cargo em Comissão CC3",
+"lotacao": "SECRETARIA MUN. DA ASSISTÊNCIA SOCIAL, TRABALHO E HABITAÇÃO/Secretaria CC - Livre",
+"regime": "Cargo em Comissão",
+"admissao": "02/01/2025",
+"rescisao": "05/04/2026",
+"bruto": 3887.21,
+"partes": {
+"salario": 3887.21
+},
+"fg": []
+},
+{
+"nome": "Lurdes Ivete Gemniczak",
+"funcao": "Atendente de Creche",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Servidores Educ. Infantil - Creche - FUNDEB",
+"regime": "Efetivo",
+"admissao": "02/03/2009",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Lurdes Salete Dal Bello",
+"funcao": "Assistente Social",
+"lotacao": "SECRETARIA MUN. DA ASSISTÊNCIA SOCIAL, TRABALHO E HABITAÇÃO/Assistência Social - Livre",
+"regime": "Efetivo",
+"admissao": "27/08/2012",
+"rescisao": "",
+"bruto": 4423.42,
+"partes": {
+"salario": 4021.29,
+"adicionais": 402.13
+},
+"fg": []
+},
+{
+"nome": "Marcelo José da Silva Muller",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Posto de Saúde - ASPS",
+"regime": "Efetivo",
+"admissao": "27/06/2008",
+"rescisao": "",
+"bruto": 3435.67,
+"partes": {
+"salario": 1662.12,
+"adicionais": 410.17,
+"outros": 1363.38
+},
+"fg": []
+},
+{
+"nome": "Marciela Nesello",
+"funcao": "Agente Administrativo",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Demais Serv. Edu.- MDE",
+"regime": "Efetivo",
+"admissao": "18/02/2013",
+"rescisao": "",
+"bruto": 3538.74,
+"partes": {
+"salario": 3217.04,
+"adicionais": 321.7
+},
+"fg": []
+},
+{
+"nome": "Marcio Luís Vesaro",
+"funcao": "Operador de Máquinas",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviários - Livre",
+"regime": "Efetivo",
+"admissao": "09/12/2015",
+"rescisao": "",
+"bruto": 2949.35,
+"partes": {
+"salario": 1869.91,
+"adicionais": 330.54,
+"extras": 748.9
+},
+"fg": []
+},
+{
+"nome": "Marcos Antônio Todescat",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Posto de Saúde - ASPS",
+"regime": "Efetivo",
+"admissao": "12/05/2003",
+"rescisao": "",
+"bruto": 3574.49,
+"partes": {
+"salario": 1990.52,
+"adicionais": 618.87,
+"outros": 965.1
+},
+"fg": []
+},
+{
+"nome": "Marcos José Menin",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviários - Livre",
+"regime": "Efetivo",
+"admissao": "26/05/2008",
+"rescisao": "",
+"bruto": 4890.85,
+"partes": {
+"salario": 3116.48,
+"adicionais": 769.06,
+"outros": 1005.31
+},
+"fg": []
+},
+{
+"nome": "Marilei Cecilia Borges de Souza",
+"funcao": "Operário",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Urbanos Ctrato Emergencial",
+"regime": "Contrato Temporário",
+"admissao": "04/12/2023",
+"rescisao": "01/06/2025",
+"bruto": 2361.55,
+"partes": {
+"salario": 2010.62,
+"adicionais": 301.59,
+"extras": 49.34
+},
+"fg": []
+},
+{
+"nome": "Marilei Cervieri",
+"funcao": "Merendeira",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Merendeira-Fundeb",
+"regime": "Contrato Temporário",
+"admissao": "17/04/2023",
+"rescisao": "05/03/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Marilene Cecilia Fagundes",
+"funcao": "Operário",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Urbanos - Livre",
+"regime": "Efetivo",
+"admissao": "18/01/2011",
+"rescisao": "",
+"bruto": 2778.68,
+"partes": {
+"salario": 2211.69,
+"adicionais": 566.99
+},
+"fg": []
+},
+{
+"nome": "Marilise Salete Baldissera Teodoro",
+"funcao": "Cargo em Comissão CC3",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Posto de Saúde - CC ASPS",
+"regime": "Cargo em Comissão",
+"admissao": "02/01/2025",
+"rescisao": "04/05/2025",
+"bruto": 3887.21,
+"partes": {
+"salario": 3887.21
+},
+"fg": []
+},
+{
+"nome": "Mariluse Lonzetti Franco",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Educação em Tempo Integral - Educação Especial",
+"regime": "Efetivo",
+"admissao": "02/06/2003",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Mariluse Lonzetti Franco",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Educação em Tempo Integral - Educação Especial",
+"regime": "Efetivo",
+"admissao": "19/03/2019",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Mariluze Golfetto",
+"funcao": "Técnico em Contabilidade",
+"lotacao": "SECRETARIA MUNICIPAL DA FAZENDA, INDÚSTRIA E COMÉRCIO/Contábil / Financeiro - Livre",
+"regime": "Efetivo",
+"admissao": "27/08/2013",
+"rescisao": "",
+"bruto": 7032.15,
+"partes": {
+"salario": 5529.21,
+"adicionais": 497.63,
+"outros": 1005.31
+},
+"fg": []
+},
+{
+"nome": "Marina Teresinha Da Silva Burggraf",
+"funcao": "Auxiliar de Serviços Gerais",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Secretaria - ASPS",
+"regime": "Efetivo",
+"admissao": "01/07/2004",
+"rescisao": "",
+"bruto": 1818.0,
+"partes": {
+"salario": 1387.33,
+"adicionais": 430.67
+},
+"fg": []
+},
+{
+"nome": "Marinês Fátima Pertuzzatti",
+"funcao": "Cargo em Comissão CC2",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Posto de Saúde - CC ASPS",
+"regime": "Cargo em Comissão",
+"admissao": "02/01/2025",
+"rescisao": "",
+"bruto": 3109.77,
+"partes": {
+"salario": 3109.77
+},
+"fg": []
+},
+{
+"nome": "Marinês Salete Hollerwerger",
+"funcao": "Auxiliar de Serviços Gerais",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Cont. Temporário-Aux. de Serv. Gerais FUNDEB",
+"regime": "Contrato Temporário",
+"admissao": "01/06/2023",
+"rescisao": "01/07/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Marisa Sartori Valzuk",
+"funcao": "Atendente de Creche Especial",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temp Atendente de Creche-Fundeb",
+"regime": "Contrato Temporário",
+"admissao": "13/02/2023",
+"rescisao": "06/06/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Mariselia Szabat",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "12/05/2003",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Mariselia Szabat",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "01/03/2006",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Maritania Alberti",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "24/02/2016",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Marlene de Paula",
+"funcao": "Psicólogo",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Posto de Saúde - ASPS",
+"regime": "Efetivo",
+"admissao": "10/04/2000",
+"rescisao": "03/06/2026",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Marli Passaglia",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário - Prof Fundeb - Infantil - Pré-Escola",
+"regime": "Contrato Temporário",
+"admissao": "19/02/2024",
+"rescisao": "01/07/2025",
+"bruto": 3189.04,
+"partes": {
+"salario": 3189.04
+},
+"fg": []
+},
+{
+"nome": "Marta Salete Todescat",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "01/03/2005",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Marília Benetti Ferazzo",
+"funcao": "Cargo em Comissão CC2",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Secretaria - CC ASPS",
+"regime": "Cargo em Comissão",
+"admissao": "10/01/2025",
+"rescisao": "01/09/2026",
+"bruto": 1759.3,
+"partes": {
+"salario": 1759.3
+},
+"fg": []
+},
+{
+"nome": "Maximino Boncoski",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviarios - Cont. Emergencial",
+"regime": "Cargo em Comissão",
+"admissao": "09/05/2022",
+"rescisao": "01/07/2025",
+"bruto": 1179.56,
+"partes": {
+"salario": 1068.98,
+"adicionais": 110.58
+},
+"fg": []
+},
+{
+"nome": "Maximino Fernando Hartmann",
+"funcao": "Cargo em Comissão CC4",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Secretaria - CC Livre",
+"regime": "Cargo em Comissão",
+"admissao": "07/01/2025",
+"rescisao": "",
+"bruto": 3779.98,
+"partes": {
+"salario": 3779.98
+},
+"fg": []
+},
+{
+"nome": "Mayara Dallagnol",
+"funcao": "Almoxarife",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Secretaria - Livre",
+"regime": "Efetivo",
+"admissao": "01/09/2010",
+"rescisao": "",
+"bruto": 3490.46,
+"partes": {
+"salario": 3116.48,
+"adicionais": 373.98
+},
+"fg": []
+},
+{
+"nome": "Messias Augusto Bruschi",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "06/07/2015",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Michele Paula Dal Ponte",
+"funcao": "Fisioterapeuta",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Contrato Emergencial - ASPS",
+"regime": "Contrato Temporário",
+"admissao": "25/05/2022",
+"rescisao": "01/07/2025",
+"bruto": 3817.04,
+"partes": {
+"salario": 3116.51,
+"adicionais": 100.53,
+"outros": 600.0
+},
+"fg": []
+},
+{
+"nome": "Murilo Bonavigo Boller",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário - Prof Fundeb - Infantil - Pré-Escola",
+"regime": "Contrato Temporário",
+"admissao": "10/02/2023",
+"rescisao": "01/07/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Márcia Fabris",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "02/04/2007",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Mônica Sagiorato Rossetti",
+"funcao": "Fisioterapeuta",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Posto de Saúde - ASPS",
+"regime": "Efetivo",
+"admissao": "14/12/2017",
+"rescisao": "",
+"bruto": 6851.29,
+"partes": {
+"salario": 6333.55,
+"adicionais": 517.74
+},
+"fg": []
+},
+{
+"nome": "Mônica Salete Solletti Zazeka",
+"funcao": "Auxiliar de Serviços Gerais",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Demais Serv. Edu.- MDE",
+"regime": "Efetivo",
+"admissao": "01/04/2011",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Neiva Foiatto Assmann",
+"funcao": "Auxiliar de Serviços Gerais",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Demais Serv. Edu.- MDE",
+"regime": "Efetivo",
+"admissao": "19/04/2010",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Nelvi Pootz",
+"funcao": "Merendeira",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Demais Serv. Edu.- MDE",
+"regime": "Efetivo",
+"admissao": "03/03/2008",
+"rescisao": "08/12/2026",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Nilse Fátima Passarini",
+"funcao": "Conselheiro Tutelar",
+"lotacao": "CONSELHO TUTELAR/Conselho Tutelar",
+"regime": "Sem Enquadramento",
+"admissao": "04/01/2021",
+"rescisao": "",
+"bruto": 1518.0,
+"partes": {
+"salario": 1518.0
+},
+"fg": []
+},
+{
+"nome": "Patrícia Santa Catarina Rodrigues dos Santos",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário - Prof Fundeb - Infantil - Pré-Escola",
+"regime": "Contrato Temporário",
+"admissao": "10/02/2023",
+"rescisao": "06/04/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Queli Maria Baldissera",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Educação em Tempo Integral - Educação Infantil - Creche",
+"regime": "Efetivo",
+"admissao": "19/04/2018",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Rafael Delai",
+"funcao": "Operador de Máquinas",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviarios - Cont. Emergencial",
+"regime": "Contrato Temporário",
+"admissao": "02/01/2024",
+"rescisao": "01/07/2025",
+"bruto": 4922.43,
+"partes": {
+"salario": 3015.97,
+"adicionais": 301.59,
+"extras": 1604.87
+},
+"fg": []
+},
+{
+"nome": "Rafael Giacomini Bergamin",
+"funcao": "Engenheiro Civil",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Departamento de Engenharia-Engenheiro",
+"regime": "Efetivo",
+"admissao": "19/01/2011",
+"rescisao": "",
+"bruto": 2642.26,
+"partes": {
+"salario": 2359.16,
+"adicionais": 283.1
+},
+"fg": []
+},
+{
+"nome": "Rafael Zanette",
+"funcao": "Operador de Máquinas",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviários - Livre",
+"regime": "Efetivo",
+"admissao": "26/05/2008",
+"rescisao": "",
+"bruto": 4705.14,
+"partes": {
+"salario": 2466.4,
+"adicionais": 601.18,
+"gratificacoes": 1541.48,
+"outros": 96.08
+},
+"fg": [
+"Função Gratificada - FG3"
+]
+},
+{
+"nome": "Rafaela Rossetto",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Prof. Fundeb Fundamental",
+"regime": "Contrato Temporário",
+"admissao": "03/11/2021",
+"rescisao": "01/07/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Rangel Gustavo Fontana",
+"funcao": "Tesoureiro",
+"lotacao": "SECRETARIA MUNICIPAL DA FAZENDA, INDÚSTRIA E COMÉRCIO/Contábil / Financeiro - Livre",
+"regime": "Efetivo",
+"admissao": "01/08/2008",
+"rescisao": "",
+"bruto": 9771.62,
+"partes": {
+"salario": 5529.21,
+"adicionais": 1327.01,
+"gratificacoes": 2915.4
+},
+"fg": [
+"Função Gratificada - FG6"
+]
+},
+{
+"nome": "Raul Jensen",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Posto de Saúde - ASPS",
+"regime": "Efetivo",
+"admissao": "12/05/2003",
+"rescisao": "",
+"bruto": 5712.18,
+"partes": {
+"salario": 3116.47,
+"adicionais": 987.21,
+"outros": 1608.5
+},
+"fg": []
+},
+{
+"nome": "Ronilberto Ulkovski",
+"funcao": "Agente Comunitario de Saude",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Agentes de Saúde - PACS - Rec 1604",
+"regime": "Efetivo",
+"admissao": "15/07/2009",
+"rescisao": "",
+"bruto": 3868.49,
+"partes": {
+"salario": 3217.04,
+"adicionais": 651.45
+},
+"fg": []
+},
+{
+"nome": "Rosane Maria Koncikoski Abel",
+"funcao": "Cargo em Comissão CC2",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Posto de Saúde - CC ASPS",
+"regime": "Cargo em Comissão",
+"admissao": "02/01/2025",
+"rescisao": "05/03/2026",
+"bruto": 3109.77,
+"partes": {
+"salario": 3109.77
+},
+"fg": []
+},
+{
+"nome": "Rosane Maria Maito",
+"funcao": "Operário",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Urbanos - Livre",
+"regime": "Efetivo",
+"admissao": "15/06/2015",
+"rescisao": "",
+"bruto": 3181.64,
+"partes": {
+"salario": 2111.16,
+"adicionais": 470.48,
+"outros": 600.0
+},
+"fg": []
+},
+{
+"nome": "Rosane Wojciechowski",
+"funcao": "Atendente de Creche Especial",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temp Atendente de Creche-Fundeb",
+"regime": "Contrato Temporário",
+"admissao": "01/04/2024",
+"rescisao": "01/07/2025",
+"bruto": 2734.45,
+"partes": {
+"salario": 2580.3,
+"adicionais": 154.15
+},
+"fg": []
+},
+{
+"nome": "Roseli da Silva",
+"funcao": "Merendeira",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Merendeira-Fundeb",
+"regime": "Contrato Temporário",
+"admissao": "01/04/2024",
+"rescisao": "02/02/2025",
+"bruto": 2060.89,
+"partes": {
+"salario": 2060.89
+},
+"fg": []
+},
+{
+"nome": "Rosemere Nicknig Carelli",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário - Prof Fundeb - Infantil - Pré-Escola",
+"regime": "Contrato Temporário",
+"admissao": "03/11/2021",
+"rescisao": "14/05/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Rosilei Beatriz Golisczeski",
+"funcao": "Atendente de Creche Especial",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temp Atendente de Creche-Fundeb",
+"regime": "Contrato Temporário",
+"admissao": "18/05/2023",
+"rescisao": "01/07/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Sabrina Rodrigues da Silva",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Prof. Fundeb Fundamental",
+"regime": "Contrato Temporário",
+"admissao": "23/02/2022",
+"rescisao": "15/05/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Salete Aparecida De Geroni",
+"funcao": "Agente Administrativo Auxiliar",
+"lotacao": "SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE/Secretaria - Livre",
+"regime": "Efetivo",
+"admissao": "10/08/2007",
+"rescisao": "",
+"bruto": 5222.59,
+"partes": {
+"salario": 3317.53,
+"adicionais": 497.63,
+"gratificacoes": 1407.43
+},
+"fg": [
+"Gratificação-Junta Alistamento Militar"
+]
+},
+{
+"nome": "Salete De Fátima Vargas Rampon",
+"funcao": "Atendente de Creche",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Cont. Emerg. Atendente de Creche",
+"regime": "Contrato Temporário",
+"admissao": "14/07/2022",
+"rescisao": "01/07/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Sandra Marceski",
+"funcao": "Monitor Escolar",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Monitor - Fundeb",
+"regime": "Contrato Temporário",
+"admissao": "24/11/2022",
+"rescisao": "12/02/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Sandra Maria Boncoski",
+"funcao": "Operário",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Urbanos - Livre",
+"regime": "Efetivo",
+"admissao": "28/07/2014",
+"rescisao": "20/10/2025",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Silmar José Santin",
+"funcao": "Operário",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Urbanos - Livre",
+"regime": "Efetivo",
+"admissao": "10/06/2015",
+"rescisao": "",
+"bruto": 2631.56,
+"partes": {
+"salario": 2010.62,
+"adicionais": 462.44,
+"extras": 158.5
+},
+"fg": []
+},
+{
+"nome": "Silmara Maria Madey Bonavigo",
+"funcao": "Cargo em Comissão CC3",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Secretaria - CC MDE",
+"regime": "Cargo em Comissão",
+"admissao": "09/01/2025",
+"rescisao": "",
+"bruto": 2948.92,
+"partes": {
+"salario": 2948.92
+},
+"fg": []
+},
+{
+"nome": "Silvana Regina Zancanaro",
+"funcao": "Enfermeiro",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Servidores Enfermagem - Recurso 1600",
+"regime": "Efetivo",
+"admissao": "03/04/2000",
+"rescisao": "",
+"bruto": 8620.65,
+"partes": {
+"salario": 6735.67,
+"adicionais": 1884.98
+},
+"fg": []
+},
+{
+"nome": "Silvia Leticia Dall Agnol Marcolin",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "06/04/2004",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Silvia Maria Bonavigo",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "12/05/2003",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Siniclei Santina Tochetto",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário - Prof Fundeb - Infantil - Pré-Escola",
+"regime": "Contrato Temporário",
+"admissao": "12/06/2024",
+"rescisao": "01/07/2025",
+"bruto": 2773.08,
+"partes": {
+"salario": 2773.08
+},
+"fg": []
+},
+{
+"nome": "Sueli Aparecida Deolindo",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Servidores Educ. Infantil - Creche - FUNDEB",
+"regime": "Efetivo",
+"admissao": "01/03/2005",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Suélen Brancher Favero Lando",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Prof. Fundeb Fundamental",
+"regime": "Contrato Temporário",
+"admissao": "03/11/2021",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Taiane Mara dos Santos",
+"funcao": "Auxiliar de Serviços Gerais",
+"lotacao": "SECRETARIA MUN. DA ASSISTÊNCIA SOCIAL, TRABALHO E HABITAÇÃO/Assistência Social - Livre",
+"regime": "Efetivo",
+"admissao": "19/06/2015",
+"rescisao": "",
+"bruto": 602.38,
+"partes": {
+"salario": 492.6,
+"adicionais": 109.78
+},
+"fg": []
+},
+{
+"nome": "Tatiana Carla De Bastiani",
+"funcao": "Auxiliar de Serviços Gerais",
+"lotacao": "SECRETARIA MUNICIPAL DA FAZENDA, INDÚSTRIA E COMÉRCIO/Contrato Emergencial",
+"regime": "Contrato Temporário",
+"admissao": "01/02/2023",
+"rescisao": "22/06/2025",
+"bruto": 2312.21,
+"partes": {
+"salario": 2010.62,
+"adicionais": 301.59
+},
+"fg": []
+},
+{
+"nome": "Tatiane Isabel dos Anjos",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "06/03/2006",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Tatiane Isabel dos Anjos",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "09/11/2018",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Tatiane Maria Kerber",
+"funcao": "Agente Comunitario de Saude",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Programa Saúde da Familia - União",
+"regime": "Contrato Temporário",
+"admissao": "28/03/2022",
+"rescisao": "01/07/2025",
+"bruto": 3217.03,
+"partes": {
+"salario": 3015.97,
+"adicionais": 201.06
+},
+"fg": []
+},
+{
+"nome": "Thaís Paula Madey",
+"funcao": "Cargo em Comissão CC6",
+"lotacao": "SECRETARIA MUNICIPAL DE ADMINISTRAÇÃO/Cargos em Comissão - Livre",
+"regime": "Cargo em Comissão",
+"admissao": "02/01/2025",
+"rescisao": "",
+"bruto": 5830.79,
+"partes": {
+"salario": 5830.79
+},
+"fg": []
+},
+{
+"nome": "Thaíse Vazatta Piana Todescatt",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Professores - Educação Infantil Pré-Escola - Fundeb",
+"regime": "Efetivo",
+"admissao": "18/02/2016",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Valdecir Alves Fagundes",
+"funcao": "Motorista",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviarios - Cont. Emergencial",
+"regime": "Contrato Temporário",
+"admissao": "05/07/2024",
+"rescisao": "01/07/2025",
+"bruto": 4181.43,
+"partes": {
+"salario": 2915.4,
+"adicionais": 301.59,
+"extras": 964.44
+},
+"fg": []
+},
+{
+"nome": "Valmir Luis Rommel",
+"funcao": "Cargo em Comissão CC4",
+"lotacao": "SECRETARIA MUNICIPAL DA FAZENDA, INDÚSTRIA E COMÉRCIO/Tributário - CC Livre",
+"regime": "Cargo em Comissão",
+"admissao": "02/01/2025",
+"rescisao": "",
+"bruto": 4567.47,
+"partes": {
+"salario": 4567.47
+},
+"fg": []
+},
+{
+"nome": "Vanessa Maria Tonini Barszcz",
+"funcao": "Agente Comunitario de Saude",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Agentes de Saúde - PACS - Rec 1604",
+"regime": "Efetivo",
+"admissao": "13/02/2009",
+"rescisao": "",
+"bruto": 3868.49,
+"partes": {
+"salario": 3217.04,
+"adicionais": 651.45
+},
+"fg": []
+},
+{
+"nome": "Vanessa Rommel",
+"funcao": "Auxiliar de Serviços Gerais",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Demais Serv. Edu.- MDE",
+"regime": "Efetivo",
+"admissao": "01/04/2011",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Vanessa Winkler",
+"funcao": "Monitor Escolar",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Contrato Temporário Monitor - Fundeb",
+"regime": "Contrato Temporário",
+"admissao": "03/06/2024",
+"rescisao": "22/06/2025",
+"bruto": 2312.22,
+"partes": {
+"salario": 2312.22
+},
+"fg": []
+},
+{
+"nome": "Vera Maria Muller",
+"funcao": "Auxiliar de Serviços Gerais",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Posto de Saúde - ASPS",
+"regime": "Efetivo",
+"admissao": "26/05/2008",
+"rescisao": "",
+"bruto": 3749.81,
+"partes": {
+"salario": 2211.69,
+"adicionais": 633.34,
+"outros": 904.78
+},
+"fg": []
+},
+{
+"nome": "Veronice Inês Giarolo",
+"funcao": "Auxiliar de Serviços Gerais",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Servidores Ensino Fundamental - Fundeb",
+"regime": "Efetivo",
+"admissao": "05/12/2005",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Videte Czarnobaj",
+"funcao": "Merendeira",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Servidores Ensino Fundamental - Fundeb",
+"regime": "Efetivo",
+"admissao": "03/04/2000",
+"rescisao": "",
+"bruto": 0.0,
+"partes": {},
+"fg": []
+},
+{
+"nome": "Vilmar Foiatto",
+"funcao": "Agente Administrativo Auxiliar",
+"lotacao": "SECRETARIA MUNICIPAL DE AGRICULTURA E MEIO AMBIENTE/Secretaria - Livre",
+"regime": "Efetivo",
+"admissao": "17/05/2019",
+"rescisao": "",
+"bruto": 3032.02,
+"partes": {
+"salario": 2915.4,
+"adicionais": 116.62
+},
+"fg": []
+},
+{
+"nome": "Vinicius Eduardo Bernstein",
+"funcao": "Cargo em Comissão CC4",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Secretaria - CC Livre",
+"regime": "Cargo em Comissão",
+"admissao": "07/01/2025",
+"rescisao": "23/05/2025",
+"bruto": 3779.98,
+"partes": {
+"salario": 3779.98
+},
+"fg": []
+},
+{
+"nome": "Vitória de Geroni",
+"funcao": "Agente Comunitario de Saude",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Agentes de Saúde - PACS - Rec 1604",
+"regime": "Efetivo",
+"admissao": "15/07/2009",
+"rescisao": "",
+"bruto": 511.51,
+"partes": {
+"salario": 428.94,
+"adicionais": 82.57
+},
+"fg": []
+},
+{
+"nome": "Viviane Luiza Alebrandt",
+"funcao": "Atendente de Creche II",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Serv. Creche Mun. - MDE",
+"regime": "Efetivo",
+"admissao": "10/06/2015",
+"rescisao": "",
+"bruto": 5269.86,
+"partes": {
+"salario": 2211.69,
+"adicionais": 243.29,
+"outros": 2814.88
+},
+"fg": []
+},
+{
+"nome": "Volmir Rodrigues dos Santos",
+"funcao": "Operador de Máquinas",
+"lotacao": "SECRETARIA MUNICIPAL DE OBRAS PÚBLICAS E DE TRÂNSITO/Serviços Rodoviários - Livre",
+"regime": "Efetivo",
+"admissao": "03/06/2015",
+"rescisao": "",
+"bruto": 3799.95,
+"partes": {
+"salario": 3116.51,
+"adicionais": 550.91,
+"extras": 132.53
+},
+"fg": []
+},
+{
+"nome": "Wilmar Antonio Colling",
+"funcao": "Conselheiro Tutelar",
+"lotacao": "CONSELHO TUTELAR/Conselho Tutelar",
+"regime": "Sem Enquadramento",
+"admissao": "10/01/2020",
+"rescisao": "",
+"bruto": 1518.0,
+"partes": {
+"salario": 1518.0
+},
+"fg": []
+},
+{
+"nome": "Élide Pazza",
+"funcao": "Cargo em Comissão CC2",
+"lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Posto de Saúde - CC ASPS",
+"regime": "Cargo em Comissão",
+"admissao": "02/01/2025",
+"rescisao": "01/07/2025",
+"bruto": 3109.77,
+"partes": {
+"salario": 3109.77
+},
+"fg": []
+},
+{
+"nome": "Êmile Jane Piccoli Lorenzzetti",
+"funcao": "Professor",
+"lotacao": "SECRETARIA MUNICIPAL DE EDUCAÇÃO, CULTURA E TURISMO/Prof. Ensino Fund - FUNDEB",
+"regime": "Efetivo",
+"admissao": "22/06/2015",
+"rescisao": "",
+"bruto": 3719.69,
+"partes": {
+"outros": 3719.69
+},
+"fg": []
+}
+],
+"fora": {
+"aposentadosPensionistas": {
+"n": 14,
+"total": 40807.11
+},
+"estagiariosAprendizes": {
+"n": 0,
+"total": 0.0
+}
+},
+"camara": {
+"referencia": "2025-01",
+"total": 12,
+"pessoas": [
+{
+"nome": "Andre Antonio Andrioli",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 4237.71,
+"partes": {
+"salario": 4237.71
+},
+"fg": []
+},
+{
+"nome": "Cassiano Gentil Toigo",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2021",
+"rescisao": "",
+"bruto": 4237.71,
+"partes": {
+"salario": 4237.71
+},
+"fg": []
+},
+{
+"nome": "Celito Edson Grieser",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 4237.71,
+"partes": {
+"salario": 4237.71
+},
+"fg": []
+},
+{
+"nome": "Daniel André Dezordi",
+"funcao": "CC4 - Assessor Jurídico Câmara Municipal",
+"lotacao": "PODER LEGISLATIVO/Demais Servidores da Câmara - CC",
+"regime": "Cargo em Comissão",
+"admissao": "05/01/2017",
+"rescisao": "",
+"bruto": 6232.93,
+"partes": {
+"salario": 6232.93
+},
+"fg": []
+},
+{
+"nome": "Delcio Olimpio Graboski",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2017",
+"rescisao": "",
+"bruto": 6356.58,
+"partes": {
+"salario": 6356.58
+},
+"fg": []
+},
+{
+"nome": "Glauber Feldens",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2013",
+"rescisao": "",
+"bruto": 4237.71,
+"partes": {
+"salario": 4237.71
+},
+"fg": []
+},
+{
+"nome": "Jairo Afonso Ferreira Scheffer",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 4237.71,
+"partes": {
+"salario": 4237.71
+},
+"fg": []
+},
+{
+"nome": "João Vitor Todeschini Francescon",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 4237.71,
+"partes": {
+"salario": 4237.71
+},
+"fg": []
+},
+{
+"nome": "Jéssica Paula Chiaparini",
+"funcao": "CC3 - Secretário Executivo Câmara Municipal",
+"lotacao": "PODER LEGISLATIVO/Demais Servidores da Câmara - CC",
+"regime": "Cargo em Comissão",
+"admissao": "24/08/2020",
+"rescisao": "",
+"bruto": 4021.25,
+"partes": {
+"salario": 4021.25
+},
+"fg": []
+},
+{
+"nome": "Paulo Comandulli",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "15/10/2024",
+"rescisao": "",
+"bruto": 4237.71,
+"partes": {
+"salario": 4237.71
+},
+"fg": []
+},
+{
+"nome": "Silvana Fátima Miszewski",
+"funcao": "Auxiliar de Serviços Gerais",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Efetivo",
+"admissao": "06/05/2008",
+"rescisao": "",
+"bruto": 3496.48,
+"partes": {
+"salario": 924.89,
+"adicionais": 2571.59
+},
+"fg": []
+},
+{
+"nome": "Tobias Tonin",
+"funcao": "Vereadores",
+"lotacao": "PODER LEGISLATIVO/Câmara Municipal de Vereadores",
+"regime": "Agente Político",
+"admissao": "01/01/2025",
+"rescisao": "",
+"bruto": 4237.71,
+"partes": {
+"salario": 4237.71
+},
+"fg": []
+}
+],
+"fora": {
+"aposentadosPensionistas": {
+"n": 0,
+"total": 0.0
+},
+"estagiariosAprendizes": {
+"n": 0,
+"total": 0.0
+}
+}
+},
+"coletadoEm": "2026-12-16T10:14:23+00:00",
+"fonte": "https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml"
+}
