@@ -1,7 +1,5 @@
 {
 "referencia": "2026-11",
-"coletadoEm": "2026-12-14T15:49:16+00:00",
-"fonte": "https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml",
 "total": 270,
 "pessoas": [
 {
@@ -16,9 +14,7 @@
 "salario": 2151.36,
 "adicionais": 322.7
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Adriana Regina Gehlen",
@@ -33,9 +29,7 @@
 "adicionais": 1024.05,
 "outros": 3442.18
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Adriana Salete Ianke Rzeznik",
@@ -49,9 +43,7 @@
 "salario": 2366.51,
 "adicionais": 380.8
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Adriane Antunes dos Santos",
@@ -64,9 +56,7 @@
 "partes": {
 "salario": 2474.08
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Alcemir José Reginski",
@@ -81,9 +71,7 @@
 "adicionais": 322.7,
 "extras": 344.63
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Alcir Elias De Morais",
@@ -96,9 +84,7 @@
 "partes": {
 "salario": 1621.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Aldemio José Dallagnol",
@@ -115,9 +101,7 @@
 },
 "fg": [
 "Gratificação-Junta Alistamento Militar"
-],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+]
 },
 {
 "nome": "Alecssander de Paris",
@@ -132,9 +116,7 @@
 "adicionais": 745.45,
 "outros": 3011.9
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Aliane Ströher Barbosa",
@@ -152,9 +134,7 @@
 },
 "fg": [
 "Direção de Escola"
-],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+]
 },
 {
 "nome": "Alice Joana Samujeden",
@@ -168,9 +148,7 @@
 "salario": 3412.27,
 "extras": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Aline Mezalira",
@@ -185,9 +163,7 @@
 "adicionais": 963.83,
 "extras": 3217.04
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Almidio Luiz Saccomori",
@@ -200,9 +176,7 @@
 "partes": {
 "salario": 5055.72
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Alvaro Mário Tonial",
@@ -215,9 +189,7 @@
 "partes": {
 "salario": 3442.19
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Alíssia Barberini",
@@ -231,9 +203,7 @@
 "salario": 3872.48,
 "adicionais": 542.15
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Ana Claudia Weirich",
@@ -247,9 +217,7 @@
 "salario": 3412.27,
 "extras": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Ana Paula Bernstein",
@@ -263,9 +231,7 @@
 "salario": 2581.64,
 "adicionais": 697.04
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Anderson Cleiton Cambruzzi",
@@ -281,9 +247,7 @@
 "extras": 252.44,
 "outros": 8.88
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Andrei Benito Nardelli",
@@ -296,9 +260,7 @@
 "partes": {
 "salario": 7809.07
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Andressa Lucia Borsa Dall Agnol",
@@ -316,9 +278,7 @@
 },
 "fg": [
 "Direção de Escola"
-],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+]
 },
 {
 "nome": "Andressa Paula Dias",
@@ -331,9 +291,7 @@
 "partes": {
 "salario": 6454.08
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Andressa Sbardella Azzolini",
@@ -347,9 +305,7 @@
 "salario": 2208.74,
 "adicionais": 404.46
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Andrieli de Paula",
@@ -362,9 +318,7 @@
 "partes": {
 "salario": 2163.62
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Andriza Fátima Mazutti",
@@ -379,9 +333,7 @@
 "adicionais": 322.7,
 "outros": 600.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Andréia Clara Zilak",
@@ -394,9 +346,7 @@
 "partes": {
 "salario": 3184.79
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Andréia Ryl",
@@ -409,9 +359,7 @@
 "partes": {
 "salario": 2429.55
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Angelisa Sartori Rosset",
@@ -425,9 +373,7 @@
 "salario": 3412.27,
 "extras": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Antonio José da Silva",
@@ -440,9 +386,7 @@
 "partes": {
 "salario": 4302.74
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Antonio Luis Longo Weirich",
@@ -457,9 +401,7 @@
 "adicionais": 322.7,
 "extras": 258.16
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Ari Bevilaqua",
@@ -472,9 +414,7 @@
 "partes": {
 "salario": 3442.19
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Ariane Dysarz Zortea",
@@ -487,9 +427,7 @@
 "partes": {
 "salario": 3184.79
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Armin Schuster",
@@ -502,9 +440,7 @@
 "partes": {
 "salario": 1621.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Bartira Righetto Bussolo Souza",
@@ -518,9 +454,7 @@
 "salario": 7438.47,
 "adicionais": 1425.3
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Beatriz Fátima Comandulli Lazarotto",
@@ -534,9 +468,7 @@
 "salario": 3080.49,
 "adicionais": 215.14
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Betina Desordi Iurkiewiecz",
@@ -549,9 +481,7 @@
 "partes": {
 "salario": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Betina Desordi Iurkiewiecz",
@@ -564,9 +494,7 @@
 "partes": {
 "salario": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Bruna Duarte",
@@ -579,9 +507,7 @@
 "partes": {
 "salario": 7490.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Bruna Kelly Madalós",
@@ -595,9 +521,7 @@
 "salario": 3412.27,
 "extras": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Camila Jablonski",
@@ -610,9 +534,7 @@
 "partes": {
 "salario": 3442.19
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Camile Eduarda Pazdziorny",
@@ -626,9 +548,7 @@
 "salario": 2760.92,
 "adicionais": 215.14
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Cassiana Marcolin Fontana",
@@ -645,9 +565,7 @@
 },
 "fg": [
 "FG4 Controle Interno"
-],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+]
 },
 {
 "nome": "Cassiane Salete Florek",
@@ -660,9 +578,7 @@
 "partes": {
 "salario": 7809.07
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Cassiano Comarella",
@@ -676,9 +592,7 @@
 "salario": 2391.61,
 "adicionais": 322.7
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Catia Lurdes Aberle",
@@ -691,9 +605,7 @@
 "partes": {
 "salario": 4302.74
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Celso Antonio Florek",
@@ -707,9 +619,7 @@
 "salario": 2258.94,
 "adicionais": 215.14
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Cilésia Fátima Samoyedem",
@@ -722,9 +632,7 @@
 "partes": {
 "salario": 2205.15
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Clarisse Maria Escher",
@@ -737,9 +645,7 @@
 "partes": {
 "salario": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Claudya Brustolin",
@@ -753,9 +659,7 @@
 "salario": 3298.53,
 "extras": 1861.24
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Cledimara Daiane Manthey Zortéa",
@@ -769,9 +673,7 @@
 "salario": 3334.67,
 "adicionais": 548.61
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Cleonice Terezinha Diehl",
@@ -785,9 +687,7 @@
 "salario": 2531.2,
 "adicionais": 731.47
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Cleusa dos Santos Neves",
@@ -800,9 +700,7 @@
 "partes": {
 "salario": 2131.64
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Cristina Mikulski Novakoski",
@@ -815,9 +713,7 @@
 "partes": {
 "salario": 3442.19
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Daiana Fátima Solletti Chiaparini",
@@ -832,9 +728,7 @@
 "adicionais": 796.02,
 "extras": 3980.09
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Daniele Fatima da Silva",
@@ -848,9 +742,7 @@
 "salario": 2668.89,
 "adicionais": 215.14
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Danúbia Barela de Abreu",
@@ -865,9 +757,7 @@
 "adicionais": 215.14,
 "extras": 592.24
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Dayara Paola Bernstein",
@@ -880,9 +770,7 @@
 "partes": {
 "salario": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Debora Manfredi",
@@ -896,9 +784,7 @@
 "salario": 3227.05,
 "adicionais": 548.6
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Denise Fatima Goronsi",
@@ -913,9 +799,7 @@
 "adicionais": 548.61,
 "outros": 968.11
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Dirceu Angelo Colling",
@@ -930,9 +814,7 @@
 "adicionais": 770.19,
 "extras": 779.2
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Disiree De Geroni Jorjio",
@@ -945,9 +827,7 @@
 "partes": {
 "salario": 3327.45
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Douglas Giovani Baggio",
@@ -960,9 +840,7 @@
 "partes": {
 "salario": 3119.48
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Dulce Teresinha de Paris",
@@ -975,9 +853,7 @@
 "partes": {
 "salario": 2205.15
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Débora Marostica de Paula",
@@ -991,9 +867,7 @@
 "salario": 3412.27,
 "extras": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "ELIEZER VAGNER ZANATTA",
@@ -1006,9 +880,7 @@
 "partes": {
 "salario": 19274.46
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Edgar Saccomori",
@@ -1022,9 +894,7 @@
 "salario": 3227.09,
 "adicionais": 322.7
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Edson Luis Kielek",
@@ -1037,9 +907,7 @@
 "partes": {
 "salario": 5055.72
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Edson Silveira dos Santos",
@@ -1054,9 +922,7 @@
 "adicionais": 322.7,
 "extras": 137.82
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Eduarda Paula Zordan",
@@ -1070,9 +936,7 @@
 "salario": 3442.19,
 "outros": 600.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Elder Paulo Sirena",
@@ -1086,9 +950,7 @@
 "salario": 3298.29,
 "adicionais": 878.47
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Eliane Cristina Baldissera",
@@ -1102,9 +964,7 @@
 "salario": 3093.97,
 "adicionais": 767.96
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Eliane Luisa De David",
@@ -1118,9 +978,7 @@
 "salario": 4302.78,
 "adicionais": 602.39
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Eliane Salete Ribicki",
@@ -1135,9 +993,7 @@
 "adicionais": 215.14,
 "extras": 200.08
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Elias Seibt",
@@ -1150,9 +1006,7 @@
 "partes": {
 "salario": 7809.07
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Elisa Ana Goronci",
@@ -1166,9 +1020,7 @@
 "salario": 3442.23,
 "adicionais": 4242.55
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Elisangela Nicolli",
@@ -1182,9 +1034,7 @@
 "salario": 2391.61,
 "adicionais": 610.99
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Elisete Do Nascimento",
@@ -1197,9 +1047,7 @@
 "partes": {
 "salario": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Elsa Márcia Zanette da Cruz",
@@ -1213,9 +1061,7 @@
 "salario": 2474.08,
 "adicionais": 768.03
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Emanuele Ferri",
@@ -1228,9 +1074,7 @@
 "partes": {
 "outros": 3442.19
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Enir Rosalba Dallagnol Feldens",
@@ -1243,9 +1087,7 @@
 "partes": {
 "salario": 7809.07
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Eocléia Ziger",
@@ -1260,9 +1102,7 @@
 "adicionais": 215.14,
 "extras": 413.07
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Everson Roberto Burggraf",
@@ -1277,9 +1117,7 @@
 "adicionais": 961.66,
 "outros": 1290.82
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Fabiola Ferrarini",
@@ -1294,9 +1132,7 @@
 "adicionais": 1253.44,
 "extras": 4642.37
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Fabrício Gustavo Maito",
@@ -1310,9 +1146,7 @@
 "salario": 2868.29,
 "extras": 2967.2
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Fernanda Gedoz",
@@ -1326,9 +1160,7 @@
 "salario": 3980.09,
 "adicionais": 398.01
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Fernando Alberton",
@@ -1342,9 +1174,7 @@
 "salario": 3334.63,
 "adicionais": 789.55
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Fernando Luiz Mazutti",
@@ -1359,9 +1189,7 @@
 "adicionais": 789.55,
 "outros": 9.59
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Flavio Luiz Mazutti",
@@ -1376,9 +1204,7 @@
 "adicionais": 322.7,
 "extras": 638.24
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Franciele Marines Ionczik",
@@ -1392,9 +1218,7 @@
 "salario": 2151.36,
 "adicionais": 322.7
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Franciele Paula Saccomori",
@@ -1408,9 +1232,7 @@
 "salario": 4155.21,
 "adicionais": 1117.61
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Francilene Karem Braggio Chiossi",
@@ -1423,9 +1245,7 @@
 "partes": {
 "salario": 3442.19
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "GILMAR JOSÉ SACCOMORI",
@@ -1438,9 +1258,7 @@
 "partes": {
 "salario": 9637.23
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Gelson Saccomori",
@@ -1458,9 +1276,7 @@
 },
 "fg": [
 "Função Gratificada - FG4"
-],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+]
 },
 {
 "nome": "Gelson Teodoro",
@@ -1473,9 +1289,7 @@
 "partes": {
 "salario": 7809.07
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Genocir Pedro Baldin",
@@ -1490,9 +1304,7 @@
 "adicionais": 322.7,
 "extras": 148.95
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Giovani José Kubiak",
@@ -1507,9 +1319,7 @@
 "adicionais": 322.7,
 "extras": 185.88
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Gisele Carla May",
@@ -1526,9 +1336,7 @@
 },
 "fg": [
 "Função Gratif.-Coordenador Pedagógico Es"
-],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+]
 },
 {
 "nome": "Giselly Fátima Nhevinski",
@@ -1542,9 +1350,7 @@
 "salario": 2144.2,
 "adicionais": 279.67
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Glaucia Albina Desordi Azzolini",
@@ -1558,9 +1364,7 @@
 "salario": 3412.27,
 "extras": 620.41
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Graciela Fátima de Paris",
@@ -1573,9 +1377,7 @@
 "partes": {
 "salario": 4302.74
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Graciela Walquiria Müller",
@@ -1586,9 +1388,7 @@
 "rescisao": "",
 "bruto": 0.0,
 "partes": {},
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Graciele Delevatti",
@@ -1602,9 +1402,7 @@
 "salario": 3442.23,
 "adicionais": 662.63
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Graciella Fernanda Herek",
@@ -1617,9 +1415,7 @@
 "partes": {
 "salario": 5055.72
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Grasiela Fátima Rossatto",
@@ -1632,9 +1428,7 @@
 "partes": {
 "salario": 6669.33
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Guilherme Jair Saccomori",
@@ -1647,9 +1441,7 @@
 "partes": {
 "salario": 5055.72
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Heliur Alves de Almeida Delevatti",
@@ -1663,9 +1455,7 @@
 "salario": 1570.12,
 "adicionais": 215.14
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Hélen Clara Keller Bortoletti",
@@ -1678,9 +1468,7 @@
 "partes": {
 "salario": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Ieda Maria Maito",
@@ -1693,9 +1481,7 @@
 "partes": {
 "salario": 432.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Ilario Ziemniczak",
@@ -1710,9 +1496,7 @@
 "adicionais": 806.76,
 "outros": 1721.09
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Ilda Maria Kowalski Mazutti",
@@ -1727,9 +1511,7 @@
 "adicionais": 322.7,
 "extras": 94.09
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Ingrid da Silva Rodrigues Kelin",
@@ -1743,9 +1525,7 @@
 "salario": 2151.36,
 "adicionais": 322.7
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Isabel Boller",
@@ -1760,9 +1540,7 @@
 "adicionais": 718.55,
 "outros": 1075.68
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Ivandra Carlas Gobatto Ziembicki",
@@ -1776,9 +1554,7 @@
 "salario": 5013.77,
 "adicionais": 1554.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Ivandra Carlas Gobatto Ziembicki",
@@ -1792,9 +1568,7 @@
 "salario": 4642.37,
 "adicionais": 5849.39
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Ivete Fátima Saccomori",
@@ -1807,9 +1581,7 @@
 "partes": {
 "salario": 4302.74
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Ivonete Fátima Baldin de Oliveira",
@@ -1823,9 +1595,7 @@
 "salario": 2760.92,
 "adicionais": 215.14
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Jaime Zortea",
@@ -1838,9 +1608,7 @@
 "partes": {
 "salario": 4302.74
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Janine Saccomori Wisnievski",
@@ -1853,9 +1621,7 @@
 "partes": {
 "salario": 2973.26
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Jaqueline Bebber",
@@ -1872,9 +1638,7 @@
 },
 "fg": [
 "Função Gratif.-Coordenador Pedagógico Es"
-],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+]
 },
 {
 "nome": "Jaquilini Fátima Giarolo Piassão",
@@ -1887,9 +1651,7 @@
 "partes": {
 "salario": 3924.1
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Joel Alberton",
@@ -1903,9 +1665,7 @@
 "salario": 2839.81,
 "adicionais": 1210.14
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Jonas Augusto Moro",
@@ -1920,9 +1680,7 @@
 "adicionais": 322.7,
 "extras": 615.37
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Jonas Paolo Arsego",
@@ -1935,9 +1693,7 @@
 "partes": {
 "salario": 5055.72
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Josiane Maria Kaszewski",
@@ -1951,9 +1707,7 @@
 "salario": 2967.2,
 "extras": 539.49
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "José Melito",
@@ -1967,9 +1721,7 @@
 "salario": 4487.62,
 "adicionais": 1207.02
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Jozitania Mascarello",
@@ -1983,9 +1735,7 @@
 "salario": 3227.09,
 "adicionais": 505.58
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "João Carlos Dickel",
@@ -2000,9 +1750,7 @@
 "adicionais": 322.7,
 "extras": 313.42
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "João Carlos Lopes",
@@ -2015,9 +1763,7 @@
 "partes": {
 "salario": 432.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "João Dimas Beviláqua",
@@ -2031,9 +1777,7 @@
 "salario": 3119.48,
 "adicionais": 322.7
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Juceli Ana Klosinski",
@@ -2047,9 +1791,7 @@
 "salario": 3227.09,
 "adicionais": 215.14
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Juliana Link de Paris",
@@ -2062,9 +1804,7 @@
 "partes": {
 "salario": 3933.22
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Juliana Léa Bonkoski",
@@ -2078,9 +1818,7 @@
 "salario": 3412.27,
 "extras": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Juliano José Adamcy Skowronski",
@@ -2094,9 +1832,7 @@
 "salario": 1534.47,
 "adicionais": 819.67
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Jusanan Thais Feldens",
@@ -2110,9 +1846,7 @@
 "salario": 3412.27,
 "extras": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Juscelino Oziemblowski",
@@ -2126,9 +1860,7 @@
 "salario": 3657.39,
 "adicionais": 836.9
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Jéssica Kanigoski",
@@ -2141,9 +1873,7 @@
 "partes": {
 "salario": 2474.08
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Kathleen Ester Cunha Scheffer",
@@ -2156,9 +1886,7 @@
 "partes": {
 "salario": 3119.48
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Laura Alves Dias",
@@ -2173,9 +1901,7 @@
 "extras": 3412.27,
 "outros": 600.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Leandra Denise Boller",
@@ -2190,9 +1916,7 @@
 "adicionais": 681.99,
 "extras": 271.12
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Leandra Inês Saccomori",
@@ -2207,9 +1931,7 @@
 "adicionais": 215.14,
 "extras": 262.6
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Leandro Eduardo Ryl",
@@ -2224,9 +1946,7 @@
 "adicionais": 322.7,
 "extras": 617.25
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Leandro Márcio Hartmann",
@@ -2241,9 +1961,7 @@
 "adicionais": 322.7,
 "outros": 1400.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Leonardo Coppini",
@@ -2256,9 +1974,7 @@
 "partes": {
 "salario": 5055.72
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Leonardo Frizzo Weirich",
@@ -2271,9 +1987,7 @@
 "partes": {
 "salario": 4302.74
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Leticia Saccomori",
@@ -2286,9 +2000,7 @@
 "partes": {
 "outros": 8437.79
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Letícia Bisognin",
@@ -2301,9 +2013,7 @@
 "partes": {
 "salario": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Letícia Gisele Dartora",
@@ -2317,9 +2027,7 @@
 "salario": 2686.46,
 "adicionais": 212.18
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Lilian Denise da Silva Soares de Andrades",
@@ -2332,9 +2040,7 @@
 "partes": {
 "salario": 7809.07
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Lilian Falcão Stürmer dos Santos",
@@ -2348,9 +2054,7 @@
 "salario": 6884.47,
 "adicionais": 826.14
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Liliana Pasini",
@@ -2364,9 +2068,7 @@
 "salario": 3412.27,
 "extras": 620.41
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Lindamir Fátima da Cunha",
@@ -2381,9 +2083,7 @@
 "adicionais": 891.74,
 "extras": 498.14
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Lindianne Dias Magalhães",
@@ -2397,9 +2097,7 @@
 "salario": 3298.53,
 "extras": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Lisiane Fátima Seibel Saldanha",
@@ -2413,9 +2111,7 @@
 "salario": 3298.53,
 "extras": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Luana Aparecida Dezordi Lazarotto",
@@ -2433,9 +2129,7 @@
 },
 "fg": [
 "Função Gratif.-Coordenador Pedagógico Es"
-],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+]
 },
 {
 "nome": "Luane Zortea Cadore",
@@ -2448,9 +2142,7 @@
 "partes": {
 "salario": 4302.74
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Luciana Jacqueline Parmigiani De Gregori",
@@ -2465,9 +2157,7 @@
 "adicionais": 613.15,
 "outros": 1505.95
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Lucimar Maria Bordim Bonavigo",
@@ -2480,9 +2170,7 @@
 "partes": {
 "salario": 2474.08
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Luiza Ivete Berlanda Jabuonski",
@@ -2495,9 +2183,7 @@
 "partes": {
 "salario": 3442.19
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Lurdes Ivete Gemniczak",
@@ -2511,9 +2197,7 @@
 "salario": 2581.64,
 "adicionais": 654.02
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Lurdes Salete Dal Bello",
@@ -2528,9 +2212,7 @@
 "adicionais": 602.39,
 "extras": 1005.32
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marcelo José da Silva Muller",
@@ -2545,9 +2227,7 @@
 "adicionais": 961.66,
 "outros": 1721.09
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marciela Nesello",
@@ -2561,9 +2241,7 @@
 "salario": 3442.23,
 "adicionais": 447.49
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marcio Luís Vesaro",
@@ -2578,9 +2256,7 @@
 "adicionais": 735.77,
 "extras": 744.35
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marco Aurelio Ramos Micheli Filho",
@@ -2595,9 +2271,7 @@
 "adicionais": 322.7,
 "outros": 1721.09
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marcos Antônio Todescat",
@@ -2612,9 +2286,7 @@
 "adicionais": 1139.14,
 "outros": 1721.09
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marcos José Menin",
@@ -2629,9 +2301,7 @@
 "adicionais": 961.66,
 "extras": 710.55
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marilei Cervieri",
@@ -2646,9 +2316,7 @@
 "adicionais": 215.14,
 "outros": 600.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marilene Camila Zanette",
@@ -2661,9 +2329,7 @@
 "partes": {
 "salario": 4302.74
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marilene Cecilia Fagundes",
@@ -2678,9 +2344,7 @@
 "adicionais": 677.68,
 "outros": 600.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marilia Maria Saccomori",
@@ -2693,9 +2357,7 @@
 "partes": {
 "salario": 3102.06
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marilise Salete Baldissera Teodoro",
@@ -2708,9 +2370,7 @@
 "partes": {
 "salario": 5055.72
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Mariluse Lonzetti Franco",
@@ -2727,9 +2387,7 @@
 },
 "fg": [
 "Gratificação - Atendimento Educacional E"
-],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+]
 },
 {
 "nome": "Mariluse Lonzetti Franco",
@@ -2746,9 +2404,7 @@
 },
 "fg": [
 "Gratificação - Atendimento Educacional E"
-],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+]
 },
 {
 "nome": "Mariluze Golfetto",
@@ -2763,9 +2419,7 @@
 "adicionais": 769.11,
 "outros": 2151.36
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marina Teresinha Da Silva Burggraf",
@@ -2779,9 +2433,7 @@
 "salario": 2474.08,
 "adicionais": 867.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marinês Fátima Pertuzzatti",
@@ -2794,9 +2446,7 @@
 "partes": {
 "salario": 3442.19
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marisa Rodrigues Todescat Carrera",
@@ -2810,9 +2460,7 @@
 "salario": 2668.89,
 "adicionais": 215.14
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marisa Scolari",
@@ -2825,9 +2473,7 @@
 "partes": {
 "salario": 4159.32
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Mariselia Szabat",
@@ -2842,9 +2488,7 @@
 "adicionais": 1067.75,
 "outros": 600.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Mariselia Szabat",
@@ -2858,9 +2502,7 @@
 "salario": 4298.49,
 "adicionais": 859.7
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Maritania Alberti",
@@ -2878,9 +2520,7 @@
 },
 "fg": [
 "Vice-Direção de Escola"
-],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+]
 },
 {
 "nome": "Marlei Biesek",
@@ -2894,9 +2534,7 @@
 "salario": 2151.36,
 "adicionais": 322.7
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marli Passaglia",
@@ -2910,9 +2548,7 @@
 "salario": 3412.27,
 "extras": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marli Vitorino da Cunha",
@@ -2925,9 +2561,7 @@
 "partes": {
 "salario": 2161.05
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marlí Fátima Ogrodoski Borges de Almeida",
@@ -2940,9 +2574,7 @@
 "partes": {
 "salario": 2205.15
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Marta Salete Todescat",
@@ -2956,9 +2588,7 @@
 "salario": 4298.49,
 "adicionais": 902.68
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Maximino Boncoski",
@@ -2972,9 +2602,7 @@
 "salario": 3119.48,
 "adicionais": 322.7
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Maximino Fernando Hartmann",
@@ -2987,9 +2615,7 @@
 "partes": {
 "salario": 5055.72
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Mayara Dallagnol",
@@ -3003,9 +2629,7 @@
 "salario": 3549.76,
 "adicionais": 1632.89
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Messias Augusto Bruschi",
@@ -3019,9 +2643,7 @@
 "salario": 3980.09,
 "adicionais": 437.81
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Murilo Bonavigo Boller",
@@ -3034,9 +2656,7 @@
 "partes": {
 "salario": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Márcia Fabris",
@@ -3050,9 +2670,7 @@
 "salario": 4943.24,
 "adicionais": 939.22
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Mônica Sagiorato Rossetti",
@@ -3066,9 +2684,7 @@
 "salario": 6776.9,
 "adicionais": 757.29
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Mônica Salete Solletti Zazeka",
@@ -3082,9 +2698,7 @@
 "salario": 2366.51,
 "adicionais": 725.01
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Neiva Foiatto Assmann",
@@ -3098,9 +2712,7 @@
 "salario": 2474.08,
 "adicionais": 718.55
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Nelvi Pootz",
@@ -3114,9 +2726,7 @@
 "salario": 2527.85,
 "adicionais": 455.01
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Nilse Fátima Passarini",
@@ -3129,9 +2739,7 @@
 "partes": {
 "salario": 1621.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Patrícia dos Santos Kanigoski",
@@ -3145,9 +2753,7 @@
 "salario": 2474.08,
 "outros": 600.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Paulo Cezar Blotz",
@@ -3162,9 +2768,7 @@
 "adicionais": 322.7,
 "outros": 1721.09
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Queli Maria Baldissera",
@@ -3180,9 +2784,7 @@
 "extras": 3685.25,
 "outros": 600.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Rafael Delai",
@@ -3197,9 +2799,7 @@
 "adicionais": 322.7,
 "extras": 853.16
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Rafael Giacomini Bergamin",
@@ -3213,9 +2813,7 @@
 "salario": 7099.59,
 "adicionais": 1064.94
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Rafael Zanette",
@@ -3232,9 +2830,7 @@
 },
 "fg": [
 "Função Gratificada - FG3"
-],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+]
 },
 {
 "nome": "Rafaela Rossetto",
@@ -3247,9 +2843,7 @@
 "partes": {
 "salario": 7809.07
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Rangel Gustavo Fontana",
@@ -3266,9 +2860,7 @@
 },
 "fg": [
 "Função Gratificada - FG6"
-],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+]
 },
 {
 "nome": "Raul Jensen",
@@ -3283,9 +2875,7 @@
 "adicionais": 1139.14,
 "outros": 1721.09
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Rochele Taís Wozniak Abel",
@@ -3298,9 +2888,7 @@
 "partes": {
 "salario": 3119.48
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Ronilberto Ulkovski",
@@ -3314,9 +2902,7 @@
 "salario": 3657.39,
 "adicionais": 836.9
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Rosane Maria Maito",
@@ -3330,9 +2916,7 @@
 "salario": 2258.94,
 "adicionais": 571.18
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Roseli da Silva",
@@ -3346,9 +2930,7 @@
 "salario": 3412.27,
 "extras": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Rosemere Nicknig Carelli",
@@ -3361,9 +2943,7 @@
 "partes": {
 "salario": 3412.27
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Rosilei Beatriz Golisczeski",
@@ -3377,9 +2957,7 @@
 "salario": 2760.92,
 "adicionais": 215.14
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Salete Aparecida De Geroni",
@@ -3393,9 +2971,7 @@
 "salario": 3549.76,
 "adicionais": 674.45
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Salete De Fátima Vargas Rampon",
@@ -3409,9 +2985,7 @@
 "salario": 2760.92,
 "adicionais": 215.14
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Sandra Marceski",
@@ -3424,9 +2998,7 @@
 "partes": {
 "salario": 2474.08
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Sandrine Gisele Thomé",
@@ -3439,9 +3011,7 @@
 "partes": {
 "salario": 5055.72
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Silmar José Santin",
@@ -3456,9 +3026,7 @@
 "adicionais": 571.18,
 "extras": 154.37
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Silmara Maria Madey Bonavigo",
@@ -3471,9 +3039,7 @@
 "partes": {
 "salario": 4302.74
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Silvana Regina Zancanaro",
@@ -3488,9 +3054,7 @@
 "adicionais": 2089.0,
 "extras": 732.07
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Silvia Leticia Dall Agnol Marcolin",
@@ -3507,9 +3071,7 @@
 },
 "fg": [
 "Vice-Direção de Escola"
-],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+]
 },
 {
 "nome": "Silvia Maria Bonavigo",
@@ -3523,9 +3085,7 @@
 "salario": 4642.37,
 "adicionais": 1067.75
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Suelen Zortéa",
@@ -3538,9 +3098,7 @@
 "partes": {
 "salario": 2868.29
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Sueli Aparecida Deolindo",
@@ -3555,9 +3113,7 @@
 "adicionais": 902.68,
 "extras": 4298.49
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Suélen Brancher Favero Lando",
@@ -3568,9 +3124,7 @@
 "rescisao": "",
 "bruto": 0.0,
 "partes": {},
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Taiane Mara dos Santos",
@@ -3584,9 +3138,7 @@
 "salario": 2366.51,
 "adicionais": 583.02
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Tamara Regina Ferronatto Mattana",
@@ -3600,9 +3152,7 @@
 "salario": 3119.48,
 "outros": 600.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Tangryane Aline Santin",
@@ -3616,9 +3166,7 @@
 "salario": 2474.08,
 "extras": 380.39
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Taoane Raquel Ruhmke Martins",
@@ -3631,9 +3179,7 @@
 "partes": {
 "salario": 2391.61
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Tatiane Isabel dos Anjos",
@@ -3647,9 +3193,7 @@
 "salario": 4298.49,
 "adicionais": 859.7
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Tatiane Isabel dos Anjos",
@@ -3663,9 +3207,7 @@
 "salario": 3685.25,
 "adicionais": 294.82
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Tatiane Maria Kerber",
@@ -3679,9 +3221,7 @@
 "salario": 3227.09,
 "adicionais": 215.14
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Thaís Paula Madey",
@@ -3694,9 +3234,7 @@
 "partes": {
 "salario": 6454.08
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Thaíse Vazatta Piana Todescatt",
@@ -3710,9 +3248,7 @@
 "salario": 3685.25,
 "adicionais": 368.52
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Tiago André Giarolo",
@@ -3727,9 +3263,7 @@
 "adicionais": 322.7,
 "extras": 554.25
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Tiago Luis Pezzini",
@@ -3742,9 +3276,7 @@
 "partes": {
 "salario": 6669.33
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Tânia Maria De Bastiani",
@@ -3758,9 +3290,7 @@
 "salario": 2151.36,
 "adicionais": 322.7
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Valdecir Alves Fagundes",
@@ -3775,9 +3305,7 @@
 "adicionais": 322.7,
 "outros": 1075.68
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Valmir Luis Rommel",
@@ -3790,9 +3318,7 @@
 "partes": {
 "salario": 5055.72
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Vanessa Maria Tonini Barszcz",
@@ -3806,9 +3332,7 @@
 "salario": 3657.39,
 "adicionais": 836.9
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Vanessa Rommel",
@@ -3822,9 +3346,7 @@
 "salario": 2287.63,
 "adicionais": 677.68
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Vanessa Winkler",
@@ -3839,9 +3361,7 @@
 "adicionais": 215.14,
 "outros": 600.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Vera Maria Muller",
@@ -3856,9 +3376,7 @@
 "adicionais": 768.03,
 "outros": 968.11
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Veronice Inês Giarolo",
@@ -3872,9 +3390,7 @@
 "salario": 2474.08,
 "adicionais": 817.52
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Videte Czarnobaj",
@@ -3888,9 +3404,7 @@
 "salario": 2483.61,
 "adicionais": 657.24
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Vilmar Foiatto",
@@ -3904,9 +3418,7 @@
 "salario": 3227.05,
 "adicionais": 225.89
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Vilmar Wosniak",
@@ -3919,9 +3431,7 @@
 "partes": {
 "salario": 2409.53
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Vinicius Eduardo Bernstein",
@@ -3936,9 +3446,7 @@
 "adicionais": 322.7,
 "extras": 1459.55
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Vinícios André Cenzi",
@@ -3953,9 +3461,7 @@
 "adicionais": 322.7,
 "extras": 473.61
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Vitória de Geroni",
@@ -3969,9 +3475,7 @@
 "salario": 3327.49,
 "adicionais": 800.32
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Viviane Luiza Alebrandt",
@@ -3986,9 +3490,7 @@
 "adicionais": 346.37,
 "outros": 3011.9
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Volmir Rodrigues dos Santos",
@@ -4003,9 +3505,7 @@
 "adicionais": 701.35,
 "outros": 1075.68
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Wilmar Antonio Colling",
@@ -4018,9 +3518,7 @@
 "partes": {
 "salario": 1621.0
 },
-"fg": [],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+"fg": []
 },
 {
 "nome": "Êmile Jane Piccoli Lorenzzetti",
@@ -4038,9 +3536,7 @@
 },
 "fg": [
 "Função Gratificada - FG Coordenação"
-],
-"cargoDetalhe": "",
-"funcaoDetalhe": ""
+]
 }
 ],
 "fora": {
@@ -4225,5 +3721,7 @@
 "total": 0.0
 }
 }
-}
+},
+"coletadoEm": "2026-12-21T19:06:19+00:00",
+"fonte": "https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml"
 }
