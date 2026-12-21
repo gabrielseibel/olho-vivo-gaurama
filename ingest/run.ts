@@ -17,6 +17,7 @@ import { lerArquivoOpcional, lerContratosJson, lerDiariasCsv } from './sources/p
 import { montarBundle } from './merge';
 import { gravarArquivos, idsDosFornecedores, mesesComGastos, paraDataset } from './export';
 import { lerPessoal } from './pessoal';
+import { lerReceitas } from './receitas';
 import { gravarAnos } from './anos';
 import { gravarBundle } from './load';
 import { onlyDigits } from './normalize';
@@ -116,6 +117,7 @@ async function main() {
   const ds = paraDataset(bundle, { origem: 'oficial', hoje, idsFornecedor: ids });
   ds.geradoEm = geradoEm;
   ds.pessoal = lerPessoal(arquivoFolha);
+  ds.receitas = lerReceitas(ano);
   console.log(ds.pessoal ? `    servidores: ${ds.pessoal.servidores.length} pessoas (folha ${ds.pessoal.referencia})` : '    servidores: sem dados (rode scripts/servidores.py)');
   // Proteção: nunca troca um snapshot bom por um vazio ou quebrado — o site segue com a última versão válida.
   if (ds.gastos.length < 100) {
@@ -133,6 +135,7 @@ async function main() {
     const dm = paraDataset(bundle, { origem: 'oficial', hoje, idsFornecedor: ids, mes: m });
     dm.geradoEm = geradoEm;
     dm.pessoal = folhaDoMes(ano, m);
+    dm.receitas = lerReceitas(ano, m);
     gravarArquivos(dm, `${saida}/${String(m).padStart(2, '0')}`);
   }
   console.log(`    meses: ${meses.length}; com folha: ${meses.filter((m) => existsSync(`${saida}/${String(m).padStart(2, '0')}/pessoal.json`) && readFileSync(`${saida}/${String(m).padStart(2, '0')}/pessoal.json`, 'utf8') !== 'null').map((m) => String(m).padStart(2, '0')).join(' ') || 'nenhum'}`);

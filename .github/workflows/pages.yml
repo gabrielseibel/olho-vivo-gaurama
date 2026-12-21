@@ -76,8 +76,19 @@ jobs:
           DATABASE_URL: ${{ secrets.DATABASE_URL }}
           TCE_EMPENHOS_CSV_URL: ${{ vars.TCE_EMPENHOS_CSV_URL }}
 
+      # De onde vem o dinheiro: receitas que a prefeitura entrega todo mês ao Tesouro Nacional (Siconfi),
+      # postas em todos os anos e meses já montados.
+      - name: Receitas (Tesouro Nacional, Siconfi)
+        id: receitas
+        if: vars.SINCRONIZAR != 'false'
+        continue-on-error: true
+        timeout-minutes: 15
+        run: |
+          python3 -u scripts/receitas_siconfi.py --anos 2024 2025 2026
+          npx tsx ingest/aplicar-receitas.ts
+
       - name: Guardar o snapshot no repositório
-        if: always() && steps.sync.outcome != 'skipped'
+        if: always() && (steps.sync.outcome != 'skipped' || steps.receitas.outcome == 'success')
         run: |
           git config user.name "olho-vivo-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
