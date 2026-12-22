@@ -19,6 +19,7 @@ import { gravarArquivos, idsDosFornecedores, mesesComGastos, paraDataset } from 
 import { lerPessoal } from './pessoal';
 import { lerContas } from './contas';
 import { lerEleitos } from './eleitos';
+import { lerEmendas } from './emendas';
 import { lerReceitas } from './receitas';
 import { calcularProjecao } from './projecao';
 import { gravarAnos } from './anos';
@@ -123,6 +124,7 @@ async function main() {
   ds.receitas = lerReceitas(ano);
   ds.contas = lerContas(ano);
   ds.eleitos = lerEleitos(ano);
+  ds.emendas = lerEmendas(ano);
   if (anoCorrente) ds.projecao = calcularProjecao(ano);
   console.log(ds.pessoal ? `    servidores: ${ds.pessoal.servidores.length} pessoas (folha ${ds.pessoal.referencia})` : '    servidores: sem dados (rode scripts/servidores.py)');
   // Proteção: nunca troca um snapshot bom por um vazio ou quebrado — o site segue com a última versão válida.
@@ -142,6 +144,7 @@ async function main() {
     dm.geradoEm = geradoEm;
     dm.pessoal = folhaDoMes(ano, m);
     dm.receitas = lerReceitas(ano, m);
+    dm.emendas = lerEmendas(ano, m);
     gravarArquivos(dm, `${saida}/${String(m).padStart(2, '0')}`);
   }
   console.log(`    meses: ${meses.length}; com folha: ${meses.filter((m) => existsSync(`${saida}/${String(m).padStart(2, '0')}/pessoal.json`) && readFileSync(`${saida}/${String(m).padStart(2, '0')}/pessoal.json`, 'utf8') !== 'null').map((m) => String(m).padStart(2, '0')).join(' ') || 'nenhum'}`);

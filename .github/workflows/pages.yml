@@ -78,14 +78,17 @@ jobs:
 
       # De onde vem o dinheiro: receitas que a prefeitura entrega todo mês ao Tesouro Nacional (Siconfi),
       # postas em todos os anos e meses já montados.
-      - name: Receitas e contas (Tesouro Nacional, Siconfi)
+      - name: Receitas, contas, emendas, votações e educação (Tesouro, CGU, Câmara, Senado, SIOPE)
         id: receitas
         if: vars.SINCRONIZAR != 'false'
         continue-on-error: true
-        timeout-minutes: 15
+        timeout-minutes: 45
         run: |
           python3 -u scripts/receitas_siconfi.py --anos 2024 2025 2026
           python3 -u scripts/contas_siconfi.py --anos 2024 2025 2026 || echo "contas: Tesouro não respondeu, ficam as já baixadas"
+          python3 -u scripts/emendas_cgu.py || echo "emendas: Portal da Transparência não respondeu, ficam as já baixadas"
+          timeout 1200 python3 -u scripts/camara_votacoes.py --anos $(( $(date +%Y) - 1 )) $(date +%Y) || echo "votações: Câmara não respondeu, ficam as já baixadas"
+          timeout 300 python3 -u scripts/siope_fnde.py --anos 2024 2025 2026 || echo "SIOPE: FNDE não respondeu, ficam os já baixados"
           npx tsx ingest/aplicar-receitas.ts
 
       - name: Guardar o snapshot no repositório
