@@ -18,6 +18,7 @@ import { montarBundle } from './merge';
 import { gravarArquivos, idsDosFornecedores, mesesComGastos, paraDataset } from './export';
 import { lerPessoal } from './pessoal';
 import { lerContas } from './contas';
+import { lerEleitos } from './eleitos';
 import { lerReceitas } from './receitas';
 import { calcularProjecao } from './projecao';
 import { gravarAnos } from './anos';
@@ -121,6 +122,7 @@ async function main() {
   ds.pessoal = lerPessoal(arquivoFolha);
   ds.receitas = lerReceitas(ano);
   ds.contas = lerContas(ano);
+  ds.eleitos = lerEleitos(ano);
   if (anoCorrente) ds.projecao = calcularProjecao(ano);
   console.log(ds.pessoal ? `    servidores: ${ds.pessoal.servidores.length} pessoas (folha ${ds.pessoal.referencia})` : '    servidores: sem dados (rode scripts/servidores.py)');
   // Proteção: nunca troca um snapshot bom por um vazio ou quebrado — o site segue com a última versão válida.

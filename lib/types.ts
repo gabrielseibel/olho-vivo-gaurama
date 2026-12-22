@@ -310,6 +310,31 @@ export interface Projecao {
   folha: { ultimo: { mes: string; valor: number }; ate: string; min: number; max: number; mesesUsados: number; avisos: AvisoProjecao[] } | null;
 }
 
+// ---- eleitos na última eleição municipal (TSE) ----
+export interface Candidato {
+  nome: string;
+  nomeUrna: string;
+  partido: string;
+  numero: string;
+  votos: number;
+  eleito: boolean;
+  situacao: string;
+  /** total de bens declarados ao TSE no registro da candidatura */
+  bens: number;
+  pct?: number;
+  coligacao?: string;
+  vice?: { nome: string; nomeUrna: string; partido: string; bens: number } | null;
+}
+export interface Eleitos {
+  ano: number;
+  mandato: [number, number];
+  fonte: string;
+  prefeitos: Candidato[];
+  vereadores: Candidato[];
+  vereadoresPorPartido: [string, number][];
+  candidatosVereador: number;
+}
+
 export interface Dataset {
   /** só no ano mais recente, na visão do ano todo */
   projecao?: Projecao | null;
@@ -333,6 +358,8 @@ export interface Dataset {
   receitas?: Receitas | null;
   /** regras da lei, investimentos e gasto por área (só no ano inteiro) */
   contas?: Contas | null;
+  /** prefeito, vice e vereadores da eleição cujo mandato inclui o ano (só no ano inteiro) */
+  eleitos?: Eleitos | null;
   fotos?: Record<string, FotoCredito>;
   pessoalResumo?: PessoalResumo | null;
   /** no resumo.json (primeira tela): quantas empresas há no total, já que só vêm as 5 maiores */

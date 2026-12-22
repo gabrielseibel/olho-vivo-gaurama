@@ -1,0 +1,153 @@
+{
+ "ano": 2024,
+ "municipio": "Gaurama",
+ "uf": "RS",
+ "codigoTse": "86711",
+ "fonte": "Tribunal Superior Eleitoral (TSE), Repositório de Dados Eleitorais: candidaturas, votação por município e bens declarados de 2024",
+ "baixadoEm": "2026-12-22",
+ "prefeitos": [
+  {
+   "nome": "Eliezer Vagner Zanatta",
+   "nomeUrna": "Eliezer Zanatta",
+   "partido": "PSD",
+   "numero": "55",
+   "votos": 2503,
+   "eleito": true,
+   "situacao": "Eleito",
+   "bens": 367448.87,
+   "pct": 55.35,
+   "vice": {
+    "nome": "Gilmar José Saccomori",
+    "nomeUrna": "Gilmar",
+    "partido": "MDB",
+    "bens": 235428.61
+   },
+   "coligacao": "UNIÃO DEMOCRÁTICA GAURAMENSE - UDG"
+  },
+  {
+   "nome": "Benito Antônio Bruschi Junior",
+   "nomeUrna": "Beni",
+   "partido": "PDT",
+   "numero": "12",
+   "votos": 2019,
+   "eleito": false,
+   "situacao": "Não eleito",
+   "bens": 62206.7,
+   "pct": 44.65,
+   "vice": {
+    "nome": "Eliana Katia Bruschi Bergamo Offemann",
+    "nomeUrna": "Katia",
+    "partido": "PDT",
+    "bens": 58340.8
+   },
+   "coligacao": "UNIÃO, TRABALHO E PROGRESSO POR GAURAMA – UTPG"
+  }
+ ],
+ "vereadores": [
+  {
+   "nome": "André Antonio Andrioli",
+   "nomeUrna": "André Andrioli",
+   "partido": "PDT",
+   "numero": "12000",
+   "votos": 284,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 108967.8
+  },
+  {
+   "nome": "João Vitor Todeschini Francescon",
+   "nomeUrna": "João Vitor",
+   "partido": "UNIÃO",
+   "numero": "44123",
+   "votos": 280,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 181485.09
+  },
+  {
+   "nome": "Tobias Tonin",
+   "nomeUrna": "Tobias Tonin",
+   "partido": "PL",
+   "numero": "22250",
+   "votos": 264,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 40942.97
+  },
+  {
+   "nome": "Délcio Olimpio Graboski",
+   "nomeUrna": "Délcio Graboski",
+   "partido": "PDT",
+   "numero": "12610",
+   "votos": 227,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 323366.18
+  },
+  {
+   "nome": "Glauber Feldens",
+   "nomeUrna": "Maninho",
+   "partido": "PL",
+   "numero": "22321",
+   "votos": 226,
+   "eleito": true,
+   "situacao": "Eleito pelo quociente partidário",
+   "bens": 821.77
+  },
+  {
+   "nome": "Jairo Afonso Ferreira Scheffer",
+   "nomeUrna": "Pastor Jairo",
+   "partido": "UNIÃO",
+   "numero": "44567",
+   "votos": 186,
+   "eleito": true,
+   "situacao": "Eleito pela média",
+   "bens": 38500.0
+  },
+  {
+   "nome": "Cassiano Gentil Toigo",
+   "nomeUrna": "Cassiano Toigo",
+   "partido": "PDT",
+   "numero": "12123",
+   "votos": 185,
+   "eleito": true,
+   "situacao": "Eleito pela média",
+   "bens": 464253.54
+  },
+  {
+   "nome": "Celito Edson Grieser",
+   "nomeUrna": "Celito Grieser",
+   "partido": "PL",
+   "numero": "22190",
+   "votos": 174,
+   "eleito": true,
+   "situacao": "Eleito pela média",
+   "bens": 386935.3
+  },
+  {
+   "nome": "Paulo Comandulli",
+   "nomeUrna": "Paulo Comandulli",
+   "partido": "PDT",
+   "numero": "12789",
+   "votos": 170,
+   "eleito": true,
+   "situacao": "Eleito pela média",
+   "bens": 235114.55
+  }
+ ],
+ "vereadoresPorPartido": [
+  [
+   "PDT",
+   4
+  ],
+  [
+   "PL",
+   3
+  ],
+  [
+   "UNIÃO",
+   2
+  ]
+ ],
+ "candidatosVereador": 48
+}
