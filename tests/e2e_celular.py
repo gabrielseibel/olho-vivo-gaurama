@@ -157,6 +157,24 @@ with sync_playwright() as p:
         pg.locator('details summary', has_text=_g['nome']).first.click()
         expect(pg.locator('details[open]').get_by_text(_g['itens'][0]['nome'], exact=True).first).to_be_visible()
 
+    # O que a lei exige e gasto por área (relatórios fiscais do Tesouro): só no ano inteiro
+    _con = json.load(open(f'public/dados/{_ANOS["padrao"]}/resumo.json')).get('contas')
+    if _con:
+        pg.goto(URL + '/', wait_until='networkidle')
+        if _con['indicadores']:
+            expect(pg.get_by_role('heading', name='O que a lei exige')).to_be_visible(timeout=10000)
+            expect(pg.get_by_text(_con['indicadores'][0]['regra'], exact=True).first).to_be_visible()
+        if _con['areas']:
+            expect(pg.get_by_role('heading', name='Orçamento e gasto por área')).to_be_visible()
+            expect(pg.get_by_text(_con['areas'][0]['nome'], exact=True).first).to_be_visible()
+        if _con['investimentos']:
+            pg.get_by_role('link', name='Obras, máquinas e equipamentos').first.click()
+            pg.wait_for_url('**/gastos/**')
+            conferir('c=obras' in pg.url, f'link de obras não filtrou os gastos: {pg.url}')
+        if _MESES:
+            pg.goto(URL + f'/{_ANOS["padrao"]}/{_MESES[-1]:02d}/', wait_until='networkidle')
+            conferir(pg.get_by_role('heading', name='O que a lei exige').count() == 0, 'as regras da lei apareceram na tela de um mês')
+
     # Navegação pela barra de baixo
     pg.goto(URL + '/', wait_until='networkidle')
     pg.locator('nav[aria-label="Seções"] a', has_text='Gastos').click()

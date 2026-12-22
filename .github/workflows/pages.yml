@@ -78,13 +78,14 @@ jobs:
 
       # De onde vem o dinheiro: receitas que a prefeitura entrega todo mês ao Tesouro Nacional (Siconfi),
       # postas em todos os anos e meses já montados.
-      - name: Receitas (Tesouro Nacional, Siconfi)
+      - name: Receitas e contas (Tesouro Nacional, Siconfi)
         id: receitas
         if: vars.SINCRONIZAR != 'false'
         continue-on-error: true
         timeout-minutes: 15
         run: |
           python3 -u scripts/receitas_siconfi.py --anos 2024 2025 2026
+          python3 -u scripts/contas_siconfi.py --anos 2024 2025 2026 || echo "contas: Tesouro não respondeu, ficam as já baixadas"
           npx tsx ingest/aplicar-receitas.ts
 
       - name: Guardar o snapshot no repositório
