@@ -7,6 +7,7 @@ import { brl, brlCurto, dataLonga, diaMes, int, maiuscula, MESES_CURTOS, nomeMes
 import { CATEGORIAS } from '../labels';
 import { useNav } from '../nav';
 import { Barra, Cartao, cx, IconeCategoria, Titulo } from '../ui';
+import { SecaoProjecao } from './Projecao';
 import { SecaoReceitas } from './Receitas';
 
 function Destaque() {
@@ -123,6 +124,7 @@ export function TelaResumo() {
       {!r.periodo && <MesAMes />}
 
       <SecaoReceitas />
+      <SecaoProjecao />
 
       <section aria-labelledby="categorias">
         <Titulo id="categorias">Para onde vai o dinheiro</Titulo>
