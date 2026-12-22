@@ -1,0 +1,21 @@
+name: Histórico de receitas (Siconfi)
+# Busca uma vez os anos anteriores a 2024, usados só no cálculo da projeção (não aparecem no seletor de ano).
+on:
+  push:
+    branches: [projecao-folha-receita]
+    paths: [.github/workflows/historico-receitas.yml]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -u scripts/receitas_siconfi.py --anos 2020 2021 2022 2023 2>&1 | tee ingest/cache/historico-receitas.log
+      - if: always()
+        run: |
+          git config user.name "olho-vivo-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ingest/cache && git commit -qm "receitas: 2020 a 2023" && git pull --rebase -q origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }}
