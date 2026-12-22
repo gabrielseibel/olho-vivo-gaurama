@@ -7,6 +7,11 @@ e avisos automáticos com números oficiais para conferir.
 > Os dados em `ingest/fixtures/data` são **de exemplo**: empresas, CNPJs (com dígito verificador
 > propositalmente inválido) e valores são fictícios, mas o **formato** é idêntico ao das fontes reais.
 
+
+**Projeção e meses fora do padrão.** `ingest/projecao.ts` estima a receita dos próximos 6 meses (média de 12 meses × peso
+típico do mês) e a faixa da folha, e avisa quando um mês do ano sai do esperado. É estimativa, não dado oficial. Usa as
+receitas desde 2020, que ficam em `ingest/cache/receitas/`. Comparação com o TimesFM em `previsao/`.
+
 ## Rodar agora
 
 ```bash

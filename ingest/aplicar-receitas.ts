@@ -7,9 +7,11 @@ import { existsSync, readdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { lerContas } from './contas';
 import { lerReceitas } from './receitas';
+import { calcularProjecao } from './projecao';
 
 const RAIZ = 'public/dados';
 let n = 0;
+const anoMaisRecente = existsSync(RAIZ) ? readdirSync(RAIZ).filter((x) => /^\d{4}$/.test(x)).sort().at(-1) : undefined;
 for (const ano of existsSync(RAIZ) ? readdirSync(RAIZ).filter((x) => /^\d{4}$/.test(x)) : []) {
   const pastas: [string, number | undefined][] = [[join(RAIZ, ano), undefined]];
   for (const m of readdirSync(join(RAIZ, ano)).filter((x) => /^\d{2}$/.test(x))) pastas.push([join(RAIZ, ano, m), Number(m)]);
@@ -23,6 +25,8 @@ for (const ano of existsSync(RAIZ) ? readdirSync(RAIZ).filter((x) => /^\d{4}$/.t
       if (!ds || typeof ds !== 'object') continue;
       ds.receitas = receitas;
       if (!mes) ds.contas = contas;
+      if (ano === anoMaisRecente && !mes) ds.projecao = calcularProjecao(Number(ano));
+      else delete ds.projecao;
       writeFileSync(arq, JSON.stringify(ds));
       n++;
     }

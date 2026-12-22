@@ -287,7 +287,32 @@ export interface Contas {
   baixadoEm: string;
 }
 
+// ---- projeção (estimativa do site, não é dado oficial): ingest/projecao.ts ----
+export interface AvisoProjecao {
+  mes: string;                // AAAA-MM
+  valor: number;
+  min: number;                // faixa esperada, calculada só com o que se sabia antes do mês
+  max: number;
+  acima: boolean;
+  /** receita: a fonte que mais mudou sobre o mesmo mês do ano anterior */
+  principal: { nome: string; diferenca: number } | null;
+  /** folha: o mês com que foi comparada */
+  anterior?: { mes: string; valor: number };
+}
+export interface Projecao {
+  receita: {
+    historico: { mes: string; valor: number }[];
+    previsao: { mes: string; valor: number; min: number; max: number }[];
+    erroPct: number;
+    mesesUsados: number;
+    avisos: AvisoProjecao[];
+  } | null;
+  folha: { ultimo: { mes: string; valor: number }; ate: string; min: number; max: number; mesesUsados: number; avisos: AvisoProjecao[] } | null;
+}
+
 export interface Dataset {
+  /** só no ano mais recente, na visão do ano todo */
+  projecao?: Projecao | null;
   geradoEm: string;
   /** até quando vão os dados na fonte (ex.: "Base de dados atualizada até" do portal) */
   dadosAte?: string | null;
