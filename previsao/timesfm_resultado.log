@@ -1,0 +1,7 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+reg h 1 n 23 erro 8.8%
+reg h 6 n 18 erro 9.2%
+tot h 1 n 23 erro 10.8%
+tot h 6 n 18 erro 10.9%
+fol h 1 n 22 erro 3.3%
+fol h 6 n 17 erro 7.5%
