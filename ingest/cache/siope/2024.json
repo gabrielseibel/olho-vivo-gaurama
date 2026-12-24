@@ -3,13 +3,8 @@
  "ano": 2024,
  "periodo": 6,
  "fonte": "SIOPE, Sistema de Informações sobre Orçamentos Públicos em Educação (FNDE/MEC), dados declarados pela prefeitura",
- "baixadoEm": "2026-12-23",
+ "baixadoEm": "2026-12-24",
  "indicadores": [
-  {
-   "codigo": "1.1",
-   "nome": "Percentual de aplicação das receitas de impostos e transferências vinculadas à educação em MDE (mínimo de 25% para estados, DF e municípios)",
-   "valor": 26.75
-  },
   {
    "codigo": "1.4",
    "nome": "Percentual das receitas do  FUNDEB não aplicadas no exercício (máximo de 10%)",
@@ -234,6 +229,11 @@
    "codigo": "8.2",
    "nome": "Valor aplicado em MDE da receita de impostos",
    "valor": 9351527.42
+  },
+  {
+   "codigo": "1.1",
+   "nome": "Percentual de aplicação das receitas de impostos e transferências vinculadas à educação em MDE (mínimo de 25% para estados, DF e municípios)",
+   "valor": 26.75
   }
  ]
 }
