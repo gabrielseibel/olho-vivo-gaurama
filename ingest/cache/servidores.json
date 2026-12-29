@@ -582,7 +582,7 @@
 },
 {
 "nome": "Cassiano Comarella",
-"funcao": "Vigilante Ambiental",
+"funcao": "Agente de Combate às Endemias",
 "lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Vigilância Sanitária - Contrato Emergencial",
 "regime": "Contrato Temporário",
 "admissao": "08/09/2026",
@@ -1340,7 +1340,7 @@
 },
 {
 "nome": "Giselly Fátima Nhevinski",
-"funcao": "Vigilante Ambiental",
+"funcao": "Agente de Combate às Endemias",
 "lotacao": "SECRETARIA MUNICIPAL DE SAÚDE/Vigilância Sanitária - Contrato Emergencial",
 "regime": "Contrato Temporário",
 "admissao": "05/11/2026",
@@ -3722,6 +3722,6 @@
 }
 }
 },
-"coletadoEm": "2026-12-21T19:06:19+00:00",
+"coletadoEm": "2026-12-29T17:21:48+00:00",
 "fonte": "https://sistema.gaurama.rs.gov.br:8181/sys523/publico/remuneracao.xhtml"
 }
