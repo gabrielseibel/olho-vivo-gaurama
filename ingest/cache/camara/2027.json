@@ -1,0 +1,100 @@
+{
+ "versao": 1,
+ "ano": 2027,
+ "fonte": "Câmara dos Deputados (dados abertos: deputados e votações do Plenário) e Senado Federal (senadores em exercício)",
+ "baixadoEm": "2027-01-01",
+ "votacoesPlenario": 0,
+ "parlamentares": {
+  "AFONSO HAMM": {
+   "cargo": "deputado",
+   "id": 136811,
+   "nome": "Afonso Hamm",
+   "partido": "PP",
+   "uf": "RS"
+  },
+  "AFONSO MOTTA": {
+   "cargo": "deputado",
+   "id": 178835,
+   "nome": "Afonso Motta",
+   "partido": "PDT",
+   "uf": "RS"
+  },
+  "ALCEU MOREIRA": {
+   "cargo": "deputado",
+   "id": 160559,
+   "nome": "Alceu Moreira",
+   "partido": "MDB",
+   "uf": "RS"
+  },
+  "ALEXANDRE LINDENMEYER": {
+   "cargo": "deputado",
+   "id": 220554,
+   "nome": "Alexandre Lindenmeyer",
+   "partido": "PT",
+   "uf": "RS"
+  },
+  "ANY ORTIZ": {
+   "cargo": "deputado",
+   "id": 220549,
+   "nome": "Any Ortiz",
+   "partido": "CIDADANIA",
+   "uf": "RS"
+  },
+  "BIBO NUNES": {
+   "cargo": "deputado",
+   "id": 204388,
+   "nome": "Bibo Nunes",
+   "partido": "PL",
+   "uf": "RS"
+  },
+  "GIOVANI CHERINI": {
+   "cargo": "deputado",
+   "id": 160673,
+   "nome": "Giovani Cherini",
+   "partido": "PL",
+   "uf": "RS"
+  },
+  "HAMILTON MOURAO": {
+   "cargo": "senador",
+   "id": "6341",
+   "nome": "Hamilton Mourão",
+   "partido": "REPUBLICANOS",
+   "uf": "RS"
+  },
+  "LUIZ CARLOS BUSATO": {
+   "cargo": "deputado",
+   "id": 141485,
+   "nome": "Luiz Carlos Busato",
+   "partido": "UNIÃO",
+   "uf": "RS"
+  },
+  "OSMAR TERRA": {
+   "cargo": "deputado",
+   "id": 73692,
+   "nome": "Osmar Terra",
+   "partido": "MDB",
+   "uf": "RS"
+  },
+  "PAULO PAIM": {
+   "cargo": "senador",
+   "id": "825",
+   "nome": "Paulo Paim",
+   "partido": "PT",
+   "uf": "RS"
+  },
+  "POMPEO DE MATTOS": {
+   "cargo": "deputado",
+   "id": 73486,
+   "nome": "Pompeo de Mattos",
+   "partido": "PDT",
+   "uf": "RS"
+  },
+  "SANDERSON": {
+   "cargo": "deputado",
+   "id": 204416,
+   "nome": "Sanderson",
+   "partido": "PL",
+   "uf": "RS"
+  }
+ }
+}
